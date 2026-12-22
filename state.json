@@ -95,7 +95,7 @@
     ]
   },
   "Wowhead": {
-    "last_id": 2135468152628920678,
+    "last_id": 2135482570213318732,
     "seen_ids": [
       2131400998287720630,
       2131448721497796915,
@@ -186,7 +186,9 @@
       2135449644713037883,
       2135455464284623347,
       2135463954336067880,
-      2135468152628920678
+      2135468152628920678,
+      2135473595371635021,
+      2135482570213318732
     ]
   },
   "_recent_posts": [
@@ -881,6 +883,54 @@
       "ts": 1797970257,
       "tweet_id": 2135468152628920678,
       "urls": []
+    },
+    {
+      "handle": "Wowhead",
+      "norm_text": "in today s hotfixe there are some nerf to some dragonbreath chili and oil consumable in wow forever forever warcraft",
+      "tokens": [
+        "chili",
+        "consumable",
+        "dragonbreath",
+        "forever",
+        "hotfixe",
+        "nerf",
+        "oil",
+        "some",
+        "there",
+        "today",
+        "warcraft",
+        "wow"
+      ],
+      "ts": 1797971554,
+      "tweet_id": 2135473595371635021,
+      "urls": [
+        "t.co\u2026"
+      ]
+    },
+    {
+      "handle": "Wowhead",
+      "norm_text": "myth 9 6 item now drop outside of the last two bosse in the mythic worldcore raid midnight warcraft",
+      "tokens": [
+        "6",
+        "9",
+        "bosse",
+        "drop",
+        "item",
+        "last",
+        "midnight",
+        "myth",
+        "mythic",
+        "outside",
+        "raid",
+        "two",
+        "warcraft",
+        "worldcore"
+      ],
+      "ts": 1797973694,
+      "tweet_id": 2135482570213318732,
+      "urls": [
+        "t.co/7mTd1iMCTS"
+      ]
     }
   ],
   "wowForeverInfo": {
