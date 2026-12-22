@@ -20,6 +20,7 @@
 
 wowForeverInfo
 Razmosis
+Wowhead
 
 # More handles you can turn on later (remove the # to enable):
 # Warcraft
