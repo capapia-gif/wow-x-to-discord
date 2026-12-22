@@ -99,22 +99,55 @@ def log(msg):
     print(f"[{now} UTC] {msg}", flush=True)
 
 
+# Per-handle filters parsed from the handles file, keyed by lowercase handle:
+#   {"include": [...], "exclude": [...]}
+HANDLE_FILTERS = {}
+
+
 def read_handles(path):
+    """Read handles, plus optional per-handle filters written after the handle:
+
+        Wowhead | include: forever, wowforever | exclude: #midnight
+
+    A line whose first non-space character is # is a comment. Elsewhere on a
+    line, # is kept so hashtags can be used as filter terms.
+    """
     handles = []
     seen = set()
+    HANDLE_FILTERS.clear()
     with open(path, encoding="utf-8") as fh:
-        for line in fh:
-            line = line.split("#", 1)[0].strip()
+        for raw in fh:
+            if raw.lstrip().startswith("#"):
+                continue
+            line = raw.strip()
             if not line:
                 continue
+            parts = [p.strip() for p in line.split("|")]
             # Accept "@name" or a full profile URL too.
-            line = line.rstrip("/").split("/")[-1].lstrip("@").strip()
-            if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", line):
+            name = parts[0].rstrip("/").split("/")[-1].lstrip("@").strip()
+            if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", name):
                 log(f"  ! ignoring invalid handle line: {line!r}")
                 continue
-            if line.lower() not in seen:
-                seen.add(line.lower())
-                handles.append(line)
+            flt = {"include": [], "exclude": []}
+            for clause in parts[1:]:
+                if not clause:
+                    continue
+                m = re.match(r"^(include|only|exclude)\s*[:=]\s*(.*)$", clause, re.I)
+                if not m:
+                    log(f"  ! @{name}: ignoring unknown filter clause {clause!r} (use 'include:' or 'exclude:')")
+                    continue
+                kind = "exclude" if m.group(1).lower() == "exclude" else "include"
+                for term in m.group(2).split(","):
+                    term = term.strip().strip('"').strip("'").strip().lower()
+                    if term and term not in flt[kind]:
+                        flt[kind].append(term)
+            if name.lower() not in seen:
+                seen.add(name.lower())
+                handles.append(name)
+                if flt["include"] or flt["exclude"]:
+                    HANDLE_FILTERS[name.lower()] = flt
+            elif flt["include"] or flt["exclude"]:
+                HANDLE_FILTERS[name.lower()] = flt
     return handles
 
 
@@ -495,6 +528,90 @@ def is_postable(item):
     return True
 
 
+# ---------------------------------------------------------------------------
+# Per-handle keyword / URL filtering (e.g. only WoW Forever posts)
+# ---------------------------------------------------------------------------
+
+SHORTLINK_HOSTS = {"t.co", "bit.ly", "tinyurl.com", "ow.ly", "buff.ly"}
+_shortlink_cache = {}
+
+
+def get_filter(handle):
+    return HANDLE_FILTERS.get(handle.lower())
+
+
+def resolve_shortlink(url):
+    """Follow a short link (t.co etc.) to its destination; None on failure."""
+    if url in _shortlink_cache:
+        return _shortlink_cache[url]
+    dest = None
+    try:
+        # Plain UA: t.co only redirects browser-like requests for simple agents.
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            dest = resp.geturl()
+    except urllib.error.HTTPError as exc:
+        dest = exc.geturl() if hasattr(exc, "geturl") else None
+        if dest == url:
+            dest = None
+    except Exception:
+        dest = None
+    if dest == url:
+        dest = None
+    _shortlink_cache[url] = dest
+    return dest
+
+
+def filter_text(item, resolve_links=True):
+    """Combined, lowercased text used for filter matching: title + description
+    text + every link in the item (short links expanded to their destination)."""
+    desc = item.get("description") or ""
+    parts = [item.get("title") or "", html_to_text(desc)]
+    links = HREF_RE.findall(desc)
+    links += URL_RE.findall(html_to_text(desc))
+    links += URL_RE.findall(item.get("title") or "")
+    for link in links:
+        link = html.unescape(link)
+        parts.append(link)
+        host = ""
+        try:
+            host = (urllib.parse.urlsplit(link).hostname or "").lower()
+        except ValueError:
+            pass
+        # Feeds rewrite t.co links as https://<feed-host>/t.co/<code>.
+        m = re.search(r"(?:^|/)(t\.co/\w+)", link)
+        if resolve_links and (host in SHORTLINK_HOSTS or m):
+            short = "https://" + m.group(1) if m else link
+            dest = resolve_shortlink(short)
+            if dest:
+                parts.append(dest)
+    return html.unescape(" ".join(parts)).lower()
+
+
+def _term_in(term, text):
+    if term.startswith("#"):
+        return re.search(re.escape(term) + r"(?!\w)", text) is not None
+    return term in text
+
+
+def check_filter(handle, item):
+    """Return None if the post passes the handle's filter, else a reason."""
+    flt = get_filter(handle)
+    if not flt:
+        return None
+    text = filter_text(item)
+    if flt["include"] and not any(_term_in(t, text) for t in flt["include"]):
+        return "no include match"
+    for t in flt["exclude"]:
+        if _term_in(t, text):
+            return f"matched exclude '{t}'"
+    return None
+
+
+def passes_filter(handle, item):
+    return check_filter(handle, item) is None
+
+
 class DiscordError(Exception):
     pass
 
@@ -582,9 +699,26 @@ def process_handle(handle, state, webhook):
     # post another handle makes about the same thing later is recognized as a
     # duplicate, even if this handle's post went out before this run.
     now = time.time()
+    filtered_ids = set()
+    if get_filter(handle):
+        filtered_ids = {it["id"] for it in items if not passes_filter(handle, it)}
+        # Drop posts this handle made that the filter rejects (e.g. recorded
+        # before the filter was added) so they can't hide another handle's post.
+        if filtered_ids and isinstance(state.get(RECENT_KEY), list):
+            before_n = len(state[RECENT_KEY])
+            state[RECENT_KEY] = [
+                e for e in state[RECENT_KEY]
+                if not (isinstance(e, dict)
+                        and str(e.get("handle", "")).lower() == handle.lower()
+                        and int(e.get("tweet_id", 0)) in filtered_ids)
+            ]
+            dropped = before_n - len(state[RECENT_KEY])
+            if dropped:
+                log(f"  removed {dropped} filtered-out @{handle} post(s) from recent posts")
     for it in items:
         ts = tweet_time(it["id"], it.get("ts")) or now
-        if is_postable(it) and now - ts <= DEDUPE_WINDOW_HOURS * 3600:
+        if (is_postable(it) and now - ts <= DEDUPE_WINDOW_HOURS * 3600
+                and it["id"] not in filtered_ids):
             remember_post(state, key or handle, it)
 
     if first_run:
@@ -616,6 +750,11 @@ def process_handle(handle, state, webhook):
     ok = True
     for idx, it in enumerate(new_items):
         if it not in to_post:
+            handled.add(it["id"])
+            continue
+        reason = check_filter(handle, it)
+        if reason:
+            log(f"  Skipped @{handle} {it['id']}: filtered out ({reason})   ({it['title'][:60]})")
             handled.add(it["id"])
             continue
         dup = find_cross_duplicate(state, handle, it)
@@ -677,7 +816,11 @@ def main():
     if not handles:
         log("! No handles found in handles.txt")
         return 1
-    log(f"Handles: {', '.join('@' + h for h in handles)} | retweets: {'on' if INCLUDE_RETWEETS else 'off'} | replies: {'on' if INCLUDE_REPLIES else 'off'}"
+    log("Handles: " + ", ".join(
+        "@" + h + (f" [include: {', '.join(HANDLE_FILTERS[h.lower()]['include']) or '-'}"
+                   f" | exclude: {', '.join(HANDLE_FILTERS[h.lower()]['exclude']) or '-'}]"
+                   if h.lower() in HANDLE_FILTERS else "")
+        for h in handles) + f" | retweets: {'on' if INCLUDE_RETWEETS else 'off'} | replies: {'on' if INCLUDE_REPLIES else 'off'}"
         + (f" | cross-handle dedupe: on ({DEDUPE_WINDOW_HOURS:g}h)" if DEDUPE_ENABLED else " | cross-handle dedupe: off"))
 
     state = load_state(STATE_FILE)

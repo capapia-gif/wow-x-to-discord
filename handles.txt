@@ -16,11 +16,20 @@
 #     flooded with old tweets. Only tweets posted after that show up.
 #   - Lines starting with # are comments and are ignored.
 #   - Capitalization does not matter (wowForeverInfo = WowForeverInfo).
+#
+#  OPTIONAL FILTERS (only post some of a handle's tweets):
+#   - Add filters after the handle, separated by | :
+#       Wowhead | include: forever, wowforever | exclude: #midnight
+#   - include: the tweet must contain at least ONE of these words/links.
+#   - exclude: the tweet is skipped if it contains ANY of these.
+#   - Matching ignores capitalization and also checks the link inside the
+#     tweet (short t.co links are expanded automatically).
+#   - Separate multiple words with commas. Handles without | are not filtered.
 # ============================================================
 
 wowForeverInfo
 Razmosis
-Wowhead
+Wowhead | include: forever, wowforever, wow-forever, wowhead.com/forever | exclude: #midnight
 
 # More handles you can turn on later (remove the # to enable):
 # Warcraft
