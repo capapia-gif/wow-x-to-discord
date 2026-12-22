@@ -194,35 +194,6 @@
   "_recent_posts": [
     {
       "handle": "wowForeverInfo",
-      "norm_text": "ninja loot shobek s raid member ninja the helmet quit the guild and goe full villain on stream f ck that gnome now i m the evil motherf cker in world of warcraft wowforever",
-      "tokens": [
-        "ck",
-        "cker",
-        "evil",
-        "full",
-        "gnome",
-        "goe",
-        "guild",
-        "helmet",
-        "loot",
-        "member",
-        "motherf",
-        "ninja",
-        "quit",
-        "raid",
-        "shobek",
-        "stream",
-        "villain",
-        "warcraft",
-        "world",
-        "wowforever"
-      ],
-      "ts": 1797803817,
-      "tweet_id": 2134770054067781923,
-      "urls": []
-    },
-    {
-      "handle": "wowForeverInfo",
       "norm_text": "warn stop fall for the wow token bait item 122270 has been in the shar classic client file since 2020 and wow forever since beta blizzard hasn t confirm a thing there are so many more thing to critique blizzard on that are actually in the game currently wowforever",
       "tokens": [
         "122270",
@@ -501,31 +472,6 @@
     },
     {
       "handle": "Wowhead",
-      "norm_text": "blizzard has post hotfixe today which include a fix for bonus roll from talebound on the reset midnight warcraft",
-      "tokens": [
-        "blizzard",
-        "bonus",
-        "fix",
-        "has",
-        "hotfixe",
-        "include",
-        "midnight",
-        "post",
-        "reset",
-        "roll",
-        "talebound",
-        "today",
-        "warcraft",
-        "which"
-      ],
-      "ts": 1797902551,
-      "tweet_id": 2135184172784480604,
-      "urls": [
-        "t.co/pH\u2026"
-      ]
-    },
-    {
-      "handle": "Wowhead",
       "norm_text": "another solo mage farm has been nerf this time target shaper s terrace forever warcraft",
       "tokens": [
         "another",
@@ -576,75 +522,6 @@
       ],
       "ts": 1797911964,
       "tweet_id": 2135223653210165725,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "with the 12 2 ptr our writer have taken a look at their upcom tier set our restoration shaman expert harrek dive into the detail of the design and implementation of the echoe of the radiant song warcraft midnight",
-      "tokens": [
-        "12",
-        "2",
-        "design",
-        "detail",
-        "dive",
-        "echoe",
-        "expert",
-        "harrek",
-        "have",
-        "implementation",
-        "into",
-        "look",
-        "midnight",
-        "ptr",
-        "radiant",
-        "restoration",
-        "set",
-        "shaman",
-        "song",
-        "taken",
-        "their",
-        "tier",
-        "upcom",
-        "warcraft",
-        "writer"
-      ],
-      "ts": 1797948003,
-      "tweet_id": 2135374814713929918,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "with the 12 2 ptr our writer have taken a look at their upcom tier set our beast mastery hunter expert tarlo dive into the detail of the design and implementation of the trapping of the lightless tracker warcraft midnight",
-      "tokens": [
-        "12",
-        "2",
-        "beast",
-        "design",
-        "detail",
-        "dive",
-        "expert",
-        "have",
-        "hunter",
-        "implementation",
-        "into",
-        "lightless",
-        "look",
-        "mastery",
-        "midnight",
-        "ptr",
-        "set",
-        "taken",
-        "tarlo",
-        "their",
-        "tier",
-        "tracker",
-        "trapping",
-        "upcom",
-        "warcraft",
-        "writer"
-      ],
-      "ts": 1797955203,
-      "tweet_id": 2135405012696068498,
       "urls": []
     },
     {
@@ -834,58 +711,6 @@
     },
     {
       "handle": "Wowhead",
-      "norm_text": "blizzard has announc tuning change for mythic season 3 dungeon and is open all eight dungeon for test midnight warcraft",
-      "tokens": [
-        "3",
-        "announc",
-        "blizzard",
-        "change",
-        "dungeon",
-        "eight",
-        "has",
-        "midnight",
-        "mythic",
-        "open",
-        "season",
-        "test",
-        "tuning",
-        "warcraft"
-      ],
-      "ts": 1797969256,
-      "tweet_id": 2135463954336067880,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "blizzard has post patch 12 2 ptr development note which include more class tuning and adjustment to knowledge point gain for profession midnight warcraft",
-      "tokens": [
-        "12",
-        "2",
-        "adjustment",
-        "blizzard",
-        "class",
-        "development",
-        "gain",
-        "has",
-        "include",
-        "knowledge",
-        "midnight",
-        "note",
-        "patch",
-        "point",
-        "post",
-        "profession",
-        "ptr",
-        "tuning",
-        "warcraft",
-        "which"
-      ],
-      "ts": 1797970257,
-      "tweet_id": 2135468152628920678,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
       "norm_text": "in today s hotfixe there are some nerf to some dragonbreath chili and oil consumable in wow forever forever warcraft",
       "tokens": [
         "chili",
@@ -905,31 +730,6 @@
       "tweet_id": 2135473595371635021,
       "urls": [
         "t.co\u2026"
-      ]
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "myth 9 6 item now drop outside of the last two bosse in the mythic worldcore raid midnight warcraft",
-      "tokens": [
-        "6",
-        "9",
-        "bosse",
-        "drop",
-        "item",
-        "last",
-        "midnight",
-        "myth",
-        "mythic",
-        "outside",
-        "raid",
-        "two",
-        "warcraft",
-        "worldcore"
-      ],
-      "ts": 1797973694,
-      "tweet_id": 2135482570213318732,
-      "urls": [
-        "t.co/7mTd1iMCTS"
       ]
     }
   ],
