@@ -1,0 +1,28 @@
+# ============================================================
+#  X handles to post into #wow-shit  (one handle per line)
+# ============================================================
+#
+#  HOW TO ADD OR REMOVE A HANDLE (right in GitHub's website):
+#   1. Open this file (handles.txt) in your GitHub repository.
+#   2. Click the pencil icon (Edit this file) at the top right.
+#   3. To ADD a handle: type it on a new line, without the @ sign.
+#      To REMOVE a handle: delete its line.
+#      To PAUSE a handle: put a # in front of it.
+#   4. Click "Commit changes...". The next scheduled run picks it up.
+#
+#  Notes:
+#   - A newly added handle is "seeded" on its first run: its current
+#     tweets are remembered but NOT posted, so the channel never gets
+#     flooded with old tweets. Only tweets posted after that show up.
+#   - Lines starting with # are comments and are ignored.
+#   - Capitalization does not matter (wowForeverInfo = WowForeverInfo).
+# ============================================================
+
+wowForeverInfo
+Razmosis
+
+# More handles you can turn on later (remove the # to enable):
+# Warcraft
+# WarcraftDevs
+# icyveins
+# ClipsForeverWoW

@@ -1,0 +1,52 @@
+# Posts new X (Twitter) posts from the handles in handles.txt to Discord.
+name: X to Discord (#wow-shit)
+
+on:
+  schedule:
+    # Every 15 minutes (GitHub may start scheduled runs a few minutes late).
+    # If this repository is PRIVATE, change '*/15' to '*/30' to stay under
+    # GitHub's 2,000 free Actions minutes per month (each run rounds up to 1 minute).
+    - cron: '*/15 * * * *'
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write # needed so the workflow can save state.json back to the repo
+
+# Never run two copies at the same time (avoids double posts).
+concurrency:
+  group: x-to-discord
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check feeds and post new tweets
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          # Set to "true" to also post retweets / replies.
+          INCLUDE_RETWEETS: "false"
+          INCLUDE_REPLIES: "false"
+        run: python3 feed_to_discord.py
+
+      - name: Save state.json
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain -- state.json)" ]; then
+            echo "state.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git commit -m "Update state.json [skip ci]"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          echo "Could not push state.json"
+          exit 1
