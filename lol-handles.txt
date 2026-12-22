@@ -1,0 +1,36 @@
+# ============================================================
+#  X handles to post into #lol-shit  (one handle per line)
+# ============================================================
+#
+#  HOW TO ADD OR REMOVE A HANDLE (right in GitHub's website):
+#   1. Open this file (lol-handles.txt) in your GitHub repository.
+#   2. Click the pencil icon (Edit this file) at the top right.
+#   3. To ADD a handle: type it on a new line, without the @ sign.
+#      To REMOVE a handle: delete its line.
+#      To PAUSE a handle: put a # in front of it.
+#   4. Click "Commit changes...". The next scheduled run picks it up.
+#
+#  Notes:
+#   - A newly added handle is "seeded" on its first run: its current
+#     tweets are remembered but NOT posted, so the channel never gets
+#     flooded with old tweets. Only tweets posted after that show up.
+#   - Lines starting with # are comments and are ignored.
+#   - Capitalization does not matter (LeagueOfLeaks = leagueofleaks).
+#   - This file is only used by the #lol-shit feed. The #wow-shit feed
+#     uses handles.txt, so editing this file never affects #wow-shit.
+# ============================================================
+
+# --- Guides / meta ---
+skillcapped_lol
+
+# --- Patch notes / balance ---
+RiotPhroxzon
+LeagueOfLegends
+
+# --- Upcoming skins / PBE / leaks ---
+SkinSpotlights
+LeagueOfLeaks
+
+# More handles you can turn on later (remove the # to enable):
+# Spideraxe30
+# LoLDev
