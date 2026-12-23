@@ -289,7 +289,7 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2135304364449234966,
+    "last_id": 2135727189584916904,
     "seen_ids": [
       1753886903122715036,
       2122736754260066725,
@@ -381,7 +381,8 @@
       2134219939875549330,
       2134350107432673330,
       2135073197934448838,
-      2135304364449234966
+      2135304364449234966,
+      2135727189584916904
     ]
   },
   "_recent_posts": [
@@ -500,6 +501,33 @@
       ],
       "ts": 1797935418,
       "tweet_id": 2135322026403561676,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "my wild rift video on window cleaner akshan will release asap currently just travel so i can t remotely edit and upload it atm",
+      "tokens": [
+        "akshan",
+        "asap",
+        "atm",
+        "can",
+        "cleaner",
+        "currently",
+        "edit",
+        "just",
+        "my",
+        "release",
+        "remotely",
+        "rift",
+        "so",
+        "travel",
+        "upload",
+        "video",
+        "wild",
+        "window"
+      ],
+      "ts": 1798032016,
+      "tweet_id": 2135727189584916904,
       "urls": []
     }
   ],
