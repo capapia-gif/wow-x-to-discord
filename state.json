@@ -812,10 +812,37 @@
       "ts": 1797991708,
       "tweet_id": 2135558124253954512,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "pvp swifty get smok by a warlock warlock kick my butt warrior vs warlock in a 1v1 goe exactly how you d expect wowforever media",
+      "tokens": [
+        "1v1",
+        "butt",
+        "exactly",
+        "expect",
+        "get",
+        "goe",
+        "how",
+        "kick",
+        "media",
+        "my",
+        "pvp",
+        "smok",
+        "swifty",
+        "vs",
+        "warlock",
+        "warrior",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798003081,
+      "tweet_id": 2135605827922952510,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135558124253954512,
+    "last_id": 2135605827922952510,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -908,7 +935,8 @@
       2135457830186742121,
       2135457880795164874,
       2135496444174053389,
-      2135558124253954512
+      2135558124253954512,
+      2135605827922952510
     ]
   }
 }
