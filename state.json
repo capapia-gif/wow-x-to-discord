@@ -1,6 +1,6 @@
 {
   "Razmosis": {
-    "last_id": 2135799879221813416,
+    "last_id": 2135868804672401846,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -94,7 +94,8 @@
       2135115233148452929,
       2135440633753932084,
       2135534977865392128,
-      2135799879221813416
+      2135799879221813416,
+      2135868804672401846
     ]
   },
   "Wowhead": {
@@ -199,58 +200,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "new xaryu give his brutally honest take on tomorrow s mage buff what i care about is how the class play the rotation and how it feel and this does noth for that wowforever",
-      "tokens": [
-        "about",
-        "brutally",
-        "buff",
-        "care",
-        "class",
-        "does",
-        "feel",
-        "give",
-        "his",
-        "honest",
-        "how",
-        "mage",
-        "noth",
-        "play",
-        "rotation",
-        "take",
-        "tomorrow",
-        "what",
-        "wowforever",
-        "xaryu"
-      ],
-      "ts": 1797891213,
-      "tweet_id": 2135136619678273916,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "sonya darkhollow the eighth boss of barrow deep has just been nerf forever warcraft",
-      "tokens": [
-        "barrow",
-        "been",
-        "boss",
-        "darkhollow",
-        "deep",
-        "eighth",
-        "forever",
-        "has",
-        "just",
-        "nerf",
-        "sonya",
-        "warcraft"
-      ],
-      "ts": 1797893395,
-      "tweet_id": 2135145772249497653,
-      "urls": [
-        "t.co/02e6mATeFm"
-      ]
-    },
     {
       "handle": "Wowhead",
       "norm_text": "another solo mage farm has been nerf this time target shaper s terrace forever warcraft",
@@ -754,6 +703,41 @@
       ],
       "ts": 1798054710,
       "tweet_id": 2135822375853969886,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "what you need for rank 14 in wow forever week by week win per week every price the 8 weekly quest and the bonus battleground until march 2 save it and send it to a friend you pvp with what rank are you wowforever worldofwarcraft",
+      "tokens": [
+        "14",
+        "2",
+        "8",
+        "battleground",
+        "bonus",
+        "every",
+        "forever",
+        "friend",
+        "march",
+        "need",
+        "per",
+        "price",
+        "pvp",
+        "quest",
+        "rank",
+        "save",
+        "send",
+        "until",
+        "week",
+        "weekly",
+        "what",
+        "win",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798065780,
+      "tweet_id": 2135868804672401846,
       "urls": []
     }
   ],
