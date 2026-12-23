@@ -739,10 +739,46 @@
       "ts": 1798065780,
       "tweet_id": 2135868804672401846,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "gold tech sodapoppin explain how warlock are making 400g per hour just sell summon you basically have an infinite line of customer never ending people that are going to get world buff wowforever",
+      "tokens": [
+        "400g",
+        "basically",
+        "buff",
+        "customer",
+        "ending",
+        "explain",
+        "get",
+        "going",
+        "gold",
+        "have",
+        "hour",
+        "how",
+        "infinite",
+        "just",
+        "line",
+        "making",
+        "never",
+        "people",
+        "per",
+        "sell",
+        "sodapoppin",
+        "summon",
+        "tech",
+        "warlock",
+        "world",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798067692,
+      "tweet_id": 2135876823418650852,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135822375853969886,
+    "last_id": 2135876823418650852,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -839,7 +875,8 @@
       2135605827922952510,
       2135750029352825081,
       2135767612810531259,
-      2135822375853969886
+      2135822375853969886,
+      2135876823418650852
     ]
   }
 }
