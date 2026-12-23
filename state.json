@@ -783,10 +783,39 @@
       "ts": 1797986189,
       "tweet_id": 2135534977865392128,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "water mafia pikaboo reveal how disgustingly low mage will go to make gold make 500 mage water for free and then leave the bg and then spam sell it in the citie wowforever",
+      "tokens": [
+        "500",
+        "bg",
+        "citie",
+        "disgustingly",
+        "free",
+        "go",
+        "gold",
+        "how",
+        "leave",
+        "low",
+        "mafia",
+        "mage",
+        "make",
+        "pikaboo",
+        "reveal",
+        "sell",
+        "spam",
+        "then",
+        "water",
+        "wowforever"
+      ],
+      "ts": 1797991708,
+      "tweet_id": 2135558124253954512,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135496444174053389,
+    "last_id": 2135558124253954512,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -878,7 +907,8 @@
       2135410792770252944,
       2135457830186742121,
       2135457880795164874,
-      2135496444174053389
+      2135496444174053389,
+      2135558124253954512
     ]
   }
 }
