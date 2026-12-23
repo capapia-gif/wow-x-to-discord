@@ -387,42 +387,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "SkinSpotlights",
-      "norm_text": "new sale end on monday 28 december 6 00 pm utc",
-      "tokens": [
-        "00",
-        "28",
-        "6",
-        "december",
-        "end",
-        "monday",
-        "pm",
-        "sale",
-        "utc"
-      ],
-      "ts": 1797876092,
-      "tweet_id": 2135073197934448838,
-      "urls": []
-    },
-    {
-      "handle": "LeagueOfLeaks",
-      "norm_text": "new weekly skin sale available until monday december 28 2026",
-      "tokens": [
-        "2026",
-        "28",
-        "available",
-        "december",
-        "monday",
-        "sale",
-        "skin",
-        "until",
-        "weekly"
-      ],
-      "ts": 1797876153,
-      "tweet_id": 2135073453510381655,
-      "urls": []
-    },
-    {
       "handle": "LeagueOfLeaks",
       "norm_text": "new china exclusive chroma splash art divine sword irelia cloudmist immortal journey soraka halcyon sacr sword janna windborn soar sword fiora aureate",
       "tokens": [
