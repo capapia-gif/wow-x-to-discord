@@ -1,6 +1,6 @@
 {
   "Razmosis": {
-    "last_id": 2135440633753932084,
+    "last_id": 2135534977865392128,
     "seen_ids": [
       2124950941262659634,
       2125020935384358987,
@@ -91,11 +91,12 @@
       2134703020852093414,
       2134921912040173713,
       2135115233148452929,
-      2135440633753932084
+      2135440633753932084,
+      2135534977865392128
     ]
   },
   "Wowhead": {
-    "last_id": 2135482570213318732,
+    "last_id": 2135538201511006259,
     "seen_ids": [
       2131400998287720630,
       2131448721497796915,
@@ -188,49 +189,11 @@
       2135463954336067880,
       2135468152628920678,
       2135473595371635021,
-      2135482570213318732
+      2135482570213318732,
+      2135538201511006259
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "warn stop fall for the wow token bait item 122270 has been in the shar classic client file since 2020 and wow forever since beta blizzard hasn t confirm a thing there are so many more thing to critique blizzard on that are actually in the game currently wowforever",
-      "tokens": [
-        "122270",
-        "2020",
-        "actually",
-        "bait",
-        "been",
-        "beta",
-        "blizzard",
-        "classic",
-        "client",
-        "confirm",
-        "critique",
-        "currently",
-        "fall",
-        "file",
-        "forever",
-        "game",
-        "has",
-        "hasn",
-        "item",
-        "many",
-        "shar",
-        "since",
-        "so",
-        "stop",
-        "there",
-        "thing",
-        "token",
-        "warn",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1797814168,
-      "tweet_id": 2134813468188647767,
-      "urls": []
-    },
     {
       "handle": "Razmosis",
       "norm_text": "part 3 5 old epic weapon got buff in wow forever ironfoe proc 2x vs orc brain hacker got 1 crit and glow brightwood staff 150 heal wowforever worldofwarcraft media",
@@ -782,6 +745,43 @@
       ],
       "ts": 1797977002,
       "tweet_id": 2135496444174053389,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "5 new companion pet you can get now in wow forever minfernal a secret wild chicken in hyjal a prairie wolf pup from a girl in orgrimmar spawn of grubthor and the frosty lashl which one are you gett first wowforever worldofwarcraft",
+      "tokens": [
+        "5",
+        "can",
+        "chicken",
+        "companion",
+        "first",
+        "forever",
+        "frosty",
+        "get",
+        "gett",
+        "girl",
+        "grubthor",
+        "hyjal",
+        "lashl",
+        "minfernal",
+        "one",
+        "orgrimmar",
+        "pet",
+        "prairie",
+        "pup",
+        "secret",
+        "spawn",
+        "which",
+        "wild",
+        "wolf",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1797986189,
+      "tweet_id": 2135534977865392128,
       "urls": []
     }
   ],
