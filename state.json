@@ -97,7 +97,7 @@
     ]
   },
   "Wowhead": {
-    "last_id": 2135737204399853774,
+    "last_id": 2135767394522206693,
     "seen_ids": [
       2131400998287720630,
       2131448721497796915,
@@ -192,7 +192,9 @@
       2135473595371635021,
       2135482570213318732,
       2135538201511006259,
-      2135737204399853774
+      2135737204399853774,
+      2135752305181970768,
+      2135767394522206693
     ]
   },
   "_recent_posts": [
@@ -781,10 +783,44 @@
       "ts": 1798037461,
       "tweet_id": 2135750029352825081,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "zf farm snupy show how to skip the zf gate and reset the bosse as a druid these bosse give such good loot it s pretty sick we can safely assume this is the next target for blizzard wowforever",
+      "tokens": [
+        "assume",
+        "blizzard",
+        "bosse",
+        "can",
+        "druid",
+        "farm",
+        "gate",
+        "give",
+        "good",
+        "how",
+        "loot",
+        "next",
+        "pretty",
+        "reset",
+        "safely",
+        "show",
+        "sick",
+        "skip",
+        "snupy",
+        "such",
+        "target",
+        "these",
+        "we",
+        "wowforever",
+        "zf"
+      ],
+      "ts": 1798041654,
+      "tweet_id": 2135767612810531259,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135750029352825081,
+    "last_id": 2135767612810531259,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -879,7 +915,8 @@
       2135496444174053389,
       2135558124253954512,
       2135605827922952510,
-      2135750029352825081
+      2135750029352825081,
+      2135767612810531259
     ]
   }
 }
