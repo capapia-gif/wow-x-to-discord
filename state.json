@@ -1,6 +1,6 @@
 {
   "Razmosis": {
-    "last_id": 2135534977865392128,
+    "last_id": 2135799879221813416,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -93,7 +93,8 @@
       2134921912040173713,
       2135115233148452929,
       2135440633753932084,
-      2135534977865392128
+      2135534977865392128,
+      2135799879221813416
     ]
   },
   "Wowhead": {
@@ -816,6 +817,37 @@
       ],
       "ts": 1798041654,
       "tweet_id": 2135767612810531259,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "the full epic tier 0 5 questline in wow forever for all classe 5 stop on the map and what you get at each one which class are you upgrad first wowforever worldofwarcraft",
+      "tokens": [
+        "0",
+        "5",
+        "class",
+        "classe",
+        "each",
+        "epic",
+        "first",
+        "forever",
+        "full",
+        "get",
+        "map",
+        "one",
+        "questline",
+        "stop",
+        "tier",
+        "upgrad",
+        "what",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798049347,
+      "tweet_id": 2135799879221813416,
       "urls": []
     }
   ],
