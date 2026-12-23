@@ -200,52 +200,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "wowForeverInfo",
-      "norm_text": "mage buff mage buff land tomorrow in wow forever where is frost blizzard is buff fire and arcane damage with weekly maintenance on december 22 pyroblast non periodic impact 11 fire blast base 9 fireball non periodic impact 13 scorch 12 arcane missile 13 arcane blast 14 arcane wrath 19 more class change expect in january wowforever",
-      "tokens": [
-        "11",
-        "12",
-        "13",
-        "14",
-        "19",
-        "22",
-        "9",
-        "arcane",
-        "base",
-        "blast",
-        "blizzard",
-        "buff",
-        "change",
-        "class",
-        "damage",
-        "december",
-        "expect",
-        "fire",
-        "fireball",
-        "forever",
-        "frost",
-        "impact",
-        "january",
-        "land",
-        "mage",
-        "maintenance",
-        "missile",
-        "non",
-        "periodic",
-        "pyroblast",
-        "scorch",
-        "tomorrow",
-        "weekly",
-        "where",
-        "wow",
-        "wowforever",
-        "wrath"
-      ],
-      "ts": 1797880460,
-      "tweet_id": 2135091515588518146,
-      "urls": []
-    },
-    {
       "handle": "Razmosis",
       "norm_text": "8 epic quest reward in wow forever and where they start incl the new secret quest for quel shalla from barrow deep which epic are you going for first wowforever worldofwarcraft media",
       "tokens": [
@@ -800,10 +754,42 @@
       "ts": 1798049347,
       "tweet_id": 2135799879221813416,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "dad gamer xaryu defend the dad gamer say the game was literally made for them they quit retail because it s way too hard and sweaty it s quite literally for them it s why they made the game in the first place wowforever",
+      "tokens": [
+        "because",
+        "dad",
+        "defend",
+        "first",
+        "game",
+        "gamer",
+        "hard",
+        "literally",
+        "made",
+        "place",
+        "quit",
+        "quite",
+        "retail",
+        "say",
+        "sweaty",
+        "them",
+        "they",
+        "too",
+        "was",
+        "way",
+        "why",
+        "wowforever",
+        "xaryu"
+      ],
+      "ts": 1798054710,
+      "tweet_id": 2135822375853969886,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135767612810531259,
+    "last_id": 2135822375853969886,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -899,7 +885,8 @@
       2135558124253954512,
       2135605827922952510,
       2135750029352825081,
-      2135767612810531259
+      2135767612810531259,
+      2135822375853969886
     ]
   }
 }
