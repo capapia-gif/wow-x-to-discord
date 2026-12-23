@@ -200,55 +200,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "Wowhead",
-      "norm_text": "blizzard has address the rumor on social media regard the wow token in forever once again confirm that there are no plan for the token to be added to the game warcraft wowforever",
-      "tokens": [
-        "added",
-        "address",
-        "again",
-        "blizzard",
-        "confirm",
-        "forever",
-        "game",
-        "has",
-        "media",
-        "no",
-        "once",
-        "plan",
-        "regard",
-        "rumor",
-        "social",
-        "there",
-        "token",
-        "warcraft",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1797877222,
-      "tweet_id": 2135077936264774130,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "mage are gett some buff with the weekly maintenance tomorrow forever warcraft",
-      "tokens": [
-        "buff",
-        "forever",
-        "gett",
-        "mage",
-        "maintenance",
-        "some",
-        "tomorrow",
-        "warcraft",
-        "weekly"
-      ],
-      "ts": 1797879751,
-      "tweet_id": 2135088543672451544,
-      "urls": [
-        "t.co/M3H8b73XuE"
-      ]
-    },
-    {
       "handle": "wowForeverInfo",
       "norm_text": "mage buff mage buff land tomorrow in wow forever where is frost blizzard is buff fire and arcane damage with weekly maintenance on december 22 pyroblast non periodic impact 11 fire blast base 9 fireball non periodic impact 13 scorch 12 arcane missile 13 arcane blast 14 arcane wrath 19 more class change expect in january wowforever",
       "tokens": [
