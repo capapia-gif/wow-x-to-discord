@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136065427658698760,
+    "last_id": 2136144962198634945,
     "seen_ids": [
       2134775221223645589,
       2134871031122743798,
@@ -22,11 +22,12 @@
       2135850575853945228,
       2135908278580215962,
       2135992071345287325,
-      2136065427658698760
+      2136065427658698760,
+      2136144962198634945
     ]
   },
   "Razmosis": {
-    "last_id": 2136036413875314910,
+    "last_id": 2136146745650508157,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -122,7 +123,9 @@
       2135534977865392128,
       2135799879221813416,
       2135868804672401846,
-      2136036413875314910
+      2136036413875314910,
+      2136145320744497240,
+      2136146745650508157
     ]
   },
   "Wowhead": {
@@ -228,28 +231,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Wowhead",
-      "norm_text": "for the first time in wow forever the weekly gold quest ask player to complete stratholme and scholomance forever warcraft",
-      "tokens": [
-        "ask",
-        "complete",
-        "first",
-        "forever",
-        "gold",
-        "player",
-        "quest",
-        "scholomance",
-        "stratholme",
-        "time",
-        "warcraft",
-        "weekly",
-        "wow"
-      ],
-      "ts": 1797957252,
-      "tweet_id": 2135413605759844507,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "the full wow forever pug experience in one clip ninja loot boe sketchy raid leader and a boss troll pull into a bubble hearth while everyone leave mid raid yo i m never join a pug ever again how long before you queue up for the next one credit wowhub on youtube",
@@ -1193,6 +1174,103 @@
       ],
       "ts": 1798127669,
       "tweet_id": 2136128386502479885,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "someone gift 1 000 sub in one click in the middle of a battleground 5 000 from one viewer his warrior just stood there while he scream into the mic",
+      "tokens": [
+        "000",
+        "1",
+        "5",
+        "battleground",
+        "click",
+        "gift",
+        "he",
+        "his",
+        "into",
+        "just",
+        "mic",
+        "middle",
+        "one",
+        "scream",
+        "someone",
+        "stood",
+        "sub",
+        "there",
+        "viewer",
+        "warrior",
+        "while"
+      ],
+      "ts": 1798131621,
+      "tweet_id": 2136144962198634945,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "hunter phase 1 raid bis in wow forever bm mm and survival with the boss enchant and an easier alt for every slot all hit capp no rank 14 gear which spec are you wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "14",
+        "alt",
+        "bis",
+        "bm",
+        "boss",
+        "capp",
+        "easier",
+        "enchant",
+        "every",
+        "forever",
+        "gear",
+        "hit",
+        "hunter",
+        "mm",
+        "no",
+        "phase",
+        "raid",
+        "rank",
+        "slot",
+        "spec",
+        "survival",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798131706,
+      "tweet_id": 2136145320744497240,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "what it cost to level every profession from 1 to 300 in wow forever every item how many you need and real ah price for us and eu what did your cost you wowforever wowgold",
+      "tokens": [
+        "1",
+        "300",
+        "ah",
+        "cost",
+        "did",
+        "eu",
+        "every",
+        "forever",
+        "how",
+        "item",
+        "level",
+        "many",
+        "need",
+        "price",
+        "profession",
+        "real",
+        "us",
+        "what",
+        "wow",
+        "wowforever",
+        "wowgold",
+        "you"
+      ],
+      "ts": 1798132046,
+      "tweet_id": 2136146745650508157,
       "urls": []
     }
   ],
