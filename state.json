@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136144962198634945,
+    "last_id": 2136203050276585563,
     "seen_ids": [
       2134775221223645589,
       2134871031122743798,
@@ -23,7 +23,8 @@
       2135908278580215962,
       2135992071345287325,
       2136065427658698760,
-      2136144962198634945
+      2136144962198634945,
+      2136203050276585563
     ]
   },
   "Razmosis": {
@@ -232,77 +233,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "a wow forever player say a stranger warn them to be careful what you open in your mailbox day later random mooncloth show up by mail they say they return it report the player and still got a 1 month suspension for abuse of economy should blizzard protect player target like this credit u adverb verb 123 on reddit",
-      "tokens": [
-        "1",
-        "123",
-        "abuse",
-        "adverb",
-        "blizzard",
-        "careful",
-        "credit",
-        "day",
-        "economy",
-        "forever",
-        "got",
-        "later",
-        "like",
-        "mail",
-        "mailbox",
-        "month",
-        "mooncloth",
-        "open",
-        "player",
-        "protect",
-        "random",
-        "reddit",
-        "report",
-        "return",
-        "say",
-        "should",
-        "show",
-        "still",
-        "stranger",
-        "suspension",
-        "target",
-        "them",
-        "they",
-        "up",
-        "verb",
-        "warn",
-        "what",
-        "wow",
-        "you"
-      ],
-      "ts": 1797970366,
-      "tweet_id": 2135468609434435774,
-      "urls": []
-    },
-    {
-      "handle": "Wowhead",
-      "norm_text": "in today s hotfixe there are some nerf to some dragonbreath chili and oil consumable in wow forever forever warcraft",
-      "tokens": [
-        "chili",
-        "consumable",
-        "dragonbreath",
-        "forever",
-        "hotfixe",
-        "nerf",
-        "oil",
-        "some",
-        "there",
-        "today",
-        "warcraft",
-        "wow"
-      ],
-      "ts": 1797971554,
-      "tweet_id": 2135473595371635021,
-      "urls": [
-        "t.co\u2026"
-      ]
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "snip ziqo can t level for 10 second on his rogue without gett jump by half the server damn that is a lot of people should this be bannable behavior or is this the nature of world pvp wowforever media",
@@ -1097,10 +1027,63 @@
       "ts": 1798132046,
       "tweet_id": 2136146745650508157,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "pvp sonii deliver the christmas crit to the bg is warrior back or just when cds are popp with a pocket healer wowforever",
+      "tokens": [
+        "back",
+        "bg",
+        "cds",
+        "christmas",
+        "crit",
+        "deliver",
+        "healer",
+        "just",
+        "pocket",
+        "popp",
+        "pvp",
+        "sonii",
+        "warrior",
+        "when",
+        "wowforever"
+      ],
+      "ts": 1798144427,
+      "tweet_id": 2136198676733477073,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "paladin was just watch a 1v1 in gurubashi arena tried to heal himself and heal one of the fighter the heal hit for 1 306 the guy won with 1 329 hp left",
+      "tokens": [
+        "1",
+        "1v1",
+        "306",
+        "329",
+        "arena",
+        "fighter",
+        "gurubashi",
+        "guy",
+        "heal",
+        "himself",
+        "hit",
+        "hp",
+        "just",
+        "left",
+        "one",
+        "paladin",
+        "tried",
+        "was",
+        "watch",
+        "won"
+      ],
+      "ts": 1798145470,
+      "tweet_id": 2136203050276585563,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136128386502479885,
+    "last_id": 2136198676733477073,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1200,7 +1183,8 @@
       2135822375853969886,
       2135876823418650852,
       2135944308473889068,
-      2136128386502479885
+      2136128386502479885,
+      2136198676733477073
     ]
   }
 }
