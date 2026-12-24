@@ -793,10 +793,46 @@
       "ts": 1798105741,
       "tweet_id": 2136036413875314910,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "hot take ahmpy say dev need to tell the dad gamer to f ck off then there is his five character multi box setup i have five wow client open at the same time wowforever media",
+      "tokens": [
+        "ahmpy",
+        "box",
+        "character",
+        "ck",
+        "client",
+        "dad",
+        "dev",
+        "five",
+        "gamer",
+        "have",
+        "his",
+        "hot",
+        "media",
+        "multi",
+        "need",
+        "off",
+        "open",
+        "same",
+        "say",
+        "setup",
+        "take",
+        "tell",
+        "then",
+        "there",
+        "time",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798127669,
+      "tweet_id": 2136128386502479885,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135944308473889068,
+    "last_id": 2136128386502479885,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -895,7 +931,8 @@
       2135767612810531259,
       2135822375853969886,
       2135876823418650852,
-      2135944308473889068
+      2135944308473889068,
+      2136128386502479885
     ]
   }
 }
