@@ -30,9 +30,9 @@
 wowForeverInfo
 Razmosis
 Wowhead | include: forever, wowforever, wow-forever, wowhead.com/forever | exclude: #midnight
+ClipsForeverWoW
 
 # More handles you can turn on later (remove the # to enable):
 # Warcraft
 # WarcraftDevs
 # icyveins
-# ClipsForeverWoW
