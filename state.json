@@ -1,6 +1,6 @@
 {
   "Razmosis": {
-    "last_id": 2135868804672401846,
+    "last_id": 2136036413875314910,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -95,7 +95,8 @@
       2135440633753932084,
       2135534977865392128,
       2135799879221813416,
-      2135868804672401846
+      2135868804672401846,
+      2136036413875314910
     ]
   },
   "Wowhead": {
@@ -755,6 +756,41 @@
       ],
       "ts": 1798083781,
       "tweet_id": 2135944308473889068,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "5 mage weapon in wow forever hardest to easiest key to the kingdom hand of edward the odd sageblade whiteout or crackl staff and staff of sorrow 56 from mope which one are you farm first wowforever worldofwarcraft",
+      "tokens": [
+        "5",
+        "56",
+        "crackl",
+        "easiest",
+        "edward",
+        "farm",
+        "first",
+        "forever",
+        "hand",
+        "hardest",
+        "key",
+        "kingdom",
+        "mage",
+        "mope",
+        "odd",
+        "one",
+        "sageblade",
+        "sorrow",
+        "staff",
+        "weapon",
+        "which",
+        "whiteout",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798105741,
+      "tweet_id": 2136036413875314910,
       "urls": []
     }
   ],
