@@ -201,60 +201,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "Wowhead",
-      "norm_text": "another solo mage farm has been nerf this time target shaper s terrace forever warcraft",
-      "tokens": [
-        "another",
-        "been",
-        "farm",
-        "forever",
-        "has",
-        "mage",
-        "nerf",
-        "shaper",
-        "solo",
-        "target",
-        "terrace",
-        "time",
-        "warcraft"
-      ],
-      "ts": 1797909262,
-      "tweet_id": 2135212322797084858,
-      "urls": [
-        "t.co/Z2DlMVN7YN"
-      ]
-    },
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "retail dead pikaboo say play any version of wow beside forever right now is insane do not even try to consider play another version that s all there is to say about it wowforever",
-      "tokens": [
-        "about",
-        "another",
-        "any",
-        "beside",
-        "consider",
-        "dead",
-        "do",
-        "even",
-        "forever",
-        "insane",
-        "not",
-        "pikaboo",
-        "play",
-        "retail",
-        "right",
-        "say",
-        "there",
-        "try",
-        "version",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1797911964,
-      "tweet_id": 2135223653210165725,
-      "urls": []
-    },
-    {
       "handle": "wowForeverInfo",
       "norm_text": "nerf blizzard has hotfix the solo mage gold farm in shaper s terrace that was earn 150 to 180 gold per hour lasher now cast poison bolt with player report additional rang abilitie like chain lightn zf gate skip is next wowforever",
       "tokens": [
@@ -775,10 +721,45 @@
       "ts": 1798067692,
       "tweet_id": 2135876823418650852,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "hot take ahmpy say dev need to tell the dad gamer to f ck off then there is his five character multi box setup i have five wow client open at the same time wowforever",
+      "tokens": [
+        "ahmpy",
+        "box",
+        "character",
+        "ck",
+        "client",
+        "dad",
+        "dev",
+        "five",
+        "gamer",
+        "have",
+        "his",
+        "hot",
+        "multi",
+        "need",
+        "off",
+        "open",
+        "same",
+        "say",
+        "setup",
+        "take",
+        "tell",
+        "then",
+        "there",
+        "time",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798083781,
+      "tweet_id": 2135944308473889068,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2135876823418650852,
+    "last_id": 2135944308473889068,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -876,7 +857,8 @@
       2135750029352825081,
       2135767612810531259,
       2135822375853969886,
-      2135876823418650852
+      2135876823418650852,
+      2135944308473889068
     ]
   }
 }
