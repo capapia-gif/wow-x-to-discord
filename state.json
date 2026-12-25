@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136543815376773298,
+    "last_id": 2136584692342182265,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -115,7 +115,8 @@
       2136439484409364912,
       2136513294160527851,
       2136513337215070687,
-      2136543815376773298
+      2136543815376773298,
+      2136584692342182265
     ]
   },
   "Razmosis": {
@@ -1236,6 +1237,54 @@
         "xcopy.uk/WowForeverInfo/status/2136576749718892689",
         "xcopy.uk/search?f=tweets&q=%23WoWForever"
       ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "faking your own death out loud to fool a stream sniper should not work this well was at 12 hp when he hit feign death and told his stream i m dead while the rogue stood over his body he threw in a good job dude you re insane then got up and kill him media",
+      "tokens": [
+        "12",
+        "body",
+        "dead",
+        "death",
+        "dude",
+        "faking",
+        "feign",
+        "fool",
+        "good",
+        "got",
+        "he",
+        "him",
+        "his",
+        "hit",
+        "hp",
+        "insane",
+        "job",
+        "kill",
+        "loud",
+        "media",
+        "not",
+        "over",
+        "own",
+        "re",
+        "rogue",
+        "should",
+        "sniper",
+        "stood",
+        "stream",
+        "then",
+        "threw",
+        "told",
+        "up",
+        "was",
+        "well",
+        "when",
+        "while",
+        "work",
+        "you"
+      ],
+      "ts": 1798236461,
+      "tweet_id": 2136584692342182265,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
