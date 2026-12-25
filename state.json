@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136513337215070687,
+    "last_id": 2136543815376773298,
     "seen_ids": [
       2131736591844397434,
       2131765130165944504,
@@ -97,7 +97,8 @@
       2136354871322288609,
       2136439484409364912,
       2136513294160527851,
-      2136513337215070687
+      2136513337215070687,
+      2136543815376773298
     ]
   },
   "Razmosis": {
@@ -1118,6 +1119,46 @@
       ],
       "ts": 1798219438,
       "tweet_id": 2136513294160527851,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "gank a guy with full world buff on christmas eve is just evil he was just pass through gadgetzan until decid to kill him right there in the middle of town if someone kill me outside of dire maul i m report you for terrorism",
+      "tokens": [
+        "buff",
+        "christmas",
+        "decid",
+        "dire",
+        "eve",
+        "evil",
+        "full",
+        "gadgetzan",
+        "gank",
+        "guy",
+        "he",
+        "him",
+        "if",
+        "just",
+        "kill",
+        "maul",
+        "me",
+        "middle",
+        "outside",
+        "pass",
+        "report",
+        "right",
+        "someone",
+        "terrorism",
+        "there",
+        "through",
+        "town",
+        "until",
+        "was",
+        "world",
+        "you"
+      ],
+      "ts": 1798226715,
+      "tweet_id": 2136543815376773298,
       "urls": []
     }
   ],
