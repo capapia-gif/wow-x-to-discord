@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136258355660312744,
+    "last_id": 2136354871322288609,
     "seen_ids": [
       2131736591844397434,
       2131765130165944504,
@@ -93,7 +93,8 @@
       2136065427658698760,
       2136144962198634945,
       2136203050276585563,
-      2136258355660312744
+      2136258355660312744,
+      2136354871322288609
     ]
   },
   "Razmosis": {
@@ -303,47 +304,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "don t disenchant this curs glaive if it drop for you in barrow deep it take 11 stamina off you and give noth back until a secret quest and a hidden 9 boss turn it into quel shalla are you giving it to a rogue or a warrior credit skycoach on youtube",
-      "tokens": [
-        "11",
-        "9",
-        "back",
-        "barrow",
-        "boss",
-        "credit",
-        "curs",
-        "deep",
-        "disenchant",
-        "don",
-        "drop",
-        "give",
-        "giving",
-        "glaive",
-        "hidden",
-        "if",
-        "into",
-        "noth",
-        "off",
-        "quel",
-        "quest",
-        "rogue",
-        "secret",
-        "shalla",
-        "skycoach",
-        "stamina",
-        "take",
-        "turn",
-        "until",
-        "warrior",
-        "you",
-        "youtube"
-      ],
-      "ts": 1798008127,
-      "tweet_id": 2135626991013372162,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "the rogue dmt solo farm got nerf and won t say which streamer he s blam then a guy in his raid goe i blame pikaboo",
@@ -1079,6 +1039,34 @@
       ],
       "ts": 1798172371,
       "tweet_id": 2136315879927492620,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "rogue was solo king gordok on a 96g an hour dire maul farm and died to a fear with the boss at 9 we just lost all of our buff it s over",
+      "tokens": [
+        "9",
+        "96g",
+        "boss",
+        "buff",
+        "died",
+        "dire",
+        "farm",
+        "fear",
+        "gordok",
+        "hour",
+        "just",
+        "king",
+        "lost",
+        "maul",
+        "over",
+        "rogue",
+        "solo",
+        "was",
+        "we"
+      ],
+      "ts": 1798181667,
+      "tweet_id": 2136354871322288609,
       "urls": []
     }
   ],
