@@ -429,34 +429,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "someone made uber for warlock summon in wow forever paid 4 gold for a ride to dire maul and the addon asked him to rate his driver",
-      "tokens": [
-        "4",
-        "addon",
-        "asked",
-        "dire",
-        "driver",
-        "forever",
-        "gold",
-        "him",
-        "his",
-        "made",
-        "maul",
-        "paid",
-        "rate",
-        "ride",
-        "someone",
-        "summon",
-        "uber",
-        "warlock",
-        "wow"
-      ],
-      "ts": 1798061434,
-      "tweet_id": 2135850575853945228,
-      "urls": []
-    },
-    {
       "handle": "Razmosis",
       "norm_text": "what you need for rank 14 in wow forever week by week win per week every price the 8 weekly quest and the bonus battleground until march 2 save it and send it to a friend you pvp with what rank are you wowforever worldofwarcraft",
       "tokens": [
@@ -1234,10 +1206,40 @@
       "ts": 1798226715,
       "tweet_id": 2136543815376773298,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "grief payo mind control a paladin into elite guard and it backfire instantly we mind control bring them here vanish net easy clap wowforever",
+      "tokens": [
+        "backfire",
+        "bring",
+        "clap",
+        "control",
+        "easy",
+        "elite",
+        "grief",
+        "guard",
+        "instantly",
+        "into",
+        "mind",
+        "net",
+        "paladin",
+        "payo",
+        "them",
+        "vanish",
+        "we",
+        "wowforever"
+      ],
+      "ts": 1798234567,
+      "tweet_id": 2136576749718892689,
+      "urls": [
+        "xcopy.uk/WowForeverInfo/status/2136576749718892689",
+        "xcopy.uk/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136498555552727195,
+    "last_id": 2136576749718892689,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1341,7 +1343,8 @@
       2136198676733477073,
       2136255293944455633,
       2136315879927492620,
-      2136498555552727195
+      2136498555552727195,
+      2136576749718892689
     ]
   }
 }
