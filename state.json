@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136203050276585563,
+    "last_id": 2136258355660312744,
     "seen_ids": [
       2131736591844397434,
       2131765130165944504,
@@ -92,11 +92,12 @@
       2135992071345287325,
       2136065427658698760,
       2136144962198634945,
-      2136203050276585563
+      2136203050276585563,
+      2136258355660312744
     ]
   },
   "Razmosis": {
-    "last_id": 2136146745650508157,
+    "last_id": 2136273219909017933,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -194,7 +195,8 @@
       2135868804672401846,
       2136036413875314910,
       2136145320744497240,
-      2136146745650508157
+      2136146745650508157,
+      2136273219909017933
     ]
   },
   "Wowhead": {
@@ -301,78 +303,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Razmosis",
-      "norm_text": "5 new companion pet you can get now in wow forever minfernal a secret wild chicken in hyjal a prairie wolf pup from a girl in orgrimmar spawn of grubthor and the frosty lashl which one are you gett first wowforever worldofwarcraft",
-      "tokens": [
-        "5",
-        "can",
-        "chicken",
-        "companion",
-        "first",
-        "forever",
-        "frosty",
-        "get",
-        "gett",
-        "girl",
-        "grubthor",
-        "hyjal",
-        "lashl",
-        "minfernal",
-        "one",
-        "orgrimmar",
-        "pet",
-        "prairie",
-        "pup",
-        "secret",
-        "spawn",
-        "which",
-        "wild",
-        "wolf",
-        "worldofwarcraft",
-        "wow",
-        "wowforever",
-        "you"
-      ],
-      "ts": 1797986189,
-      "tweet_id": 2135534977865392128,
-      "urls": []
-    },
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "skyborne rogue dropp out of the sky is unfair he glide off the lumber mill in arathi basin and land right on top of the blacksmith is the skyborne slow fall too strong in bgs credit u time finger 5426 on reddit",
-      "tokens": [
-        "5426",
-        "arathi",
-        "basin",
-        "bgs",
-        "blacksmith",
-        "credit",
-        "dropp",
-        "fall",
-        "finger",
-        "glide",
-        "he",
-        "land",
-        "lumber",
-        "mill",
-        "off",
-        "reddit",
-        "right",
-        "rogue",
-        "sky",
-        "skyborne",
-        "slow",
-        "strong",
-        "time",
-        "too",
-        "top",
-        "unfair"
-      ],
-      "ts": 1797988525,
-      "tweet_id": 2135544772899062008,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "water mafia pikaboo reveal how disgustingly low mage will go to make gold make 500 mage water for free and then leave the bg and then spam sell it in the citie wowforever",
@@ -1077,10 +1007,113 @@
       "ts": 1798145470,
       "tweet_id": 2136203050276585563,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "zf farm pilav show how to skip the zf gate and reset the bosse as a warrior because you re a warrior you re a legendary player you can just f cking charge now wowforever",
+      "tokens": [
+        "because",
+        "bosse",
+        "can",
+        "charge",
+        "cking",
+        "farm",
+        "gate",
+        "how",
+        "just",
+        "legendary",
+        "pilav",
+        "player",
+        "re",
+        "reset",
+        "show",
+        "skip",
+        "warrior",
+        "wowforever",
+        "you",
+        "zf"
+      ],
+      "ts": 1798157926,
+      "tweet_id": 2136255293944455633,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "level 42 paladin walk up to a level 60 mage in badland said so let s try it and won the 1v1 he s level 60 bro there s no way can t tell if paladin is completely broken or if that mage was an actual bot",
+      "tokens": [
+        "1v1",
+        "42",
+        "60",
+        "actual",
+        "badland",
+        "bot",
+        "bro",
+        "broken",
+        "can",
+        "completely",
+        "he",
+        "if",
+        "let",
+        "level",
+        "mage",
+        "no",
+        "paladin",
+        "said",
+        "so",
+        "tell",
+        "there",
+        "try",
+        "up",
+        "walk",
+        "was",
+        "way",
+        "won"
+      ],
+      "ts": 1798158656,
+      "tweet_id": 2136258355660312744,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "warrior phase 1 raid bis in wow forever arm fury and prot with the boss enchant and an easier alt for every slot hit capp 440 defense no rank 14 gear which spec are you wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "14",
+        "440",
+        "alt",
+        "arm",
+        "bis",
+        "boss",
+        "capp",
+        "defense",
+        "easier",
+        "enchant",
+        "every",
+        "forever",
+        "fury",
+        "gear",
+        "hit",
+        "no",
+        "phase",
+        "prot",
+        "raid",
+        "rank",
+        "slot",
+        "spec",
+        "warrior",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798162200,
+      "tweet_id": 2136273219909017933,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136198676733477073,
+    "last_id": 2136255293944455633,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1181,7 +1214,8 @@
       2135876823418650852,
       2135944308473889068,
       2136128386502479885,
-      2136198676733477073
+      2136198676733477073,
+      2136255293944455633
     ]
   }
 }
