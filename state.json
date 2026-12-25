@@ -1074,10 +1074,43 @@
       "ts": 1798201840,
       "tweet_id": 2136439484409364912,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "pug life sequisha lose it on a tank who has 28 000 sqft and still almost wipe the raid what are you doing bro this motherf cker walk backward like that wowforever",
+      "tokens": [
+        "000",
+        "28",
+        "almost",
+        "backward",
+        "bro",
+        "cker",
+        "doing",
+        "has",
+        "life",
+        "like",
+        "lose",
+        "motherf",
+        "pug",
+        "raid",
+        "sequisha",
+        "sqft",
+        "still",
+        "tank",
+        "walk",
+        "what",
+        "who",
+        "wipe",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798215924,
+      "tweet_id": 2136498555552727195,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136315879927492620,
+    "last_id": 2136498555552727195,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1180,7 +1213,8 @@
       2136128386502479885,
       2136198676733477073,
       2136255293944455633,
-      2136315879927492620
+      2136315879927492620,
+      2136498555552727195
     ]
   }
 }
