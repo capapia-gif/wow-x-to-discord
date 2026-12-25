@@ -308,18 +308,6 @@
   "_recent_posts": [
     {
       "handle": "wowForeverInfo",
-      "norm_text": "count down the day",
-      "tokens": [
-        "count",
-        "day",
-        "down"
-      ],
-      "ts": 1798037461,
-      "tweet_id": 2135750029352825081,
-      "urls": []
-    },
-    {
-      "handle": "wowForeverInfo",
       "norm_text": "zf farm snupy show how to skip the zf gate and reset the bosse as a druid these bosse give such good loot it s pretty sick we can safely assume this is the next target for blizzard wowforever",
       "tokens": [
         "assume",
