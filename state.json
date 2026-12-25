@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136354871322288609,
+    "last_id": 2136439484409364912,
     "seen_ids": [
       2131736591844397434,
       2131765130165944504,
@@ -94,11 +94,12 @@
       2136144962198634945,
       2136203050276585563,
       2136258355660312744,
-      2136354871322288609
+      2136354871322288609,
+      2136439484409364912
     ]
   },
   "Razmosis": {
-    "last_id": 2136273219909017933,
+    "last_id": 2136438156224327853,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -197,7 +198,8 @@
       2136036413875314910,
       2136145320744497240,
       2136146745650508157,
-      2136273219909017933
+      2136273219909017933,
+      2136438156224327853
     ]
   },
   "Wowhead": {
@@ -304,34 +306,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "the rogue dmt solo farm got nerf and won t say which streamer he s blam then a guy in his raid goe i blame pikaboo",
-      "tokens": [
-        "blam",
-        "blame",
-        "dmt",
-        "farm",
-        "goe",
-        "got",
-        "guy",
-        "he",
-        "his",
-        "nerf",
-        "pikaboo",
-        "raid",
-        "rogue",
-        "say",
-        "solo",
-        "streamer",
-        "then",
-        "which",
-        "won"
-      ],
-      "ts": 1798027213,
-      "tweet_id": 2135707042518041083,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "count down the day",
@@ -1067,6 +1041,84 @@
       ],
       "ts": 1798181667,
       "tweet_id": 2136354871322288609,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "paladin phase 1 raid bis in wow forever holy prot and ret with the boss enchant an easier alt and full stat for every spec 865 heal 441 defense 956 attack power no rank 14 gear which spec are you wowforever worldofwarcraft media",
+      "tokens": [
+        "1",
+        "14",
+        "441",
+        "865",
+        "956",
+        "alt",
+        "attack",
+        "bis",
+        "boss",
+        "defense",
+        "easier",
+        "enchant",
+        "every",
+        "forever",
+        "full",
+        "gear",
+        "heal",
+        "holy",
+        "media",
+        "no",
+        "paladin",
+        "phase",
+        "power",
+        "prot",
+        "raid",
+        "rank",
+        "ret",
+        "spec",
+        "stat",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798201524,
+      "tweet_id": 2136438156224327853,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "6 140 damage in one crit is actually illegal popp recklessness and sweep strike in warsong gulch and couldn t even believe what show up on his screen dude that was a 6 000 crit what the hell bro",
+      "tokens": [
+        "000",
+        "140",
+        "6",
+        "actually",
+        "believe",
+        "bro",
+        "couldn",
+        "crit",
+        "damage",
+        "dude",
+        "even",
+        "gulch",
+        "hell",
+        "his",
+        "illegal",
+        "one",
+        "popp",
+        "recklessness",
+        "screen",
+        "show",
+        "strike",
+        "sweep",
+        "up",
+        "warsong",
+        "was",
+        "what"
+      ],
+      "ts": 1798201840,
+      "tweet_id": 2136439484409364912,
       "urls": []
     }
   ],
