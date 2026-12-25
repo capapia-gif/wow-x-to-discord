@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136439484409364912,
+    "last_id": 2136513337215070687,
     "seen_ids": [
       2131736591844397434,
       2131765130165944504,
@@ -95,7 +95,9 @@
       2136203050276585563,
       2136258355660312744,
       2136354871322288609,
-      2136439484409364912
+      2136439484409364912,
+      2136513294160527851,
+      2136513337215070687
     ]
   },
   "Razmosis": {
@@ -1106,6 +1108,47 @@
       ],
       "ts": 1798215924,
       "tweet_id": 2136498555552727195,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "3 of the best solo gold farm in wow forever died in 5 day none of them were in the patch note so we check the auction house price really are fall but not for the reason people are fight about full video below",
+      "tokens": [
+        "3",
+        "5",
+        "about",
+        "auction",
+        "below",
+        "best",
+        "but",
+        "check",
+        "day",
+        "died",
+        "fall",
+        "farm",
+        "fight",
+        "forever",
+        "full",
+        "gold",
+        "house",
+        "none",
+        "not",
+        "note",
+        "patch",
+        "people",
+        "price",
+        "really",
+        "reason",
+        "so",
+        "solo",
+        "them",
+        "video",
+        "we",
+        "were",
+        "wow"
+      ],
+      "ts": 1798219438,
+      "tweet_id": 2136513294160527851,
       "urls": []
     }
   ],
