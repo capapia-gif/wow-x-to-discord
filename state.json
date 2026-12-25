@@ -1081,10 +1081,36 @@
       "ts": 1798162200,
       "tweet_id": 2136273219909017933,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "forever cc sodapoppin show the current state of pvp in 23 second fear incapacitat silenc the fun just never end wowforever",
+      "tokens": [
+        "23",
+        "cc",
+        "current",
+        "end",
+        "fear",
+        "forever",
+        "fun",
+        "incapacitat",
+        "just",
+        "never",
+        "pvp",
+        "second",
+        "show",
+        "silenc",
+        "sodapoppin",
+        "state",
+        "wowforever"
+      ],
+      "ts": 1798172371,
+      "tweet_id": 2136315879927492620,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136255293944455633,
+    "last_id": 2136315879927492620,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1186,7 +1212,8 @@
       2135944308473889068,
       2136128386502479885,
       2136198676733477073,
-      2136255293944455633
+      2136255293944455633,
+      2136315879927492620
     ]
   }
 }
