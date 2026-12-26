@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136716805074731071,
+    "last_id": 2136752914102173827,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -118,7 +118,8 @@
       2136543815376773298,
       2136584692342182265,
       2136632331255353510,
-      2136716805074731071
+      2136716805074731071,
+      2136752914102173827
     ]
   },
   "Razmosis": {
@@ -1258,6 +1259,47 @@
       ],
       "ts": 1798267959,
       "tweet_id": 2136716805074731071,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "this two week break from wow forever did not even make it to christmas call it the worst game he d ever seen and said he was done off to play minecraft and counter strike 2 that was december 14 he stream wow forever for 12 hour on christmas day media",
+      "tokens": [
+        "12",
+        "14",
+        "2",
+        "break",
+        "call",
+        "christmas",
+        "counter",
+        "day",
+        "december",
+        "did",
+        "done",
+        "even",
+        "ever",
+        "forever",
+        "game",
+        "he",
+        "hour",
+        "make",
+        "media",
+        "minecraft",
+        "not",
+        "off",
+        "play",
+        "said",
+        "seen",
+        "stream",
+        "strike",
+        "two",
+        "was",
+        "week",
+        "worst",
+        "wow"
+      ],
+      "ts": 1798276568,
+      "tweet_id": 2136752914102173827,
       "urls": []
     }
   ],
