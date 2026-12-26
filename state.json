@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136632331255353510,
+    "last_id": 2136716805074731071,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -117,7 +117,8 @@
       2136513337215070687,
       2136543815376773298,
       2136584692342182265,
-      2136632331255353510
+      2136632331255353510,
+      2136716805074731071
     ]
   },
   "Razmosis": {
@@ -430,32 +431,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "a horde raid was stack up at onyxia s lair so call for a 20 man sapper engineer paid for itself right there",
-      "tokens": [
-        "20",
-        "call",
-        "engineer",
-        "horde",
-        "itself",
-        "lair",
-        "man",
-        "onyxia",
-        "paid",
-        "raid",
-        "right",
-        "sapper",
-        "so",
-        "stack",
-        "there",
-        "up",
-        "was"
-      ],
-      "ts": 1798095169,
-      "tweet_id": 2135992071345287325,
-      "urls": []
-    },
     {
       "handle": "Razmosis",
       "norm_text": "5 mage weapon in wow forever hardest to easiest key to the kingdom hand of edward the odd sageblade whiteout or crackl staff and staff of sorrow 56 from mope which one are you farm first wowforever worldofwarcraft",
@@ -1248,6 +1223,41 @@
       ],
       "ts": 1798261728,
       "tweet_id": 2136690670714888347,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "someone jump off mount hyjal with levitate and overshot all of darkshore this priest was in the air for over 3 minute drift past the auberdine dock and ended up out at sea credit reddit user u spamfriedriceball media",
+      "tokens": [
+        "3",
+        "air",
+        "auberdine",
+        "credit",
+        "darkshore",
+        "dock",
+        "drift",
+        "ended",
+        "hyjal",
+        "jump",
+        "levitate",
+        "media",
+        "minute",
+        "mount",
+        "off",
+        "over",
+        "overshot",
+        "past",
+        "priest",
+        "reddit",
+        "sea",
+        "someone",
+        "spamfriedriceball",
+        "up",
+        "user",
+        "was"
+      ],
+      "ts": 1798267959,
+      "tweet_id": 2136716805074731071,
       "urls": []
     }
   ],
