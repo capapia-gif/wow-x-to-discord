@@ -607,9 +607,8 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2135828113946976257,
+    "last_id": 2136748873507045647,
     "seen_ids": [
-      1457368900505571331,
       1478427102034771971,
       1499116781557927940,
       1518970466555289607,
@@ -808,7 +807,8 @@
       2135073197934448838,
       2135304364449234966,
       2135727189584916904,
-      2135828113946976257
+      2135828113946976257,
+      2136748873507045647
     ]
   },
   "_recent_posts": [
@@ -837,6 +837,28 @@
       ],
       "ts": 1798201092,
       "tweet_id": 2136436345182515604,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "firework launcher kha zix wild rift gallery preview fully spotlight will be out on the wild rift channel soon media",
+      "tokens": [
+        "channel",
+        "firework",
+        "fully",
+        "gallery",
+        "kha",
+        "launcher",
+        "media",
+        "preview",
+        "rift",
+        "soon",
+        "spotlight",
+        "wild",
+        "zix"
+      ],
+      "ts": 1798275604,
+      "tweet_id": 2136748873507045647,
       "urls": []
     }
   ],
