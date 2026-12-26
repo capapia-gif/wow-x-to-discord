@@ -813,19 +813,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "LeagueOfLegends",
-      "norm_text": "tis the season to run it back",
-      "tokens": [
-        "back",
-        "run",
-        "season",
-        "tis"
-      ],
-      "ts": 1798138801,
-      "tweet_id": 2136175077859213631,
-      "urls": []
-    },
-    {
       "handle": "LeagueOfLeaks",
       "norm_text": "merry christmas and happy holiday everyone",
       "tokens": [
