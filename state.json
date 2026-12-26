@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136584692342182265,
+    "last_id": 2136632331255353510,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -116,7 +116,8 @@
       2136513294160527851,
       2136513337215070687,
       2136543815376773298,
-      2136584692342182265
+      2136584692342182265,
+      2136632331255353510
     ]
   },
   "Razmosis": {
@@ -429,36 +430,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "someone told his raid could just stand still on this hyjal boss so they tried it it work and he still can t believe it there s actually zero mechanic",
-      "tokens": [
-        "actually",
-        "believe",
-        "boss",
-        "can",
-        "could",
-        "he",
-        "his",
-        "hyjal",
-        "just",
-        "mechanic",
-        "raid",
-        "so",
-        "someone",
-        "stand",
-        "still",
-        "there",
-        "they",
-        "told",
-        "tried",
-        "work",
-        "zero"
-      ],
-      "ts": 1798075191,
-      "tweet_id": 2135908278580215962,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "hot take ahmpy say dev need to tell the dad gamer to f ck off then there is his five character multi box setup i have five wow client open at the same time wowforever",
@@ -1214,6 +1185,42 @@
       "ts": 1798236461,
       "tweet_id": 2136584692342182265,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "a sapp paladin still manag to bop his mage and completely lost it he told everyone to go ask the dev because they re smok crack then kill the mage and died to the paladin anyway",
+      "tokens": [
+        "anyway",
+        "ask",
+        "because",
+        "bop",
+        "completely",
+        "crack",
+        "dev",
+        "died",
+        "everyone",
+        "go",
+        "he",
+        "his",
+        "kill",
+        "lost",
+        "mage",
+        "manag",
+        "paladin",
+        "re",
+        "sapp",
+        "smok",
+        "still",
+        "then",
+        "they",
+        "told"
+      ],
+      "ts": 1798247819,
+      "tweet_id": 2136632331255353510,
+      "urls": [
+        "nitter.netbub.com/ClipsForeverWoW/status/2136632331255353510",
+        "nitter.netbub.com/payowow"
+      ]
     }
   ],
   "wowForeverInfo": {
