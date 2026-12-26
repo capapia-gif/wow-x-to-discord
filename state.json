@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136752914102173827,
+    "last_id": 2136807295178637818,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -119,11 +119,12 @@
       2136584692342182265,
       2136632331255353510,
       2136716805074731071,
-      2136752914102173827
+      2136752914102173827,
+      2136807295178637818
     ]
   },
   "Razmosis": {
-    "last_id": 2136438156224327853,
+    "last_id": 2136805644573245561,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -223,7 +224,8 @@
       2136145320744497240,
       2136146745650508157,
       2136273219909017933,
-      2136438156224327853
+      2136438156224327853,
+      2136805644573245561
     ]
   },
   "Wowhead": {
@@ -1234,6 +1236,80 @@
       ],
       "ts": 1798276568,
       "tweet_id": 2136752914102173827,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "druid phase 1 raid bis in wow forever balance bear tank and resto with the boss enchant an easier alt and full stat the bear is crit immune at 441 defense with 8 hit and 5x tier 1 which one are you wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "441",
+        "5x",
+        "8",
+        "alt",
+        "balance",
+        "bear",
+        "bis",
+        "boss",
+        "crit",
+        "defense",
+        "druid",
+        "easier",
+        "enchant",
+        "forever",
+        "full",
+        "hit",
+        "immune",
+        "one",
+        "phase",
+        "raid",
+        "resto",
+        "stat",
+        "tank",
+        "tier",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798289140,
+      "tweet_id": 2136805644573245561,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "someone is begg to get sapp so he can legally go afk in a battleground kept asking the rogue to sap him because then he couldn t get report and he could sit there collect rank point",
+      "tokens": [
+        "afk",
+        "asking",
+        "battleground",
+        "because",
+        "begg",
+        "can",
+        "collect",
+        "could",
+        "couldn",
+        "get",
+        "go",
+        "he",
+        "him",
+        "kept",
+        "legally",
+        "point",
+        "rank",
+        "report",
+        "rogue",
+        "sap",
+        "sapp",
+        "sit",
+        "so",
+        "someone",
+        "then",
+        "there"
+      ],
+      "ts": 1798289533,
+      "tweet_id": 2136807295178637818,
       "urls": []
     }
   ],
