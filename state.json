@@ -1213,10 +1213,46 @@
       "ts": 1798251638,
       "tweet_id": 2136648352066625705,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "insane spectral bear are start to show up in the wild that s 55 legacy point one character only get you about halfway there the rest is all alt and people are already done have you seen one yet wowforever",
+      "tokens": [
+        "55",
+        "about",
+        "already",
+        "alt",
+        "bear",
+        "character",
+        "done",
+        "get",
+        "halfway",
+        "have",
+        "insane",
+        "legacy",
+        "one",
+        "only",
+        "people",
+        "point",
+        "rest",
+        "seen",
+        "show",
+        "spectral",
+        "start",
+        "there",
+        "up",
+        "wild",
+        "wowforever",
+        "yet",
+        "you"
+      ],
+      "ts": 1798261728,
+      "tweet_id": 2136690670714888347,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136648352066625705,
+    "last_id": 2136690670714888347,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1322,7 +1358,8 @@
       2136315879927492620,
       2136498555552727195,
       2136576749718892689,
-      2136648352066625705
+      2136648352066625705,
+      2136690670714888347
     ]
   }
 }
