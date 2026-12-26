@@ -1225,10 +1225,44 @@
       "urls": [
         "nitter.netbub.com/ClipsForeverWoW/status/2136926687556255856"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "fraud ziqo call pilav a fraud after being accus of camp him with a 50 man group i ve said one thing about him and i can prove it and that is that he got pilot to rank one and that he s a fraud wowforever media",
+      "tokens": [
+        "50",
+        "about",
+        "accus",
+        "after",
+        "being",
+        "call",
+        "camp",
+        "can",
+        "fraud",
+        "got",
+        "group",
+        "he",
+        "him",
+        "man",
+        "media",
+        "one",
+        "pilav",
+        "pilot",
+        "prove",
+        "rank",
+        "said",
+        "thing",
+        "ve",
+        "wowforever",
+        "ziqo"
+      ],
+      "ts": 1798319427,
+      "tweet_id": 2136932678729630206,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136877068617154876,
+    "last_id": 2136932678729630206,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1336,7 +1370,8 @@
       2136576749718892689,
       2136648352066625705,
       2136690670714888347,
-      2136877068617154876
+      2136877068617154876,
+      2136932678729630206
     ]
   }
 }
