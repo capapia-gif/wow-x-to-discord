@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136807295178637818,
+    "last_id": 2136873219479007381,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -120,7 +120,8 @@
       2136632331255353510,
       2136716805074731071,
       2136752914102173827,
-      2136807295178637818
+      2136807295178637818,
+      2136873219479007381
     ]
   },
   "Razmosis": {
@@ -1178,10 +1179,72 @@
       "ts": 1798289533,
       "tweet_id": 2136807295178637818,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "that flag carrier is 20 time better than soda was trying to kill this druid in warsong gulch and ended up cheer for him he even want soda to watch the replay media",
+      "tokens": [
+        "20",
+        "better",
+        "carrier",
+        "cheer",
+        "druid",
+        "ended",
+        "even",
+        "flag",
+        "gulch",
+        "he",
+        "him",
+        "kill",
+        "media",
+        "replay",
+        "soda",
+        "than",
+        "time",
+        "trying",
+        "up",
+        "want",
+        "warsong",
+        "was",
+        "watch"
+      ],
+      "ts": 1798305251,
+      "tweet_id": 2136873219479007381,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "moonwalk mcconnellret let a level 24 wave and walk away then hunt him down backward i had to style on him a little bit wowforever",
+      "tokens": [
+        "24",
+        "away",
+        "backward",
+        "bit",
+        "down",
+        "had",
+        "him",
+        "hunt",
+        "let",
+        "level",
+        "little",
+        "mcconnellret",
+        "moonwalk",
+        "style",
+        "then",
+        "walk",
+        "wave",
+        "wowforever"
+      ],
+      "ts": 1798306169,
+      "tweet_id": 2136877068617154876,
+      "urls": [
+        "nitter.netbub.com/WowForeverInfo/status/2136877068617154876",
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136690670714888347,
+    "last_id": 2136877068617154876,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1288,7 +1351,8 @@
       2136498555552727195,
       2136576749718892689,
       2136648352066625705,
-      2136690670714888347
+      2136690670714888347,
+      2136877068617154876
     ]
   }
 }
