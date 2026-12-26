@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136873219479007381,
+    "last_id": 2136926687556255856,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -121,7 +121,8 @@
       2136716805074731071,
       2136752914102173827,
       2136807295178637818,
-      2136873219479007381
+      2136873219479007381,
+      2136926687556255856
     ]
   },
   "Razmosis": {
@@ -435,59 +436,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "pvp sonii deliver the christmas crit to the bg is warrior back or just when cds are popp with a pocket healer wowforever",
-      "tokens": [
-        "back",
-        "bg",
-        "cds",
-        "christmas",
-        "crit",
-        "deliver",
-        "healer",
-        "just",
-        "pocket",
-        "popp",
-        "pvp",
-        "sonii",
-        "warrior",
-        "when",
-        "wowforever"
-      ],
-      "ts": 1798144427,
-      "tweet_id": 2136198676733477073,
-      "urls": []
-    },
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "paladin was just watch a 1v1 in gurubashi arena tried to heal himself and heal one of the fighter the heal hit for 1 306 the guy won with 1 329 hp left",
-      "tokens": [
-        "1",
-        "1v1",
-        "306",
-        "329",
-        "arena",
-        "fighter",
-        "gurubashi",
-        "guy",
-        "heal",
-        "himself",
-        "hit",
-        "hp",
-        "just",
-        "left",
-        "one",
-        "paladin",
-        "tried",
-        "was",
-        "watch",
-        "won"
-      ],
-      "ts": 1798145470,
-      "tweet_id": 2136203050276585563,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "zf farm pilav show how to skip the zf gate and reset the bosse as a warrior because you re a warrior you re a legendary player you can just f cking charge now wowforever",
@@ -1240,6 +1188,42 @@
       "urls": [
         "nitter.netbub.com/WowForeverInfo/status/2136877068617154876",
         "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "the wail cavern snake that never stop runn has been scar of itself this whole time reddit user insanreal1826 found a hidden permanent fear it cast on itself one curse of recklessness and it finally stopp",
+      "tokens": [
+        "been",
+        "cast",
+        "cavern",
+        "curse",
+        "fear",
+        "finally",
+        "found",
+        "has",
+        "hidden",
+        "insanreal1826",
+        "itself",
+        "never",
+        "one",
+        "permanent",
+        "recklessness",
+        "reddit",
+        "runn",
+        "scar",
+        "snake",
+        "stop",
+        "stopp",
+        "time",
+        "user",
+        "wail",
+        "whole"
+      ],
+      "ts": 1798317999,
+      "tweet_id": 2136926687556255856,
+      "urls": [
+        "nitter.netbub.com/ClipsForeverWoW/status/2136926687556255856"
       ]
     }
   ],
