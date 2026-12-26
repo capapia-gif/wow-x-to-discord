@@ -1221,10 +1221,37 @@
         "nitter.netbub.com/ClipsForeverWoW/status/2136632331255353510",
         "nitter.netbub.com/payowow"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "sleigh pikaboo gank santa on christmas then massacre the entire boat these guy can all get it right every single person on the boat wowforever",
+      "tokens": [
+        "boat",
+        "can",
+        "christmas",
+        "entire",
+        "every",
+        "gank",
+        "get",
+        "guy",
+        "massacre",
+        "person",
+        "pikaboo",
+        "right",
+        "santa",
+        "single",
+        "sleigh",
+        "then",
+        "these",
+        "wowforever"
+      ],
+      "ts": 1798251638,
+      "tweet_id": 2136648352066625705,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136576749718892689,
+    "last_id": 2136648352066625705,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1329,7 +1356,8 @@
       2136255293944455633,
       2136315879927492620,
       2136498555552727195,
-      2136576749718892689
+      2136576749718892689,
+      2136648352066625705
     ]
   }
 }
