@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137264825335980143,
+    "last_id": 2137324883570733469,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -127,7 +127,8 @@
       2137028292767101373,
       2137083861968306517,
       2137154505640738870,
-      2137264825335980143
+      2137264825335980143,
+      2137324883570733469
     ]
   },
   "Razmosis": {
@@ -1180,6 +1181,44 @@
       ],
       "ts": 1798406647,
       "tweet_id": 2137298506474012721,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "this is how everyone feel about wow forever right now when asked why he still play if he hate it so much say everyth he s doing is an investment because he know the game can be fixed and become really good",
+      "tokens": [
+        "about",
+        "asked",
+        "because",
+        "become",
+        "can",
+        "doing",
+        "everyone",
+        "everyth",
+        "feel",
+        "fixed",
+        "forever",
+        "game",
+        "good",
+        "hate",
+        "he",
+        "how",
+        "if",
+        "investment",
+        "know",
+        "much",
+        "play",
+        "really",
+        "right",
+        "say",
+        "so",
+        "still",
+        "when",
+        "why",
+        "wow"
+      ],
+      "ts": 1798412936,
+      "tweet_id": 2137324883570733469,
       "urls": []
     }
   ],
