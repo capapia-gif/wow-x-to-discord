@@ -607,9 +607,8 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2136748873507045647,
+    "last_id": 2137111253847814340,
     "seen_ids": [
-      1478427102034771971,
       1499116781557927940,
       1518970466555289607,
       1524141753590333448,
@@ -808,7 +807,8 @@
       2135304364449234966,
       2135727189584916904,
       2135828113946976257,
-      2136748873507045647
+      2136748873507045647,
+      2137111253847814340
     ]
   },
   "_recent_posts": [
@@ -846,6 +846,27 @@
       ],
       "ts": 1798275604,
       "tweet_id": 2136748873507045647,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "bamboo blade katarina wild rift gallery preview full spotlight will be out on the wild rift channel soon media",
+      "tokens": [
+        "bamboo",
+        "blade",
+        "channel",
+        "full",
+        "gallery",
+        "katarina",
+        "media",
+        "preview",
+        "rift",
+        "soon",
+        "spotlight",
+        "wild"
+      ],
+      "ts": 1798362003,
+      "tweet_id": 2137111253847814340,
       "urls": []
     }
   ],
