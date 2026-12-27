@@ -813,20 +813,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "LeagueOfLeaks",
-      "norm_text": "merry christmas and happy holiday everyone",
-      "tokens": [
-        "christmas",
-        "everyone",
-        "happy",
-        "holiday",
-        "merry"
-      ],
-      "ts": 1798201092,
-      "tweet_id": 2136436345182515604,
-      "urls": []
-    },
-    {
       "handle": "SkinSpotlights",
       "norm_text": "firework launcher kha zix wild rift gallery preview fully spotlight will be out on the wild rift channel soon media",
       "tokens": [
