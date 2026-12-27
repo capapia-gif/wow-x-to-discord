@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136988014198788195,
+    "last_id": 2137028292767101373,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -123,7 +123,8 @@
       2136807295178637818,
       2136873219479007381,
       2136926687556255856,
-      2136988014198788195
+      2136988014198788195,
+      2137028292767101373
     ]
   },
   "Razmosis": {
@@ -1199,10 +1200,75 @@
         "xcopy.uk/WowForeverInfo/status/2136988537350398326",
         "xcopy.uk/search?f=tweets&q=%23WoWForever"
       ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "spitt on in booty bay was a terrible idea three guard piled on and he still kill the guy anyway then swam off clean media",
+      "tokens": [
+        "anyway",
+        "bay",
+        "booty",
+        "clean",
+        "guard",
+        "guy",
+        "he",
+        "idea",
+        "kill",
+        "media",
+        "off",
+        "piled",
+        "spitt",
+        "still",
+        "swam",
+        "terrible",
+        "then",
+        "three",
+        "was"
+      ],
+      "ts": 1798342223,
+      "tweet_id": 2137028292767101373,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "insane glide laynerz glide over the lava in blackrock mountain to hunt down a rogue oh this was the sickest glide of all time and he s right here we ve seen some epic glide but this might be the greatest so far wowforever media",
+      "tokens": [
+        "blackrock",
+        "but",
+        "down",
+        "epic",
+        "far",
+        "glide",
+        "greatest",
+        "he",
+        "hunt",
+        "insane",
+        "lava",
+        "laynerz",
+        "media",
+        "might",
+        "mountain",
+        "oh",
+        "over",
+        "right",
+        "rogue",
+        "seen",
+        "sickest",
+        "so",
+        "some",
+        "time",
+        "ve",
+        "was",
+        "we",
+        "wowforever"
+      ],
+      "ts": 1798348040,
+      "tweet_id": 2137052690773582157,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136988537350398326,
+    "last_id": 2137052690773582157,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1312,7 +1378,8 @@
       2136690670714888347,
       2136877068617154876,
       2136932678729630206,
-      2136988537350398326
+      2136988537350398326,
+      2137052690773582157
     ]
   }
 }
