@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137154505640738870,
+    "last_id": 2137264825335980143,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -126,7 +126,8 @@
       2136988014198788195,
       2137028292767101373,
       2137083861968306517,
-      2137154505640738870
+      2137154505640738870,
+      2137264825335980143
     ]
   },
   "Razmosis": {
@@ -441,46 +442,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "gank a guy with full world buff on christmas eve is just evil he was just pass through gadgetzan until decid to kill him right there in the middle of town if someone kill me outside of dire maul i m report you for terrorism",
-      "tokens": [
-        "buff",
-        "christmas",
-        "decid",
-        "dire",
-        "eve",
-        "evil",
-        "full",
-        "gadgetzan",
-        "gank",
-        "guy",
-        "he",
-        "him",
-        "if",
-        "just",
-        "kill",
-        "maul",
-        "me",
-        "middle",
-        "outside",
-        "pass",
-        "report",
-        "right",
-        "someone",
-        "terrorism",
-        "there",
-        "through",
-        "town",
-        "until",
-        "was",
-        "world",
-        "you"
-      ],
-      "ts": 1798226715,
-      "tweet_id": 2136543815376773298,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "grief payo mind control a paladin into elite guard and it backfire instantly we mind control bring them here vanish net easy clap wowforever",
@@ -1229,6 +1190,47 @@
       "ts": 1798387308,
       "tweet_id": 2137217391956476402,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "thousand of gold and hour of farm for 13 dps that s the bis raid payoff lay out to lionheart helm to the wild king crown the bis leg frost giant belt and rock cleaver and the sim went from 1167 to 1180 a 1 power boost",
+      "tokens": [
+        "1",
+        "1167",
+        "1180",
+        "13",
+        "belt",
+        "bis",
+        "boost",
+        "cleaver",
+        "crown",
+        "dps",
+        "farm",
+        "frost",
+        "giant",
+        "gold",
+        "helm",
+        "hour",
+        "king",
+        "lay",
+        "leg",
+        "lionheart",
+        "payoff",
+        "power",
+        "raid",
+        "rock",
+        "sim",
+        "thousand",
+        "went",
+        "wild"
+      ],
+      "ts": 1798398617,
+      "tweet_id": 2137264825335980143,
+      "urls": [
+        "nitter.netbub.com/ClipsForeverWoW/status/2137264825335980143",
+        "nitter.netbub.com/EsfandTV",
+        "nitter.netbub.com/TipsOut"
+      ]
     }
   ],
   "wowForeverInfo": {
