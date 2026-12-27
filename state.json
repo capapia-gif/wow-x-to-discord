@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137028292767101373,
+    "last_id": 2137083861968306517,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -124,7 +124,8 @@
       2136873219479007381,
       2136926687556255856,
       2136988014198788195,
-      2137028292767101373
+      2137028292767101373,
+      2137083861968306517
     ]
   },
   "Razmosis": {
@@ -1236,6 +1237,38 @@
       ],
       "ts": 1798348040,
       "tweet_id": 2137052690773582157,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "this guy begg for a raid invite 50 time then walk out of onyxia with the tier helm and the bag roll a 34 on the helm then watch the same guy hit a 100 on the bag he s ruin my whole life",
+      "tokens": [
+        "100",
+        "34",
+        "50",
+        "bag",
+        "begg",
+        "guy",
+        "he",
+        "helm",
+        "hit",
+        "invite",
+        "life",
+        "my",
+        "onyxia",
+        "raid",
+        "roll",
+        "ruin",
+        "same",
+        "then",
+        "tier",
+        "time",
+        "walk",
+        "watch",
+        "whole"
+      ],
+      "ts": 1798355472,
+      "tweet_id": 2137083861968306517,
       "urls": []
     }
   ],
