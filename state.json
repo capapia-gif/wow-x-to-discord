@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2136926687556255856,
+    "last_id": 2136988014198788195,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -122,7 +122,8 @@
       2136752914102173827,
       2136807295178637818,
       2136873219479007381,
-      2136926687556255856
+      2136926687556255856,
+      2136988014198788195
     ]
   },
   "Razmosis": {
@@ -436,44 +437,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Razmosis",
-      "norm_text": "warrior phase 1 raid bis in wow forever arm fury and prot with the boss enchant and an easier alt for every slot hit capp 440 defense no rank 14 gear which spec are you wowforever worldofwarcraft",
-      "tokens": [
-        "1",
-        "14",
-        "440",
-        "alt",
-        "arm",
-        "bis",
-        "boss",
-        "capp",
-        "defense",
-        "easier",
-        "enchant",
-        "every",
-        "forever",
-        "fury",
-        "gear",
-        "hit",
-        "no",
-        "phase",
-        "prot",
-        "raid",
-        "rank",
-        "slot",
-        "spec",
-        "warrior",
-        "which",
-        "worldofwarcraft",
-        "wow",
-        "wowforever",
-        "you"
-      ],
-      "ts": 1798162200,
-      "tweet_id": 2136273219909017933,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "forever cc sodapoppin show the current state of pvp in 23 second fear incapacitat silenc the fun just never end wowforever",
@@ -1194,10 +1157,78 @@
       "ts": 1798319427,
       "tweet_id": 2136932678729630206,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "over 8 minute alone against baron rivendare and the mount still didn t drop pack 75 oil of immolation on his holy paladin just to burn the skeleton before they could heal the boss",
+      "tokens": [
+        "75",
+        "8",
+        "against",
+        "alone",
+        "baron",
+        "before",
+        "boss",
+        "burn",
+        "could",
+        "didn",
+        "drop",
+        "heal",
+        "his",
+        "holy",
+        "immolation",
+        "just",
+        "minute",
+        "mount",
+        "oil",
+        "over",
+        "pack",
+        "paladin",
+        "rivendare",
+        "skeleton",
+        "still",
+        "they"
+      ],
+      "ts": 1798332620,
+      "tweet_id": 2136988014198788195,
+      "urls": [
+        "xcopy.uk/ClipsForeverWoW/status/2136988014198788195",
+        "xcopy.uk/Rextroy3"
+      ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "parkour swifty catche a pro wsg flag carrier using secret mountain jump to escape no no no no he s going straight up the mountain wowforever",
+      "tokens": [
+        "carrier",
+        "catche",
+        "escape",
+        "flag",
+        "going",
+        "he",
+        "jump",
+        "mountain",
+        "no",
+        "parkour",
+        "pro",
+        "secret",
+        "straight",
+        "swifty",
+        "up",
+        "using",
+        "wowforever",
+        "wsg"
+      ],
+      "ts": 1798332745,
+      "tweet_id": 2136988537350398326,
+      "urls": [
+        "xcopy.uk/WowForeverInfo/status/2136988537350398326",
+        "xcopy.uk/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2136932678729630206,
+    "last_id": 2136988537350398326,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1306,7 +1337,8 @@
       2136648352066625705,
       2136690670714888347,
       2136877068617154876,
-      2136932678729630206
+      2136932678729630206,
+      2136988537350398326
     ]
   }
 }
