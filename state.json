@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137083861968306517,
+    "last_id": 2137154505640738870,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -125,7 +125,8 @@
       2136926687556255856,
       2136988014198788195,
       2137028292767101373,
-      2137083861968306517
+      2137083861968306517,
+      2137154505640738870
     ]
   },
   "Razmosis": {
@@ -1269,6 +1270,38 @@
       ],
       "ts": 1798355472,
       "tweet_id": 2137083861968306517,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "explain his geniu node defense strategy to chat then got sapp over and over until he gave up the node think it s a stream sniper they see my screen it s unfair",
+      "tokens": [
+        "chat",
+        "defense",
+        "explain",
+        "gave",
+        "geniu",
+        "got",
+        "he",
+        "his",
+        "my",
+        "node",
+        "over",
+        "sapp",
+        "screen",
+        "see",
+        "sniper",
+        "strategy",
+        "stream",
+        "then",
+        "they",
+        "think",
+        "unfair",
+        "until",
+        "up"
+      ],
+      "ts": 1798372315,
+      "tweet_id": 2137154505640738870,
       "urls": []
     }
   ],
