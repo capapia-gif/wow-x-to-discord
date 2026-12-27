@@ -130,7 +130,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2136805644573245561,
+    "last_id": 2137158404166627678,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -231,7 +231,8 @@
       2136146745650508157,
       2136273219909017933,
       2136438156224327853,
-      2136805644573245561
+      2136805644573245561,
+      2137158404166627678
     ]
   },
   "Wowhead": {
@@ -440,84 +441,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Razmosis",
-      "norm_text": "paladin phase 1 raid bis in wow forever holy prot and ret with the boss enchant an easier alt and full stat for every spec 865 heal 441 defense 956 attack power no rank 14 gear which spec are you wowforever worldofwarcraft media",
-      "tokens": [
-        "1",
-        "14",
-        "441",
-        "865",
-        "956",
-        "alt",
-        "attack",
-        "bis",
-        "boss",
-        "defense",
-        "easier",
-        "enchant",
-        "every",
-        "forever",
-        "full",
-        "gear",
-        "heal",
-        "holy",
-        "media",
-        "no",
-        "paladin",
-        "phase",
-        "power",
-        "prot",
-        "raid",
-        "rank",
-        "ret",
-        "spec",
-        "stat",
-        "which",
-        "worldofwarcraft",
-        "wow",
-        "wowforever",
-        "you"
-      ],
-      "ts": 1798201524,
-      "tweet_id": 2136438156224327853,
-      "urls": []
-    },
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "6 140 damage in one crit is actually illegal popp recklessness and sweep strike in warsong gulch and couldn t even believe what show up on his screen dude that was a 6 000 crit what the hell bro",
-      "tokens": [
-        "000",
-        "140",
-        "6",
-        "actually",
-        "believe",
-        "bro",
-        "couldn",
-        "crit",
-        "damage",
-        "dude",
-        "even",
-        "gulch",
-        "hell",
-        "his",
-        "illegal",
-        "one",
-        "popp",
-        "recklessness",
-        "screen",
-        "show",
-        "strike",
-        "sweep",
-        "up",
-        "warsong",
-        "was",
-        "what"
-      ],
-      "ts": 1798201840,
-      "tweet_id": 2136439484409364912,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "pug life sequisha lose it on a tank who has 28 000 sqft and still almost wipe the raid what are you doing bro this motherf cker walk backward like that wowforever",
@@ -1302,6 +1225,36 @@
       ],
       "ts": 1798372315,
       "tweet_id": 2137154505640738870,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "the 10 coolest look item in wow forever their lore and where they drop guess the weapon from the boss which one is your number 1 wowforever worldofwarcraft media",
+      "tokens": [
+        "1",
+        "10",
+        "boss",
+        "coolest",
+        "drop",
+        "forever",
+        "guess",
+        "item",
+        "look",
+        "lore",
+        "media",
+        "number",
+        "one",
+        "their",
+        "they",
+        "weapon",
+        "where",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798373244,
+      "tweet_id": 2137158404166627678,
       "urls": []
     }
   ],
