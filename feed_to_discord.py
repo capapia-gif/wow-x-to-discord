@@ -28,6 +28,7 @@ Environment variables:
 import difflib
 import email.utils
 import html
+import http.client
 import json
 import os
 import re
@@ -243,17 +244,52 @@ def parse_feed(xml_bytes, handle):
     return items
 
 
+# Per-run memory: try the source that last worked first, and leave a source
+# alone while it is rate limiting us.
+_preferred_source = None
+_source_cooldown = {}
+FETCH_FAILED = set()
+FEED_RETRY_WAITS = (65, 120)
+
+
+def _retry_after_seconds(exc, default=60):
+    value = exc.headers.get("Retry-After") if exc.headers else None
+    if value:
+        try:
+            return max(1.0, float(value))
+        except ValueError:
+            try:
+                dt = email.utils.parsedate_to_datetime(value)
+                return max(1.0, dt.timestamp() - time.time())
+            except (TypeError, ValueError, OverflowError):
+                pass
+    return float(default)
+
+
 def fetch_handle(handle, last_id):
     """Try each source; return (source_url, items) or (None, [])."""
-    for template in SOURCES:
+    global _preferred_source
+    order = list(SOURCES)
+    if _preferred_source in order:
+        order.remove(_preferred_source)
+        order.insert(0, _preferred_source)
+    for template in order:
         url = template.format(handle=handle)
+        remaining = _source_cooldown.get(template, 0) - time.time()
+        if remaining > 0:
+            log(f"  - {url}: skipped, rate limited for another {int(remaining) + 1}s")
+            continue
         try:
             body = http_get(url)
             items = parse_feed(body, handle)
         except urllib.error.HTTPError as exc:
             log(f"  - {url}: HTTP {exc.code}, trying next source")
+            if exc.code == 429:
+                _source_cooldown[template] = time.time() + _retry_after_seconds(exc)
+            if _preferred_source == template:
+                _preferred_source = None
             continue
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException) as exc:
             log(f"  - {url}: {exc}, trying next source")
             continue
         except ET.ParseError:
@@ -268,6 +304,7 @@ def fetch_handle(handle, last_id):
             log(f"  - {url}: stale feed (newest id {max_id} < last seen {last_id}), trying next source")
             continue
         log(f"  + {url}: {len(items)} tweets, newest id {max_id}")
+        _preferred_source = template
         return url, items
     return None, []
 
@@ -690,6 +727,7 @@ def process_handle(handle, state, webhook):
     source, items = fetch_handle(handle, last_id)
     if not source:
         log(f"  ! @{handle}: every source failed; leaving state unchanged")
+        FETCH_FAILED.add(handle)
         return False
 
     all_ids = [i["id"] for i in items]
@@ -826,13 +864,35 @@ def main():
     state = load_state(STATE_FILE)
     before = json.dumps(state, sort_keys=True)
     failures = 0
-    for handle in handles:
-        try:
-            if not process_handle(handle, state, webhook):
+    pending = list(handles)
+    for attempt in range(len(FEED_RETRY_WAITS) + 1):
+        if attempt:
+            wait = FEED_RETRY_WAITS[attempt - 1]
+            # Respect the mirrors' Retry-After, but stay within the job timeout.
+            cooldown = max([0] + [t - time.time() for t in _source_cooldown.values()])
+            wait = max(wait, min(cooldown, 120))
+            log(f"Waiting {int(wait)}s before retrying {', '.join('@' + h for h in pending)} "
+                f"(retry {attempt}/{len(FEED_RETRY_WAITS)})")
+            time.sleep(wait)
+        retry = []
+        for handle in pending:
+            FETCH_FAILED.discard(handle)
+            try:
+                if not process_handle(handle, state, webhook):
+                    if handle in FETCH_FAILED:
+                        retry.append(handle)
+                    else:
+                        failures += 1
+            except Exception as exc:  # never let one handle break the others
+                log(f"  ! @{handle}: unexpected error: {exc}")
                 failures += 1
-        except Exception as exc:  # never let one handle break the others
-            log(f"  ! @{handle}: unexpected error: {exc}")
-            failures += 1
+        pending = retry
+        if not pending:
+            break
+    if pending:
+        log(f"! Could not fetch {', '.join('@' + h for h in pending)} after retries; "
+            "their state is unchanged and the next scheduled run will try again.")
+        failures += len(pending)
 
     # State for handles removed from handles.txt is kept on purpose, so
     # re-adding a handle later does not re-seed and miss tweets.
