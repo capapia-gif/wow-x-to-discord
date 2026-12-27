@@ -1231,10 +1231,38 @@
         "nitter.netbub.com/EsfandTV",
         "nitter.netbub.com/TipsOut"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "npc bait payo strike again these two thought they were kill a quest mob it was payo in a costume holy sh t that was insane wowforever",
+      "tokens": [
+        "again",
+        "bait",
+        "costume",
+        "holy",
+        "insane",
+        "kill",
+        "mob",
+        "npc",
+        "payo",
+        "quest",
+        "sh",
+        "strike",
+        "these",
+        "they",
+        "thought",
+        "two",
+        "was",
+        "were",
+        "wowforever"
+      ],
+      "ts": 1798406647,
+      "tweet_id": 2137298506474012721,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137217391956476402,
+    "last_id": 2137298506474012721,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1346,7 +1374,8 @@
       2136932678729630206,
       2136988537350398326,
       2137052690773582157,
-      2137217391956476402
+      2137217391956476402,
+      2137298506474012721
     ]
   }
 }
