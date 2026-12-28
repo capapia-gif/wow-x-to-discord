@@ -133,7 +133,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2137158404166627678,
+    "last_id": 2137504057790976093,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -235,7 +235,8 @@
       2136273219909017933,
       2136438156224327853,
       2136805644573245561,
-      2137158404166627678
+      2137158404166627678,
+      2137504057790976093
     ]
   },
   "Wowhead": {
@@ -1073,6 +1074,37 @@
       ],
       "ts": 1798444324,
       "tweet_id": 2137456534493757651,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "every legendary from classic and wow forever which one are in the game which are coming and the one that dropp only once in the whole world guess the legendary from the boss which one do you want first wowforever worldofwarcraft",
+      "tokens": [
+        "boss",
+        "classic",
+        "coming",
+        "do",
+        "dropp",
+        "every",
+        "first",
+        "forever",
+        "game",
+        "guess",
+        "legendary",
+        "once",
+        "one",
+        "only",
+        "want",
+        "which",
+        "whole",
+        "world",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798455654,
+      "tweet_id": 2137504057790976093,
       "urls": []
     }
   ],
