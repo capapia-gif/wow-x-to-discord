@@ -977,6 +977,38 @@
       "urls": []
     },
     {
+      "handle": "wowForeverInfo",
+      "norm_text": "15k gold the mossmane groverunner dropp as boe and people were list it on the ah for 15k gold then blizzard made it bop now it s a 0 62 drop from the last boss of hyjal summit or noth wowforever",
+      "tokens": [
+        "0",
+        "15k",
+        "62",
+        "ah",
+        "blizzard",
+        "boe",
+        "bop",
+        "boss",
+        "drop",
+        "dropp",
+        "gold",
+        "groverunner",
+        "hyjal",
+        "last",
+        "list",
+        "made",
+        "mossmane",
+        "noth",
+        "people",
+        "summit",
+        "then",
+        "were",
+        "wowforever"
+      ],
+      "ts": 1798425523,
+      "tweet_id": 2137377678282129479,
+      "urls": []
+    },
+    {
       "handle": "ClipsForeverWoW",
       "norm_text": "call the opener perfectly then realiz he was in the wrong spec on king gordok sprint in vanishe and only then notice he has no cold blood",
       "tokens": [
@@ -1094,10 +1126,42 @@
       "ts": 1798471198,
       "tweet_id": 2137569250726310255,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "ego pshero ask chat which class has the biggest ego in the game they decide tank either prot paladin or prot warrior it has to be a tank right what class spec do you think has the biggest ego wowforever",
+      "tokens": [
+        "ask",
+        "biggest",
+        "chat",
+        "class",
+        "decide",
+        "do",
+        "ego",
+        "either",
+        "game",
+        "has",
+        "paladin",
+        "prot",
+        "pshero",
+        "right",
+        "spec",
+        "tank",
+        "they",
+        "think",
+        "warrior",
+        "what",
+        "which",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798473084,
+      "tweet_id": 2137577161527803968,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137298506474012721,
+    "last_id": 2137577161527803968,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1210,7 +1274,9 @@
       2136988537350398326,
       2137052690773582157,
       2137217391956476402,
-      2137298506474012721
+      2137298506474012721,
+      2137377678282129479,
+      2137577161527803968
     ]
   }
 }
