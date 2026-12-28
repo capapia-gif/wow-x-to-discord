@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137324883570733469,
+    "last_id": 2137456534493757651,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -128,7 +128,8 @@
       2137083861968306517,
       2137154505640738870,
       2137264825335980143,
-      2137324883570733469
+      2137324883570733469,
+      2137456534493757651
     ]
   },
   "Razmosis": {
@@ -1085,6 +1086,34 @@
       ],
       "ts": 1798412936,
       "tweet_id": 2137324883570733469,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "call the opener perfectly then realiz he was in the wrong spec on king gordok sprint in vanishe and only then notice he has no cold blood",
+      "tokens": [
+        "blood",
+        "call",
+        "cold",
+        "gordok",
+        "has",
+        "he",
+        "king",
+        "no",
+        "notice",
+        "only",
+        "opener",
+        "perfectly",
+        "realiz",
+        "spec",
+        "sprint",
+        "then",
+        "vanishe",
+        "was",
+        "wrong"
+      ],
+      "ts": 1798444324,
+      "tweet_id": 2137456534493757651,
       "urls": []
     }
   ],
