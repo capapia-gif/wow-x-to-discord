@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137456534493757651,
+    "last_id": 2137521858245263399,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -129,7 +129,8 @@
       2137154505640738870,
       2137264825335980143,
       2137324883570733469,
-      2137456534493757651
+      2137456534493757651,
+      2137521858245263399
     ]
   },
   "Razmosis": {
@@ -1105,6 +1106,32 @@
       ],
       "ts": 1798455654,
       "tweet_id": 2137504057790976093,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "venruki would rather destroy his water than accept junk instead of 1 gold the price is 1g not a bunch of rubbish",
+      "tokens": [
+        "1",
+        "1g",
+        "accept",
+        "bunch",
+        "destroy",
+        "gold",
+        "his",
+        "instead",
+        "junk",
+        "not",
+        "price",
+        "rather",
+        "rubbish",
+        "than",
+        "venruki",
+        "water",
+        "would"
+      ],
+      "ts": 1798459898,
+      "tweet_id": 2137521858245263399,
       "urls": []
     }
   ],
