@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137521858245263399,
+    "last_id": 2137569250726310255,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -130,7 +130,8 @@
       2137264825335980143,
       2137324883570733469,
       2137456534493757651,
-      2137521858245263399
+      2137521858245263399,
+      2137569250726310255
     ]
   },
   "Razmosis": {
@@ -1058,6 +1059,40 @@
       ],
       "ts": 1798459898,
       "tweet_id": 2137521858245263399,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "zero reaction while casually kill s real dad in world pvp ran into jock skyseer in summit of eternity dropp him without realiz who it was and never stopp talk to chat",
+      "tokens": [
+        "casually",
+        "chat",
+        "dad",
+        "dropp",
+        "eternity",
+        "him",
+        "into",
+        "jock",
+        "kill",
+        "never",
+        "pvp",
+        "ran",
+        "reaction",
+        "real",
+        "realiz",
+        "skyseer",
+        "stopp",
+        "summit",
+        "talk",
+        "was",
+        "while",
+        "who",
+        "without",
+        "world",
+        "zero"
+      ],
+      "ts": 1798471198,
+      "tweet_id": 2137569250726310255,
       "urls": []
     }
   ],
