@@ -607,9 +607,8 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2137111253847814340,
+    "last_id": 2137473634407211008,
     "seen_ids": [
-      1499116781557927940,
       1518970466555289607,
       1524141753590333448,
       1526579348278595588,
@@ -808,32 +807,11 @@
       2135727189584916904,
       2135828113946976257,
       2136748873507045647,
-      2137111253847814340
+      2137111253847814340,
+      2137473634407211008
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "SkinSpotlights",
-      "norm_text": "firework launcher kha zix wild rift gallery preview fully spotlight will be out on the wild rift channel soon media",
-      "tokens": [
-        "channel",
-        "firework",
-        "fully",
-        "gallery",
-        "kha",
-        "launcher",
-        "media",
-        "preview",
-        "rift",
-        "soon",
-        "spotlight",
-        "wild",
-        "zix"
-      ],
-      "ts": 1798275604,
-      "tweet_id": 2136748873507045647,
-      "urls": []
-    },
     {
       "handle": "SkinSpotlights",
       "norm_text": "bamboo blade katarina wild rift gallery preview full spotlight will be out on the wild rift channel soon media",
@@ -869,6 +847,26 @@
       ],
       "ts": 1798374643,
       "tweet_id": 2137164272241098854,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "lion dancer braum wild rift gallery preview full spotlight will be out on the wild rift channel soon",
+      "tokens": [
+        "braum",
+        "channel",
+        "dancer",
+        "full",
+        "gallery",
+        "lion",
+        "preview",
+        "rift",
+        "soon",
+        "spotlight",
+        "wild"
+      ],
+      "ts": 1798448401,
+      "tweet_id": 2137473634407211008,
       "urls": []
     }
   ],
