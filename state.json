@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137806216772321310,
+    "last_id": 2137876495641006293,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -134,7 +134,8 @@
       2137569250726310255,
       2137638046728147030,
       2137717931727335666,
-      2137806216772321310
+      2137806216772321310,
+      2137876495641006293
     ]
   },
   "Razmosis": {
@@ -450,68 +451,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "explain his geniu node defense strategy to chat then got sapp over and over until he gave up the node think it s a stream sniper they see my screen it s unfair",
-      "tokens": [
-        "chat",
-        "defense",
-        "explain",
-        "gave",
-        "geniu",
-        "got",
-        "he",
-        "his",
-        "my",
-        "node",
-        "over",
-        "sapp",
-        "screen",
-        "see",
-        "sniper",
-        "strategy",
-        "stream",
-        "then",
-        "they",
-        "think",
-        "unfair",
-        "until",
-        "up"
-      ],
-      "ts": 1798372315,
-      "tweet_id": 2137154505640738870,
-      "urls": []
-    },
-    {
-      "handle": "Razmosis",
-      "norm_text": "the 10 coolest look item in wow forever their lore and where they drop guess the weapon from the boss which one is your number 1 wowforever worldofwarcraft media",
-      "tokens": [
-        "1",
-        "10",
-        "boss",
-        "coolest",
-        "drop",
-        "forever",
-        "guess",
-        "item",
-        "look",
-        "lore",
-        "media",
-        "number",
-        "one",
-        "their",
-        "they",
-        "weapon",
-        "where",
-        "which",
-        "worldofwarcraft",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1798373244,
-      "tweet_id": 2137158404166627678,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "new sonii goe off on blizzard over the state of pvp in wow forever you can t launch an mmo in 2026 and have the end game content be the same battleground we ve been play for 20 f cking year he say the endgame pvp is tremendously lack the pvp gear is sh t and there s no real reason to pvp he think they re design the game to be more of a friend slop mario party version of classic and he s not sure it s made for gamer wowforever media",
@@ -1119,6 +1058,42 @@
       ],
       "ts": 1798527695,
       "tweet_id": 2137806216772321310,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "chat say wow forever is overhyp and doesn t even argue yeah it kind of was because it was undercook the level 30 beta teas craft dungeon loot and set bonuse and then 60 has none of that media",
+      "tokens": [
+        "30",
+        "60",
+        "argue",
+        "because",
+        "beta",
+        "bonuse",
+        "chat",
+        "craft",
+        "doesn",
+        "dungeon",
+        "even",
+        "forever",
+        "has",
+        "kind",
+        "level",
+        "loot",
+        "media",
+        "none",
+        "overhyp",
+        "say",
+        "set",
+        "teas",
+        "then",
+        "undercook",
+        "was",
+        "wow",
+        "yeah"
+      ],
+      "ts": 1798544451,
+      "tweet_id": 2137876495641006293,
       "urls": []
     }
   ],
