@@ -450,43 +450,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "wowForeverInfo",
-      "norm_text": "insane glide laynerz glide over the lava in blackrock mountain to hunt down a rogue oh this was the sickest glide of all time and he s right here we ve seen some epic glide but this might be the greatest so far wowforever media",
-      "tokens": [
-        "blackrock",
-        "but",
-        "down",
-        "epic",
-        "far",
-        "glide",
-        "greatest",
-        "he",
-        "hunt",
-        "insane",
-        "lava",
-        "laynerz",
-        "media",
-        "might",
-        "mountain",
-        "oh",
-        "over",
-        "right",
-        "rogue",
-        "seen",
-        "sickest",
-        "so",
-        "some",
-        "time",
-        "ve",
-        "was",
-        "we",
-        "wowforever"
-      ],
-      "ts": 1798348040,
-      "tweet_id": 2137052690773582157,
-      "urls": []
-    },
-    {
       "handle": "ClipsForeverWoW",
       "norm_text": "this guy begg for a raid invite 50 time then walk out of onyxia with the tier helm and the bag roll a 34 on the helm then watch the same guy hit a 100 on the bag he s ruin my whole life",
       "tokens": [
@@ -1127,10 +1090,41 @@
       "ts": 1798512861,
       "tweet_id": 2137743997905104948,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "ashbringer the most legendary sword in wow is sitt in the wow forever game file with full stat and nobody can get it blizzard say it will return no date no word on how wowforever",
+      "tokens": [
+        "ashbringer",
+        "blizzard",
+        "can",
+        "date",
+        "file",
+        "forever",
+        "full",
+        "game",
+        "get",
+        "how",
+        "legendary",
+        "most",
+        "no",
+        "nobody",
+        "return",
+        "say",
+        "sitt",
+        "stat",
+        "sword",
+        "word",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798521235,
+      "tweet_id": 2137779120675459193,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137743997905104948,
+    "last_id": 2137779120675459193,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1249,7 +1243,8 @@
       2137620230843363427,
       2137620308165382423,
       2137702257307333090,
-      2137743997905104948
+      2137743997905104948,
+      2137779120675459193
     ]
   }
 }
