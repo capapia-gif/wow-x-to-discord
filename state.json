@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137953199684280325,
+    "last_id": 2137985694219850187,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -137,7 +137,8 @@
       2137806216772321310,
       2137876495641006293,
       2137906820555354334,
-      2137953199684280325
+      2137953199684280325,
+      2137985694219850187
     ]
   },
   "Razmosis": {
@@ -1149,6 +1150,42 @@
       ],
       "ts": 1798565081,
       "tweet_id": 2137963024606753029,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "one teammate push back on s deathball call and the premade ended right there all he asked for in warsong gulch was their dispel the ego is unreal on you i suggest one strat and you re instantly like just freak out",
+      "tokens": [
+        "asked",
+        "back",
+        "call",
+        "deathball",
+        "dispel",
+        "ego",
+        "ended",
+        "freak",
+        "gulch",
+        "he",
+        "instantly",
+        "just",
+        "like",
+        "one",
+        "premade",
+        "push",
+        "re",
+        "right",
+        "strat",
+        "suggest",
+        "teammate",
+        "their",
+        "there",
+        "unreal",
+        "warsong",
+        "was",
+        "you"
+      ],
+      "ts": 1798570486,
+      "tweet_id": 2137985694219850187,
       "urls": []
     }
   ],
