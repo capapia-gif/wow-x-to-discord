@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137717931727335666,
+    "last_id": 2137806216772321310,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -133,7 +133,8 @@
       2137521858245263399,
       2137569250726310255,
       2137638046728147030,
-      2137717931727335666
+      2137717931727335666,
+      2137806216772321310
     ]
   },
   "Razmosis": {
@@ -449,38 +450,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "this guy begg for a raid invite 50 time then walk out of onyxia with the tier helm and the bag roll a 34 on the helm then watch the same guy hit a 100 on the bag he s ruin my whole life",
-      "tokens": [
-        "100",
-        "34",
-        "50",
-        "bag",
-        "begg",
-        "guy",
-        "he",
-        "helm",
-        "hit",
-        "invite",
-        "life",
-        "my",
-        "onyxia",
-        "raid",
-        "roll",
-        "ruin",
-        "same",
-        "then",
-        "tier",
-        "time",
-        "walk",
-        "watch",
-        "whole"
-      ],
-      "ts": 1798355472,
-      "tweet_id": 2137083861968306517,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "explain his geniu node defense strategy to chat then got sapp over and over until he gave up the node think it s a stream sniper they see my screen it s unfair",
@@ -1120,6 +1089,36 @@
       ],
       "ts": 1798521235,
       "tweet_id": 2137779120675459193,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "bored of wow forever already say that s on you i m not even to the point where i m out of stuff to do with one character yet and it s quite literally my job to play the game",
+      "tokens": [
+        "already",
+        "bored",
+        "character",
+        "do",
+        "even",
+        "forever",
+        "game",
+        "job",
+        "literally",
+        "my",
+        "not",
+        "one",
+        "play",
+        "point",
+        "quite",
+        "say",
+        "stuff",
+        "where",
+        "wow",
+        "yet",
+        "you"
+      ],
+      "ts": 1798527695,
+      "tweet_id": 2137806216772321310,
       "urls": []
     }
   ],
