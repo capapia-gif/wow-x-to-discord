@@ -1084,6 +1084,17 @@
       "urls": []
     },
     {
+      "handle": "wowForeverInfo",
+      "norm_text": "ttv summit1g",
+      "tokens": [
+        "summit1g",
+        "ttv"
+      ],
+      "ts": 1798566057,
+      "tweet_id": 2137967121300926779,
+      "urls": []
+    },
+    {
       "handle": "ClipsForeverWoW",
       "norm_text": "one teammate push back on s deathball call and the premade ended right there all he asked for in warsong gulch was their dispel the ego is unreal on you i suggest one strat and you re instantly like just freak out",
       "tokens": [
@@ -1118,10 +1129,53 @@
       "ts": 1798570486,
       "tweet_id": 2137985694219850187,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "arena pvp is battleground a good display of pvp skill soda explain that bring up adding arena to forever early on was not popular you were basically castrat if you said you want arena before wow forever releas and now here we are cool battleground will we see arena added to forever or the same battleground iteration wowforever media",
+      "tokens": [
+        "added",
+        "adding",
+        "arena",
+        "basically",
+        "battleground",
+        "before",
+        "bring",
+        "castrat",
+        "cool",
+        "display",
+        "early",
+        "explain",
+        "forever",
+        "good",
+        "if",
+        "iteration",
+        "media",
+        "not",
+        "popular",
+        "pvp",
+        "releas",
+        "said",
+        "same",
+        "see",
+        "skill",
+        "soda",
+        "up",
+        "want",
+        "was",
+        "we",
+        "were",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798579460,
+      "tweet_id": 2138023336584319373,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137967121300926779,
+    "last_id": 2138023336584319373,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1243,7 +1297,8 @@
       2137743997905104948,
       2137779120675459193,
       2137963024606753029,
-      2137967121300926779
+      2137967121300926779,
+      2138023336584319373
     ]
   }
 }
