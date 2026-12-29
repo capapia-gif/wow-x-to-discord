@@ -450,34 +450,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "spitt on in booty bay was a terrible idea three guard piled on and he still kill the guy anyway then swam off clean media",
-      "tokens": [
-        "anyway",
-        "bay",
-        "booty",
-        "clean",
-        "guard",
-        "guy",
-        "he",
-        "idea",
-        "kill",
-        "media",
-        "off",
-        "piled",
-        "spitt",
-        "still",
-        "swam",
-        "terrible",
-        "then",
-        "three",
-        "was"
-      ],
-      "ts": 1798342223,
-      "tweet_id": 2137028292767101373,
-      "urls": []
-    },
-    {
       "handle": "wowForeverInfo",
       "norm_text": "insane glide laynerz glide over the lava in blackrock mountain to hunt down a rogue oh this was the sickest glide of all time and he s right here we ve seen some epic glide but this might be the greatest so far wowforever media",
       "tokens": [
@@ -1114,10 +1086,51 @@
       "ts": 1798506646,
       "tweet_id": 2137717931727335666,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "ruthless pilav say anyone who think forever warrior is harder than retail is living in a delusion is he like medically diagnos with like someth i don t want to be too rude the warrior expert settle a debate between two friend wonder which version of warrior is harder wowforever",
+      "tokens": [
+        "anyone",
+        "between",
+        "debate",
+        "delusion",
+        "diagnos",
+        "don",
+        "expert",
+        "forever",
+        "friend",
+        "harder",
+        "he",
+        "like",
+        "living",
+        "medically",
+        "pilav",
+        "retail",
+        "rude",
+        "ruthless",
+        "say",
+        "settle",
+        "someth",
+        "than",
+        "think",
+        "too",
+        "two",
+        "version",
+        "want",
+        "warrior",
+        "which",
+        "who",
+        "wonder",
+        "wowforever"
+      ],
+      "ts": 1798512861,
+      "tweet_id": 2137743997905104948,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137702257307333090,
+    "last_id": 2137743997905104948,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1235,7 +1248,8 @@
       2137577161527803968,
       2137620230843363427,
       2137620308165382423,
-      2137702257307333090
+      2137702257307333090,
+      2137743997905104948
     ]
   }
 }
