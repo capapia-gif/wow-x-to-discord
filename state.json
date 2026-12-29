@@ -1119,10 +1119,40 @@
       "urls": [
         "timesaver.gg"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "retail randy graycen think wow forever is the future of wow and retail is done not everyone agree guy the retail randy are coming out here tab back into your mythic 13 key bro wowforever",
+      "tokens": [
+        "13",
+        "agree",
+        "back",
+        "bro",
+        "coming",
+        "done",
+        "everyone",
+        "forever",
+        "future",
+        "graycen",
+        "guy",
+        "into",
+        "key",
+        "mythic",
+        "not",
+        "randy",
+        "retail",
+        "tab",
+        "think",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798502909,
+      "tweet_id": 2137702257307333090,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137620308165382423,
+    "last_id": 2137702257307333090,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1239,7 +1269,8 @@
       2137377678282129479,
       2137577161527803968,
       2137620230843363427,
-      2137620308165382423
+      2137620308165382423,
+      2137702257307333090
     ]
   }
 }
