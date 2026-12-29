@@ -608,9 +608,8 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2137609912075145488,
+    "last_id": 2137929309276828020,
     "seen_ids": [
-      1524141753590333448,
       1526579348278595588,
       1527957892493717504,
       1528420086846959617,
@@ -809,7 +808,8 @@
       2136748873507045647,
       2137111253847814340,
       2137473634407211008,
-      2137609912075145488
+      2137609912075145488,
+      2137929309276828020
     ]
   },
   "_recent_posts": [
@@ -867,6 +867,24 @@
       ],
       "ts": 1798480936,
       "tweet_id": 2137610097996255668,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "craft knife nocturne video will be upload soon to the wild rift channel",
+      "tokens": [
+        "channel",
+        "craft",
+        "knife",
+        "nocturne",
+        "rift",
+        "soon",
+        "upload",
+        "video",
+        "wild"
+      ],
+      "ts": 1798557042,
+      "tweet_id": 2137929309276828020,
       "urls": []
     }
   ],
