@@ -814,22 +814,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "skillcapped_lol",
-      "norm_text": "this tank has one of league s most disgust combo",
-      "tokens": [
-        "combo",
-        "disgust",
-        "has",
-        "league",
-        "most",
-        "one",
-        "tank"
-      ],
-      "ts": 1798374643,
-      "tweet_id": 2137164272241098854,
-      "urls": []
-    },
-    {
       "handle": "SkinSpotlights",
       "norm_text": "lion dancer braum wild rift gallery preview full spotlight will be out on the wild rift channel soon",
       "tokens": [
