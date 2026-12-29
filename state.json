@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137906820555354334,
+    "last_id": 2137953199684280325,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -136,7 +136,8 @@
       2137717931727335666,
       2137806216772321310,
       2137876495641006293,
-      2137906820555354334
+      2137906820555354334,
+      2137953199684280325
     ]
   },
   "Razmosis": {
@@ -1067,6 +1068,44 @@
       ],
       "ts": 1798551681,
       "tweet_id": 2137906820555354334,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "somebody check on chat gave him a full meltdown over rogue all it took was one message saying a 10 subtlety nerf is a bit harsh they re the best at pvp they re the best at gold farm what the f are you saying bro media",
+      "tokens": [
+        "10",
+        "best",
+        "bit",
+        "bro",
+        "chat",
+        "check",
+        "farm",
+        "full",
+        "gave",
+        "gold",
+        "harsh",
+        "him",
+        "media",
+        "meltdown",
+        "message",
+        "nerf",
+        "one",
+        "over",
+        "pvp",
+        "re",
+        "rogue",
+        "saying",
+        "somebody",
+        "subtlety",
+        "they",
+        "took",
+        "was",
+        "what",
+        "you"
+      ],
+      "ts": 1798562738,
+      "tweet_id": 2137953199684280325,
       "urls": []
     }
   ],
