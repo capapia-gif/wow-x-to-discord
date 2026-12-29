@@ -1107,10 +1107,53 @@
       "ts": 1798562738,
       "tweet_id": 2137953199684280325,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "raid rage summit1g goe full meltdown on his raid group in the barrow deep if i had f cking nine clone this would have been one shott summit end the raid and cool off we ve all been there the moment everyone realize it s time to disband and move on wowforever",
+      "tokens": [
+        "barrow",
+        "been",
+        "cking",
+        "clone",
+        "cool",
+        "deep",
+        "disband",
+        "end",
+        "everyone",
+        "full",
+        "goe",
+        "group",
+        "had",
+        "have",
+        "his",
+        "if",
+        "meltdown",
+        "moment",
+        "move",
+        "nine",
+        "off",
+        "one",
+        "rage",
+        "raid",
+        "realize",
+        "shott",
+        "summit",
+        "summit1g",
+        "there",
+        "time",
+        "ve",
+        "we",
+        "would",
+        "wowforever"
+      ],
+      "ts": 1798565081,
+      "tweet_id": 2137963024606753029,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2137779120675459193,
+    "last_id": 2137967121300926779,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1230,7 +1273,9 @@
       2137620308165382423,
       2137702257307333090,
       2137743997905104948,
-      2137779120675459193
+      2137779120675459193,
+      2137963024606753029,
+      2137967121300926779
     ]
   }
 }
