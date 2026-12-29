@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137638046728147030,
+    "last_id": 2137717931727335666,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -132,7 +132,8 @@
       2137456534493757651,
       2137521858245263399,
       2137569250726310255,
-      2137638046728147030
+      2137638046728147030,
+      2137717931727335666
     ]
   },
   "Razmosis": {
@@ -448,74 +449,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "over 8 minute alone against baron rivendare and the mount still didn t drop pack 75 oil of immolation on his holy paladin just to burn the skeleton before they could heal the boss",
-      "tokens": [
-        "75",
-        "8",
-        "against",
-        "alone",
-        "baron",
-        "before",
-        "boss",
-        "burn",
-        "could",
-        "didn",
-        "drop",
-        "heal",
-        "his",
-        "holy",
-        "immolation",
-        "just",
-        "minute",
-        "mount",
-        "oil",
-        "over",
-        "pack",
-        "paladin",
-        "rivendare",
-        "skeleton",
-        "still",
-        "they"
-      ],
-      "ts": 1798332620,
-      "tweet_id": 2136988014198788195,
-      "urls": [
-        "xcopy.uk/ClipsForeverWoW/status/2136988014198788195",
-        "xcopy.uk/Rextroy3"
-      ]
-    },
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "parkour swifty catche a pro wsg flag carrier using secret mountain jump to escape no no no no he s going straight up the mountain wowforever",
-      "tokens": [
-        "carrier",
-        "catche",
-        "escape",
-        "flag",
-        "going",
-        "he",
-        "jump",
-        "mountain",
-        "no",
-        "parkour",
-        "pro",
-        "secret",
-        "straight",
-        "swifty",
-        "up",
-        "using",
-        "wowforever",
-        "wsg"
-      ],
-      "ts": 1798332745,
-      "tweet_id": 2136988537350398326,
-      "urls": [
-        "xcopy.uk/WowForeverInfo/status/2136988537350398326",
-        "xcopy.uk/search?f=tweets&q=%23WoWForever"
-      ]
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "spitt on in booty bay was a terrible idea three guard piled on and he still kill the guy anyway then swam off clean media",
@@ -1148,6 +1081,38 @@
       ],
       "ts": 1798502909,
       "tweet_id": 2137702257307333090,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "3 mob on him black lotu in reach then a same faction paladin show up is still fuming about it dismount loot it mount up run away while i m fight the three mob",
+      "tokens": [
+        "3",
+        "about",
+        "away",
+        "black",
+        "dismount",
+        "faction",
+        "fight",
+        "fuming",
+        "him",
+        "loot",
+        "lotu",
+        "mob",
+        "mount",
+        "paladin",
+        "reach",
+        "run",
+        "same",
+        "show",
+        "still",
+        "then",
+        "three",
+        "up",
+        "while"
+      ],
+      "ts": 1798506646,
+      "tweet_id": 2137717931727335666,
       "urls": []
     }
   ],
