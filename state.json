@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137876495641006293,
+    "last_id": 2137906820555354334,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -135,7 +135,8 @@
       2137638046728147030,
       2137717931727335666,
       2137806216772321310,
-      2137876495641006293
+      2137876495641006293,
+      2137906820555354334
     ]
   },
   "Razmosis": {
@@ -1094,6 +1095,41 @@
       ],
       "ts": 1798544451,
       "tweet_id": 2137876495641006293,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "one player say sell cheap tanari summon got him permabann for hack read the unconfirm reddit story live why does a mass report ever equal a perma ban it s kind of weird",
+      "tokens": [
+        "ban",
+        "cheap",
+        "does",
+        "equal",
+        "ever",
+        "got",
+        "hack",
+        "him",
+        "kind",
+        "live",
+        "mass",
+        "one",
+        "perma",
+        "permabann",
+        "player",
+        "read",
+        "reddit",
+        "report",
+        "say",
+        "sell",
+        "story",
+        "summon",
+        "tanari",
+        "unconfirm",
+        "weird",
+        "why"
+      ],
+      "ts": 1798551681,
+      "tweet_id": 2137906820555354334,
       "urls": []
     }
   ],
