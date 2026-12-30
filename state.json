@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138112473098002570,
+    "last_id": 2138167423643574285,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -141,7 +141,8 @@
       2137985694219850187,
       2138078266518814878,
       2138109090253422763,
-      2138112473098002570
+      2138112473098002570,
+      2138167423643574285
     ]
   },
   "Razmosis": {
@@ -458,34 +459,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "call the opener perfectly then realiz he was in the wrong spec on king gordok sprint in vanishe and only then notice he has no cold blood",
-      "tokens": [
-        "blood",
-        "call",
-        "cold",
-        "gordok",
-        "has",
-        "he",
-        "king",
-        "no",
-        "notice",
-        "only",
-        "opener",
-        "perfectly",
-        "realiz",
-        "spec",
-        "sprint",
-        "then",
-        "vanishe",
-        "was",
-        "wrong"
-      ],
-      "ts": 1798444324,
-      "tweet_id": 2137456534493757651,
-      "urls": []
-    },
     {
       "handle": "Razmosis",
       "norm_text": "every legendary from classic and wow forever which one are in the game which are coming and the one that dropp only once in the whole world guess the legendary from the boss which one do you want first wowforever worldofwarcraft",
@@ -1255,6 +1228,41 @@
       ],
       "ts": 1798599905,
       "tweet_id": 2138109090253422763,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "one reddit thread later wuber is gone from s addon he read the claim that people who pay get prioritiz call it debatable rmt and uninstall it live i should have taken a wuber to tarren mill before i uninstall it",
+      "tokens": [
+        "addon",
+        "before",
+        "call",
+        "claim",
+        "debatable",
+        "get",
+        "gone",
+        "have",
+        "he",
+        "later",
+        "live",
+        "mill",
+        "one",
+        "pay",
+        "people",
+        "prioritiz",
+        "read",
+        "reddit",
+        "rmt",
+        "should",
+        "taken",
+        "tarren",
+        "thread",
+        "uninstall",
+        "who",
+        "wuber"
+      ],
+      "ts": 1798613813,
+      "tweet_id": 2138167423643574285,
       "urls": []
     }
   ],
