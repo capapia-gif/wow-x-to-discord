@@ -1232,6 +1232,19 @@
     },
     {
       "handle": "ClipsForeverWoW",
+      "norm_text": "full post here",
+      "tokens": [
+        "full",
+        "post"
+      ],
+      "ts": 1798600712,
+      "tweet_id": 2138112473098002570,
+      "urls": [
+        "reddit.com/r/wowforever/comments/1ywmzzm/the_warlock_summoner_addon_is_likely_payforplay"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
       "norm_text": "one reddit thread later wuber is gone from s addon he read the claim that people who pay get prioritiz call it debatable rmt and uninstall it live i should have taken a wuber to tarren mill before i uninstall it",
       "tokens": [
         "addon",
