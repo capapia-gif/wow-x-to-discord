@@ -148,7 +148,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2138233136894869884,
+    "last_id": 2138349409922342938,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -254,7 +254,8 @@
       2137504057790976093,
       2138053811662975083,
       2138219517134471263,
-      2138233136894869884
+      2138233136894869884,
+      2138349409922342938
     ]
   },
   "Wowhead": {
@@ -1325,10 +1326,73 @@
       "ts": 1798649273,
       "tweet_id": 2138316150916223104,
       "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "full level 29 twink set for every class in wow forever horde and alliance gear enchant how to stay 29 and the best add ons ah price change every day which class is your twink wowforever worldofwarcraft",
+      "tokens": [
+        "29",
+        "add",
+        "ah",
+        "alliance",
+        "best",
+        "change",
+        "class",
+        "day",
+        "enchant",
+        "every",
+        "forever",
+        "full",
+        "gear",
+        "horde",
+        "how",
+        "level",
+        "ons",
+        "price",
+        "set",
+        "stay",
+        "twink",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798657202,
+      "tweet_id": 2138349409922342938,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "it s over dsp quit wow forever for good call out blizzard and asmongold on the way out asmongold doesn t really give a sh t right he want the clip to react to wowforever",
+      "tokens": [
+        "asmongold",
+        "blizzard",
+        "call",
+        "clip",
+        "doesn",
+        "dsp",
+        "forever",
+        "give",
+        "good",
+        "he",
+        "over",
+        "quit",
+        "react",
+        "really",
+        "right",
+        "sh",
+        "want",
+        "way",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798659021,
+      "tweet_id": 2138357038300446948,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138299017666937185,
+    "last_id": 2138357038300446948,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1454,7 +1518,8 @@
       2138023336584319373,
       2138090792267006326,
       2138298788758630621,
-      2138299017666937185
+      2138299017666937185,
+      2138357038300446948
     ]
   }
 }
