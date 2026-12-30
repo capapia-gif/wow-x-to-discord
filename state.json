@@ -146,7 +146,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2138053811662975083,
+    "last_id": 2138219517134471263,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -250,7 +250,8 @@
       2136805644573245561,
       2137158404166627678,
       2137504057790976093,
-      2138053811662975083
+      2138053811662975083,
+      2138219517134471263
     ]
   },
   "Wowhead": {
@@ -1276,6 +1277,36 @@
       ],
       "ts": 1798613813,
       "tweet_id": 2138167423643574285,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "correction a few enchant in this post can t be learn yet hunter and rogue glove use 10 agility hunter weapon use 15 agility priest druid mage and warlock leave the glove without an enchant for now",
+      "tokens": [
+        "10",
+        "15",
+        "agility",
+        "can",
+        "correction",
+        "druid",
+        "enchant",
+        "few",
+        "glove",
+        "hunter",
+        "learn",
+        "leave",
+        "mage",
+        "post",
+        "priest",
+        "rogue",
+        "use",
+        "warlock",
+        "weapon",
+        "without",
+        "yet"
+      ],
+      "ts": 1798626233,
+      "tweet_id": 2138219517134471263,
       "urls": []
     }
   ],
