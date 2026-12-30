@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138316150916223104,
+    "last_id": 2138386964621480081,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -144,7 +144,8 @@
       2138112473098002570,
       2138167423643574285,
       2138240414473670718,
-      2138316150916223104
+      2138316150916223104,
+      2138386964621480081
     ]
   },
   "Razmosis": {
@@ -1321,6 +1322,39 @@
       ],
       "ts": 1798659021,
       "tweet_id": 2138357038300446948,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "wow forever is pander to 70 year old dad say he want a more retail game where travel through azeroth still matter i would like to play basically retail in the world of azeroth with the pain of travel and the world matter",
+      "tokens": [
+        "70",
+        "azeroth",
+        "basically",
+        "dad",
+        "forever",
+        "game",
+        "he",
+        "like",
+        "matter",
+        "old",
+        "pain",
+        "pander",
+        "play",
+        "retail",
+        "say",
+        "still",
+        "through",
+        "travel",
+        "want",
+        "where",
+        "world",
+        "would",
+        "wow",
+        "year"
+      ],
+      "ts": 1798666156,
+      "tweet_id": 2138386964621480081,
       "urls": []
     }
   ],
