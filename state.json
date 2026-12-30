@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138078266518814878,
+    "last_id": 2138112473098002570,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -139,7 +139,9 @@
       2137906820555354334,
       2137953199684280325,
       2137985694219850187,
-      2138078266518814878
+      2138078266518814878,
+      2138109090253422763,
+      2138112473098002570
     ]
   },
   "Razmosis": {
@@ -1208,6 +1210,51 @@
       ],
       "ts": 1798595543,
       "tweet_id": 2138090792267006326,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "wuber send some warlock to the front of the line even when other are cheaper they re call vig the addon s own vip the maker say they re people who help build it a reddit player suspect the spot are sold for real money no proof so far source u willowshank on reddit",
+      "tokens": [
+        "addon",
+        "build",
+        "call",
+        "cheaper",
+        "even",
+        "far",
+        "front",
+        "help",
+        "line",
+        "maker",
+        "money",
+        "no",
+        "other",
+        "own",
+        "people",
+        "player",
+        "proof",
+        "re",
+        "real",
+        "reddit",
+        "say",
+        "send",
+        "so",
+        "sold",
+        "some",
+        "source",
+        "spot",
+        "suspect",
+        "they",
+        "vig",
+        "vip",
+        "warlock",
+        "when",
+        "who",
+        "willowshank",
+        "wuber"
+      ],
+      "ts": 1798599905,
+      "tweet_id": 2138109090253422763,
       "urls": []
     }
   ],
