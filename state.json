@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2137985694219850187,
+    "last_id": 2138078266518814878,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -138,7 +138,8 @@
       2137876495641006293,
       2137906820555354334,
       2137953199684280325,
-      2137985694219850187
+      2137985694219850187,
+      2138078266518814878
     ]
   },
   "Razmosis": {
@@ -1166,10 +1167,84 @@
       "ts": 1798586726,
       "tweet_id": 2138053811662975083,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "chat told he was 16 then the ban start during a wow forever raid he start bann viewer and told everyone to just say good stream tim i am calm bro i m going to f ing ban and kick everybody",
+      "tokens": [
+        "16",
+        "am",
+        "ban",
+        "bann",
+        "bro",
+        "calm",
+        "chat",
+        "during",
+        "everybody",
+        "everyone",
+        "forever",
+        "going",
+        "good",
+        "he",
+        "ing",
+        "just",
+        "kick",
+        "raid",
+        "say",
+        "start",
+        "stream",
+        "then",
+        "tim",
+        "told",
+        "viewer",
+        "was",
+        "wow"
+      ],
+      "ts": 1798592556,
+      "tweet_id": 2138078266518814878,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "target dummy xaryu s chat give him the strat for ancient of decay literally stand still everyone in my chat is saying you just stand still don t move and you just kill it is that true overnerf or intend seem blizzard is still look for that happy balance wowforever",
+      "tokens": [
+        "ancient",
+        "balance",
+        "blizzard",
+        "chat",
+        "decay",
+        "don",
+        "dummy",
+        "everyone",
+        "give",
+        "happy",
+        "him",
+        "intend",
+        "just",
+        "kill",
+        "literally",
+        "look",
+        "move",
+        "my",
+        "overnerf",
+        "saying",
+        "seem",
+        "stand",
+        "still",
+        "strat",
+        "target",
+        "true",
+        "wowforever",
+        "xaryu",
+        "you"
+      ],
+      "ts": 1798595543,
+      "tweet_id": 2138090792267006326,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138023336584319373,
+    "last_id": 2138090792267006326,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1292,7 +1367,8 @@
       2137779120675459193,
       2137963024606753029,
       2137967121300926779,
-      2138023336584319373
+      2138023336584319373,
+      2138090792267006326
     ]
   }
 }
