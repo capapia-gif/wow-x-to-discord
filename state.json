@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138167423643574285,
+    "last_id": 2138240414473670718,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -142,7 +142,8 @@
       2138078266518814878,
       2138109090253422763,
       2138112473098002570,
-      2138167423643574285
+      2138167423643574285,
+      2138240414473670718
     ]
   },
   "Razmosis": {
@@ -1314,6 +1315,41 @@
       ],
       "ts": 1798629480,
       "tweet_id": 2138233136894869884,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "190 dire maul run for one single book had farm dire maul north over and over for nostro s compendium of dragon slay this time the chest finally gave it up we finally got the epic compendium bro that never happen",
+      "tokens": [
+        "190",
+        "book",
+        "bro",
+        "chest",
+        "compendium",
+        "dire",
+        "dragon",
+        "epic",
+        "farm",
+        "finally",
+        "gave",
+        "got",
+        "had",
+        "happen",
+        "maul",
+        "never",
+        "north",
+        "nostro",
+        "one",
+        "over",
+        "run",
+        "single",
+        "slay",
+        "time",
+        "up",
+        "we"
+      ],
+      "ts": 1798631216,
+      "tweet_id": 2138240414473670718,
       "urls": []
     }
   ],
