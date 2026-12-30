@@ -142,7 +142,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2137504057790976093,
+    "last_id": 2138053811662975083,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -245,7 +245,8 @@
       2136438156224327853,
       2136805644573245561,
       2137158404166627678,
-      2137504057790976093
+      2137504057790976093,
+      2138053811662975083
     ]
   },
   "Wowhead": {
@@ -1133,6 +1134,37 @@
       ],
       "ts": 1798579460,
       "tweet_id": 2138023336584319373,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "full level 19 twink set for every class in wow forever horde and alliance gear enchant and where to get it ah price change every day which class is your twink wowforever worldofwarcraft",
+      "tokens": [
+        "19",
+        "ah",
+        "alliance",
+        "change",
+        "class",
+        "day",
+        "enchant",
+        "every",
+        "forever",
+        "full",
+        "gear",
+        "get",
+        "horde",
+        "level",
+        "price",
+        "set",
+        "twink",
+        "where",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798586726,
+      "tweet_id": 2138053811662975083,
       "urls": []
     }
   ],
