@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138240414473670718,
+    "last_id": 2138316150916223104,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -143,7 +143,8 @@
       2138109090253422763,
       2138112473098002570,
       2138167423643574285,
-      2138240414473670718
+      2138240414473670718,
+      2138316150916223104
     ]
   },
   "Razmosis": {
@@ -1297,6 +1298,57 @@
       ],
       "ts": 1798645188,
       "tweet_id": 2138299017666937185,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "zul farrak has more content than all of path of exile accord to the gold he farm in zf still matter for his character once you ve beaten poe 2 he say noth you get matter because the next season reset it all someth has purpose and then the other thing has no purpose it s hard to have fun when there s no goal in the game",
+      "tokens": [
+        "2",
+        "accord",
+        "beaten",
+        "because",
+        "character",
+        "content",
+        "exile",
+        "farm",
+        "farrak",
+        "fun",
+        "game",
+        "get",
+        "goal",
+        "gold",
+        "hard",
+        "has",
+        "have",
+        "he",
+        "his",
+        "matter",
+        "next",
+        "no",
+        "noth",
+        "once",
+        "other",
+        "path",
+        "poe",
+        "purpose",
+        "reset",
+        "say",
+        "season",
+        "someth",
+        "still",
+        "than",
+        "then",
+        "there",
+        "thing",
+        "ve",
+        "when",
+        "you",
+        "zf",
+        "zul"
+      ],
+      "ts": 1798649273,
+      "tweet_id": 2138316150916223104,
       "urls": []
     }
   ],
