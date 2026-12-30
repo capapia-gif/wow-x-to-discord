@@ -816,42 +816,6 @@
   "_recent_posts": [
     {
       "handle": "SkinSpotlights",
-      "norm_text": "new sale end on monday 4 january 6 00 pm utc",
-      "tokens": [
-        "00",
-        "4",
-        "6",
-        "end",
-        "january",
-        "monday",
-        "pm",
-        "sale",
-        "utc"
-      ],
-      "ts": 1798480892,
-      "tweet_id": 2137609912075145488,
-      "urls": []
-    },
-    {
-      "handle": "LeagueOfLeaks",
-      "norm_text": "new weekly skin sale available until monday january 4 2027",
-      "tokens": [
-        "2027",
-        "4",
-        "available",
-        "january",
-        "monday",
-        "sale",
-        "skin",
-        "until",
-        "weekly"
-      ],
-      "ts": 1798480936,
-      "tweet_id": 2137610097996255668,
-      "urls": []
-    },
-    {
-      "handle": "SkinSpotlights",
       "norm_text": "craft knife nocturne video will be upload soon to the wild rift channel",
       "tokens": [
         "channel",
