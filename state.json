@@ -146,7 +146,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2138219517134471263,
+    "last_id": 2138233136894869884,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -251,7 +251,8 @@
       2137158404166627678,
       2137504057790976093,
       2138053811662975083,
-      2138219517134471263
+      2138219517134471263,
+      2138233136894869884
     ]
   },
   "Wowhead": {
@@ -460,37 +461,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Razmosis",
-      "norm_text": "every legendary from classic and wow forever which one are in the game which are coming and the one that dropp only once in the whole world guess the legendary from the boss which one do you want first wowforever worldofwarcraft",
-      "tokens": [
-        "boss",
-        "classic",
-        "coming",
-        "do",
-        "dropp",
-        "every",
-        "first",
-        "forever",
-        "game",
-        "guess",
-        "legendary",
-        "once",
-        "one",
-        "only",
-        "want",
-        "which",
-        "whole",
-        "world",
-        "worldofwarcraft",
-        "wow",
-        "wowforever",
-        "you"
-      ],
-      "ts": 1798455654,
-      "tweet_id": 2137504057790976093,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "venruki would rather destroy his water than accept junk instead of 1 gold the price is 1g not a bunch of rubbish",
@@ -1307,6 +1277,43 @@
       ],
       "ts": 1798626233,
       "tweet_id": 2138219517134471263,
+      "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "guess the classic weapon from its shape and the boss all of these are still in wow forever arcanite reaper both dal rend s sword ironfoe quel serrar and the shield that really spin which one is your number 1 wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "arcanite",
+        "boss",
+        "both",
+        "classic",
+        "dal",
+        "forever",
+        "guess",
+        "ironfoe",
+        "its",
+        "number",
+        "one",
+        "quel",
+        "really",
+        "reaper",
+        "rend",
+        "serrar",
+        "shape",
+        "shield",
+        "spin",
+        "still",
+        "sword",
+        "these",
+        "weapon",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798629480,
+      "tweet_id": 2138233136894869884,
       "urls": []
     }
   ],
