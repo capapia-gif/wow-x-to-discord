@@ -463,40 +463,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "zero reaction while casually kill s real dad in world pvp ran into jock skyseer in summit of eternity dropp him without realiz who it was and never stopp talk to chat",
-      "tokens": [
-        "casually",
-        "chat",
-        "dad",
-        "dropp",
-        "eternity",
-        "him",
-        "into",
-        "jock",
-        "kill",
-        "never",
-        "pvp",
-        "ran",
-        "reaction",
-        "real",
-        "realiz",
-        "skyseer",
-        "stopp",
-        "summit",
-        "talk",
-        "was",
-        "while",
-        "who",
-        "without",
-        "world",
-        "zero"
-      ],
-      "ts": 1798471198,
-      "tweet_id": 2137569250726310255,
-      "urls": []
-    },
-    {
       "handle": "wowForeverInfo",
       "norm_text": "ego pshero ask chat which class has the biggest ego in the game they decide tank either prot paladin or prot warrior it has to be a tank right what class spec do you think has the biggest ego wowforever",
       "tokens": [
@@ -1325,10 +1291,49 @@
       "ts": 1798631216,
       "tweet_id": 2138240414473670718,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "new shobek say blizzard ruin his childhood dream game with one rogue talent my childhood dream game and they put double sap in it they put double sap in my childhood dream game dude wowforever media",
+      "tokens": [
+        "blizzard",
+        "childhood",
+        "double",
+        "dream",
+        "dude",
+        "game",
+        "his",
+        "media",
+        "my",
+        "one",
+        "put",
+        "rogue",
+        "ruin",
+        "sap",
+        "say",
+        "shobek",
+        "talent",
+        "they",
+        "wowforever"
+      ],
+      "ts": 1798645133,
+      "tweet_id": 2138298788758630621,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "ttv shobek",
+      "tokens": [
+        "shobek",
+        "ttv"
+      ],
+      "ts": 1798645188,
+      "tweet_id": 2138299017666937185,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138090792267006326,
+    "last_id": 2138299017666937185,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1452,7 +1457,9 @@
       2137963024606753029,
       2137967121300926779,
       2138023336584319373,
-      2138090792267006326
+      2138090792267006326,
+      2138298788758630621,
+      2138299017666937185
     ]
   }
 }
