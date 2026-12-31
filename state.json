@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138386964621480081,
+    "last_id": 2138440308471767487,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -145,7 +145,8 @@
       2138167423643574285,
       2138240414473670718,
       2138316150916223104,
-      2138386964621480081
+      2138386964621480081,
+      2138440308471767487
     ]
   },
   "Razmosis": {
@@ -465,36 +466,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "retail randy graycen think wow forever is the future of wow and retail is done not everyone agree guy the retail randy are coming out here tab back into your mythic 13 key bro wowforever",
-      "tokens": [
-        "13",
-        "agree",
-        "back",
-        "bro",
-        "coming",
-        "done",
-        "everyone",
-        "forever",
-        "future",
-        "graycen",
-        "guy",
-        "into",
-        "key",
-        "mythic",
-        "not",
-        "randy",
-        "retail",
-        "tab",
-        "think",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1798502909,
-      "tweet_id": 2137702257307333090,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "3 mob on him black lotu in reach then a same faction paladin show up is still fuming about it dismount loot it mount up run away while i m fight the three mob",
@@ -1387,6 +1358,41 @@
       ],
       "ts": 1798674003,
       "tweet_id": 2138419877329448995,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "a tree walk into warsong gulch and the other team never figur it out queu in tree form they all took him for the healer while he was the one dish out the damage i m a full tree dude they re all confus they think i m the healer",
+      "tokens": [
+        "confus",
+        "damage",
+        "dish",
+        "dude",
+        "figur",
+        "form",
+        "full",
+        "gulch",
+        "he",
+        "healer",
+        "him",
+        "into",
+        "never",
+        "one",
+        "other",
+        "queu",
+        "re",
+        "team",
+        "they",
+        "think",
+        "took",
+        "tree",
+        "walk",
+        "warsong",
+        "was",
+        "while"
+      ],
+      "ts": 1798678874,
+      "tweet_id": 2138440308471767487,
       "urls": []
     }
   ],
