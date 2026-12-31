@@ -1354,10 +1354,33 @@
       "ts": 1798681445,
       "tweet_id": 2138451091562074608,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "bald simonize reveal the real reason he play a human the fantasy for me is the follicle count wowforever media",
+      "tokens": [
+        "bald",
+        "count",
+        "fantasy",
+        "follicle",
+        "he",
+        "human",
+        "me",
+        "media",
+        "play",
+        "real",
+        "reason",
+        "reveal",
+        "simonize",
+        "wowforever"
+      ],
+      "ts": 1798691882,
+      "tweet_id": 2138494868175605903,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138451091562074608,
+    "last_id": 2138494868175605903,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1486,7 +1509,8 @@
       2138299017666937185,
       2138357038300446948,
       2138419877329448995,
-      2138451091562074608
+      2138451091562074608,
+      2138494868175605903
     ]
   }
 }
