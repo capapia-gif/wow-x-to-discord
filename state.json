@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138524418552823835,
+    "last_id": 2138539562418745735,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -147,7 +147,8 @@
       2138316150916223104,
       2138386964621480081,
       2138440308471767487,
-      2138524418552823835
+      2138524418552823835,
+      2138539562418745735
     ]
   },
   "Razmosis": {
@@ -467,36 +468,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "bored of wow forever already say that s on you i m not even to the point where i m out of stuff to do with one character yet and it s quite literally my job to play the game",
-      "tokens": [
-        "already",
-        "bored",
-        "character",
-        "do",
-        "even",
-        "forever",
-        "game",
-        "job",
-        "literally",
-        "my",
-        "not",
-        "one",
-        "play",
-        "point",
-        "quite",
-        "say",
-        "stuff",
-        "where",
-        "wow",
-        "yet",
-        "you"
-      ],
-      "ts": 1798527695,
-      "tweet_id": 2137806216772321310,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "chat say wow forever is overhyp and doesn t even argue yeah it kind of was because it was undercook the level 30 beta teas craft dungeon loot and set bonuse and then 60 has none of that media",
@@ -1395,6 +1366,19 @@
       "ts": 1798698927,
       "tweet_id": 2138524418552823835,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "full post",
+      "tokens": [
+        "full",
+        "post"
+      ],
+      "ts": 1798702538,
+      "tweet_id": 2138539562418745735,
+      "urls": [
+        "reddit.com/r/classicwow/comments/1yxrrht/the_wuber_creator_just_announced_hes_deleting_the"
+      ]
     }
   ],
   "wowForeverInfo": {
