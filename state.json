@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138440308471767487,
+    "last_id": 2138524418552823835,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -146,7 +146,8 @@
       2138240414473670718,
       2138316150916223104,
       2138386964621480081,
-      2138440308471767487
+      2138440308471767487,
+      2138524418552823835
     ]
   },
   "Razmosis": {
@@ -1345,6 +1346,54 @@
       ],
       "ts": 1798691882,
       "tweet_id": 2138494868175605903,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "wuber is dead the guy who made it just pull the plug one day after the vip driver drama he post his goodbye in the addon s discord and said he was delet wuber the server got wiped and the github is archiv some people in life are giver other just take shit away source r classicwow on reddit",
+      "tokens": [
+        "addon",
+        "after",
+        "archiv",
+        "away",
+        "classicwow",
+        "day",
+        "dead",
+        "delet",
+        "discord",
+        "drama",
+        "driver",
+        "github",
+        "giver",
+        "goodbye",
+        "got",
+        "guy",
+        "he",
+        "his",
+        "just",
+        "life",
+        "made",
+        "one",
+        "other",
+        "people",
+        "plug",
+        "post",
+        "pull",
+        "reddit",
+        "said",
+        "server",
+        "shit",
+        "some",
+        "source",
+        "take",
+        "vip",
+        "was",
+        "who",
+        "wiped",
+        "wuber"
+      ],
+      "ts": 1798698927,
+      "tweet_id": 2138524418552823835,
       "urls": []
     }
   ],
