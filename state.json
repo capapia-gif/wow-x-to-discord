@@ -472,49 +472,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "wowForeverInfo",
-      "norm_text": "arena pvp is battleground a good display of pvp skill soda explain that bring up adding arena to forever early on was not popular you were basically castrat if you said you want arena before wow forever releas and now here we are cool battleground will we see arena added to forever or the same battleground iteration wowforever media",
-      "tokens": [
-        "added",
-        "adding",
-        "arena",
-        "basically",
-        "battleground",
-        "before",
-        "bring",
-        "castrat",
-        "cool",
-        "display",
-        "early",
-        "explain",
-        "forever",
-        "good",
-        "if",
-        "iteration",
-        "media",
-        "not",
-        "popular",
-        "pvp",
-        "releas",
-        "said",
-        "same",
-        "see",
-        "skill",
-        "soda",
-        "up",
-        "want",
-        "was",
-        "we",
-        "were",
-        "wow",
-        "wowforever",
-        "you"
-      ],
-      "ts": 1798579460,
-      "tweet_id": 2138023336584319373,
-      "urls": []
-    },
-    {
       "handle": "Razmosis",
       "norm_text": "full level 19 twink set for every class in wow forever horde and alliance gear enchant and where to get it ah price change every day which class is your twink wowforever worldofwarcraft",
       "tokens": [
@@ -1345,10 +1302,46 @@
       "ts": 1798738332,
       "tweet_id": 2138689693193785637,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "zf gate tip esfand experiment with lower your fps to help execute the zf gate skip there s been a couple of thread and discussion that it work and we can see here it did in fact work first try wowforever",
+      "tokens": [
+        "been",
+        "can",
+        "couple",
+        "did",
+        "discussion",
+        "esfand",
+        "execute",
+        "experiment",
+        "fact",
+        "first",
+        "fps",
+        "gate",
+        "help",
+        "lower",
+        "see",
+        "skip",
+        "there",
+        "thread",
+        "tip",
+        "try",
+        "we",
+        "work",
+        "wowforever",
+        "zf"
+      ],
+      "ts": 1798748622,
+      "tweet_id": 2138732851877302296,
+      "urls": [
+        "nitter.netbub.com/WowForeverInfo/status/2138732851877302296",
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138689693193785637,
+    "last_id": 2138732851877302296,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1480,7 +1473,8 @@
       2138451091562074608,
       2138494868175605903,
       2138683255859871791,
-      2138689693193785637
+      2138689693193785637,
+      2138732851877302296
     ]
   }
 }
