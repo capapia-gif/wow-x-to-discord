@@ -1356,10 +1356,42 @@
       "ts": 1798666156,
       "tweet_id": 2138386964621480081,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "blackout swifty eat 4 blackout proc in 13 second after gett jump by a shadow priest i m not gonna lie that was a lot of blackout proc man absolutely brutal rng wowforever media",
+      "tokens": [
+        "13",
+        "4",
+        "absolutely",
+        "after",
+        "blackout",
+        "brutal",
+        "eat",
+        "gett",
+        "gonna",
+        "jump",
+        "lie",
+        "lot",
+        "man",
+        "media",
+        "not",
+        "priest",
+        "proc",
+        "rng",
+        "second",
+        "shadow",
+        "swifty",
+        "was",
+        "wowforever"
+      ],
+      "ts": 1798674003,
+      "tweet_id": 2138419877329448995,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138357038300446948,
+    "last_id": 2138419877329448995,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1486,7 +1518,8 @@
       2138090792267006326,
       2138298788758630621,
       2138299017666937185,
-      2138357038300446948
+      2138357038300446948,
+      2138419877329448995
     ]
   }
 }
