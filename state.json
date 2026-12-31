@@ -467,38 +467,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "3 mob on him black lotu in reach then a same faction paladin show up is still fuming about it dismount loot it mount up run away while i m fight the three mob",
-      "tokens": [
-        "3",
-        "about",
-        "away",
-        "black",
-        "dismount",
-        "faction",
-        "fight",
-        "fuming",
-        "him",
-        "loot",
-        "lotu",
-        "mob",
-        "mount",
-        "paladin",
-        "reach",
-        "run",
-        "same",
-        "show",
-        "still",
-        "then",
-        "three",
-        "up",
-        "while"
-      ],
-      "ts": 1798506646,
-      "tweet_id": 2137717931727335666,
-      "urls": []
-    },
-    {
       "handle": "wowForeverInfo",
       "norm_text": "ruthless pilav say anyone who think forever warrior is harder than retail is living in a delusion is he like medically diagnos with like someth i don t want to be too rude the warrior expert settle a debate between two friend wonder which version of warrior is harder wowforever",
       "tokens": [
@@ -1394,10 +1362,43 @@
       "ts": 1798678874,
       "tweet_id": 2138440308471767487,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "toxic casual who s more toxic the casual or the sweat soda think it s the player stuck at work mad they can t log in they re just sh tting on everyone else who is logg in trying to get a w on them wowforever",
+      "tokens": [
+        "can",
+        "casual",
+        "else",
+        "everyone",
+        "get",
+        "just",
+        "log",
+        "logg",
+        "mad",
+        "player",
+        "re",
+        "sh",
+        "soda",
+        "stuck",
+        "sweat",
+        "them",
+        "they",
+        "think",
+        "toxic",
+        "trying",
+        "tting",
+        "who",
+        "work",
+        "wowforever"
+      ],
+      "ts": 1798681445,
+      "tweet_id": 2138451091562074608,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138419877329448995,
+    "last_id": 2138451091562074608,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1525,7 +1526,8 @@
       2138298788758630621,
       2138299017666937185,
       2138357038300446948,
-      2138419877329448995
+      2138419877329448995,
+      2138451091562074608
     ]
   }
 }
