@@ -609,9 +609,8 @@
     ]
   },
   "SkinSpotlights": {
-    "last_id": 2137929309276828020,
+    "last_id": 2138560799886962783,
     "seen_ids": [
-      1526579348278595588,
       1527957892493717504,
       1528420086846959617,
       1539687223192428544,
@@ -810,7 +809,8 @@
       2137111253847814340,
       2137473634407211008,
       2137609912075145488,
-      2137929309276828020
+      2137929309276828020,
+      2138560799886962783
     ]
   },
   "_recent_posts": [
@@ -920,6 +920,25 @@
       ],
       "ts": 1798657202,
       "tweet_id": 2138349407527653689,
+      "urls": []
+    },
+    {
+      "handle": "SkinSpotlights",
+      "norm_text": "inkshadow brand wild rift gallery preview full spotlight will be out on the wild rift channel soon",
+      "tokens": [
+        "brand",
+        "channel",
+        "full",
+        "gallery",
+        "inkshadow",
+        "preview",
+        "rift",
+        "soon",
+        "spotlight",
+        "wild"
+      ],
+      "ts": 1798707601,
+      "tweet_id": 2138560799886962783,
       "urls": []
     }
   ],
