@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138539562418745735,
+    "last_id": 2138602388797763756,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -148,7 +148,8 @@
       2138386964621480081,
       2138440308471767487,
       2138524418552823835,
-      2138539562418745735
+      2138539562418745735,
+      2138602388797763756
     ]
   },
   "Razmosis": {
@@ -468,42 +469,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "chat say wow forever is overhyp and doesn t even argue yeah it kind of was because it was undercook the level 30 beta teas craft dungeon loot and set bonuse and then 60 has none of that media",
-      "tokens": [
-        "30",
-        "60",
-        "argue",
-        "because",
-        "beta",
-        "bonuse",
-        "chat",
-        "craft",
-        "doesn",
-        "dungeon",
-        "even",
-        "forever",
-        "has",
-        "kind",
-        "level",
-        "loot",
-        "media",
-        "none",
-        "overhyp",
-        "say",
-        "set",
-        "teas",
-        "then",
-        "undercook",
-        "was",
-        "wow",
-        "yeah"
-      ],
-      "ts": 1798544451,
-      "tweet_id": 2137876495641006293,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "one player say sell cheap tanari summon got him permabann for hack read the unconfirm reddit story live why does a mass report ever equal a perma ban it s kind of weird",
@@ -1379,6 +1344,46 @@
       "urls": [
         "reddit.com/r/classicwow/comments/1yxrrht/the_wuber_creator_just_announced_hes_deleting_the"
       ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "back at blizzcon blizzard made wow forever player one big promise clay stone said it on stage while introduc the legacy system now player are digg the clip back up as the endgame debate grow on reddit for as epic as endgame is and i promise you wow forever s endgame is epic source world of warcraft on youtube",
+      "tokens": [
+        "back",
+        "big",
+        "blizzard",
+        "blizzcon",
+        "clay",
+        "clip",
+        "debate",
+        "digg",
+        "endgame",
+        "epic",
+        "forever",
+        "grow",
+        "introduc",
+        "legacy",
+        "made",
+        "one",
+        "player",
+        "promise",
+        "reddit",
+        "said",
+        "source",
+        "stage",
+        "stone",
+        "system",
+        "up",
+        "warcraft",
+        "while",
+        "world",
+        "wow",
+        "you",
+        "youtube"
+      ],
+      "ts": 1798717517,
+      "tweet_id": 2138602388797763756,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
