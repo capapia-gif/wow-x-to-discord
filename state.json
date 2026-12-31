@@ -472,60 +472,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "wowForeverInfo",
-      "norm_text": "raid rage summit1g goe full meltdown on his raid group in the barrow deep if i had f cking nine clone this would have been one shott summit end the raid and cool off we ve all been there the moment everyone realize it s time to disband and move on wowforever",
-      "tokens": [
-        "barrow",
-        "been",
-        "cking",
-        "clone",
-        "cool",
-        "deep",
-        "disband",
-        "end",
-        "everyone",
-        "full",
-        "goe",
-        "group",
-        "had",
-        "have",
-        "his",
-        "if",
-        "meltdown",
-        "moment",
-        "move",
-        "nine",
-        "off",
-        "one",
-        "rage",
-        "raid",
-        "realize",
-        "shott",
-        "summit",
-        "summit1g",
-        "there",
-        "time",
-        "ve",
-        "we",
-        "would",
-        "wowforever"
-      ],
-      "ts": 1798565081,
-      "tweet_id": 2137963024606753029,
-      "urls": []
-    },
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "ttv summit1g",
-      "tokens": [
-        "summit1g",
-        "ttv"
-      ],
-      "ts": 1798566057,
-      "tweet_id": 2137967121300926779,
-      "urls": []
-    },
-    {
       "handle": "ClipsForeverWoW",
       "norm_text": "one teammate push back on s deathball call and the premade ended right there all he asked for in warsong gulch was their dispel the ego is unreal on you i suggest one strat and you re instantly like just freak out",
       "tokens": [
@@ -1409,10 +1355,36 @@
       "ts": 1798736797,
       "tweet_id": 2138683255859871791,
       "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "week 3 dps rogue run hyjal warlock run onyxia hyjal subtlety rogue barrow deep subtlety rogue onyxia affliction warlock frost mage dead last in all 3 wowforever",
+      "tokens": [
+        "3",
+        "affliction",
+        "barrow",
+        "dead",
+        "deep",
+        "dps",
+        "frost",
+        "hyjal",
+        "last",
+        "mage",
+        "onyxia",
+        "rogue",
+        "run",
+        "subtlety",
+        "warlock",
+        "week",
+        "wowforever"
+      ],
+      "ts": 1798738332,
+      "tweet_id": 2138689693193785637,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138683255859871791,
+    "last_id": 2138689693193785637,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1543,7 +1515,8 @@
       2138419877329448995,
       2138451091562074608,
       2138494868175605903,
-      2138683255859871791
+      2138683255859871791,
+      2138689693193785637
     ]
   }
 }
