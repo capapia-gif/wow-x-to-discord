@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138602388797763756,
+    "last_id": 2138647679110422587,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -149,7 +149,8 @@
       2138440308471767487,
       2138524418552823835,
       2138539562418745735,
-      2138602388797763756
+      2138602388797763756,
+      2138647679110422587
     ]
   },
   "Razmosis": {
@@ -1348,6 +1349,38 @@
       ],
       "ts": 1798717517,
       "tweet_id": 2138602388797763756,
+      "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "wuber is dead and just found out live his chat fill him in on the delet summon addon and the claim that player were paying its developer the creator abandon it wait what media",
+      "tokens": [
+        "abandon",
+        "addon",
+        "chat",
+        "claim",
+        "creator",
+        "dead",
+        "delet",
+        "developer",
+        "fill",
+        "found",
+        "him",
+        "his",
+        "its",
+        "just",
+        "live",
+        "media",
+        "paying",
+        "player",
+        "summon",
+        "wait",
+        "were",
+        "what",
+        "wuber"
+      ],
+      "ts": 1798728315,
+      "tweet_id": 2138647679110422587,
       "urls": []
     }
   ],
