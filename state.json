@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138647679110422587,
+    "last_id": 2138679806111707353,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -150,7 +150,8 @@
       2138524418552823835,
       2138539562418745735,
       2138602388797763756,
-      2138647679110422587
+      2138647679110422587,
+      2138679806111707353
     ]
   },
   "Razmosis": {
@@ -470,44 +471,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "somebody check on chat gave him a full meltdown over rogue all it took was one message saying a 10 subtlety nerf is a bit harsh they re the best at pvp they re the best at gold farm what the f are you saying bro media",
-      "tokens": [
-        "10",
-        "best",
-        "bit",
-        "bro",
-        "chat",
-        "check",
-        "farm",
-        "full",
-        "gave",
-        "gold",
-        "harsh",
-        "him",
-        "media",
-        "meltdown",
-        "message",
-        "nerf",
-        "one",
-        "over",
-        "pvp",
-        "re",
-        "rogue",
-        "saying",
-        "somebody",
-        "subtlety",
-        "they",
-        "took",
-        "was",
-        "what",
-        "you"
-      ],
-      "ts": 1798562738,
-      "tweet_id": 2137953199684280325,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "raid rage summit1g goe full meltdown on his raid group in the barrow deep if i had f cking nine clone this would have been one shott summit end the raid and cool off we ve all been there the moment everyone realize it s time to disband and move on wowforever",
@@ -1382,10 +1345,74 @@
       "ts": 1798728315,
       "tweet_id": 2138647679110422587,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "the dev behind most escort quest know we hate them he love it asked him directly it s the same dev who made swifty s own npc in retail i said do you find that funny and he went yep it s hilariou",
+      "tokens": [
+        "asked",
+        "behind",
+        "dev",
+        "directly",
+        "do",
+        "escort",
+        "find",
+        "funny",
+        "hate",
+        "he",
+        "hilariou",
+        "him",
+        "know",
+        "love",
+        "made",
+        "most",
+        "npc",
+        "own",
+        "quest",
+        "retail",
+        "said",
+        "same",
+        "swifty",
+        "them",
+        "we",
+        "went",
+        "who",
+        "yep",
+        "you"
+      ],
+      "ts": 1798735975,
+      "tweet_id": 2138679806111707353,
+      "urls": []
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "dps meta rogue run hyjal warlock run onyxia hyjal subtlety rogue barrow deep subtlety rogue onyxia affliction warlock frost mage dead last in all 3 wowforever",
+      "tokens": [
+        "3",
+        "affliction",
+        "barrow",
+        "dead",
+        "deep",
+        "dps",
+        "frost",
+        "hyjal",
+        "last",
+        "mage",
+        "meta",
+        "onyxia",
+        "rogue",
+        "run",
+        "subtlety",
+        "warlock",
+        "wowforever"
+      ],
+      "ts": 1798736797,
+      "tweet_id": 2138683255859871791,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138494868175605903,
+    "last_id": 2138683255859871791,
     "seen_ids": [
       2130686844644053093,
       2130716822685339930,
@@ -1515,7 +1542,8 @@
       2138357038300446948,
       2138419877329448995,
       2138451091562074608,
-      2138494868175605903
+      2138494868175605903,
+      2138683255859871791
     ]
   }
 }
