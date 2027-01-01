@@ -157,7 +157,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2138804404979675418,
+    "last_id": 2138957338388078628,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -265,7 +265,8 @@
       2138219517134471263,
       2138233136894869884,
       2138349409922342938,
-      2138804404979675418
+      2138804404979675418,
+      2138957338388078628
     ]
   },
   "Wowhead": {
@@ -474,43 +475,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "Razmosis",
-      "norm_text": "guess the classic weapon from its shape and the boss all of these are still in wow forever arcanite reaper both dal rend s sword ironfoe quel serrar and the shield that really spin which one is your number 1 wowforever worldofwarcraft",
-      "tokens": [
-        "1",
-        "arcanite",
-        "boss",
-        "both",
-        "classic",
-        "dal",
-        "forever",
-        "guess",
-        "ironfoe",
-        "its",
-        "number",
-        "one",
-        "quel",
-        "really",
-        "reaper",
-        "rend",
-        "serrar",
-        "shape",
-        "shield",
-        "spin",
-        "still",
-        "sword",
-        "these",
-        "weapon",
-        "which",
-        "worldofwarcraft",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1798629480,
-      "tweet_id": 2138233136894869884,
-      "urls": []
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "190 dire maul run for one single book had farm dire maul north over and over for nostro s compendium of dragon slay this time the chest finally gave it up we finally got the epic compendium bro that never happen",
@@ -1309,6 +1273,46 @@
       "urls": [
         "nitter.netbub.com/ClipsForeverWoW/status/2138887428530114676",
         "nitter.netbub.com/Xaryu"
+      ]
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "happy new year to all our follower 5 item in wow forever that call a helper to fight for you from level 1 to 58 a baby dragon 3 servant a skeleton a hound and a ghost cat which helper do you want wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "3",
+        "5",
+        "58",
+        "baby",
+        "call",
+        "cat",
+        "do",
+        "dragon",
+        "fight",
+        "follower",
+        "forever",
+        "ghost",
+        "happy",
+        "helper",
+        "hound",
+        "item",
+        "level",
+        "servant",
+        "skeleton",
+        "want",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "year",
+        "you"
+      ],
+      "ts": 1798802144,
+      "tweet_id": 2138957338388078628,
+      "urls": [
+        "nitter.netbub.com/Razmosis/status/2138957338388078628",
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever",
+        "nitter.netbub.com/search?f=tweets&q=%23WorldofWarcraft"
       ]
     }
   ],
