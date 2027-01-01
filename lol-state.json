@@ -205,9 +205,8 @@
     ]
   },
   "LeagueOfLegends": {
-    "last_id": 2138742052640669699,
+    "last_id": 2139074175843078375,
     "seen_ids": [
-      1617960552210333703,
       1628138522560589824,
       1686786876324364288,
       1696933637491667345,
@@ -406,7 +405,8 @@
       2135783458873975007,
       2136175077859213631,
       2138349407527653689,
-      2138742052640669699
+      2138742052640669699,
+      2139074175843078375
     ]
   },
   "RiotPhroxzon": {
@@ -821,19 +821,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "LeagueOfLegends",
-      "norm_text": "and with that the 2026 season come to an end",
-      "tokens": [
-        "2026",
-        "come",
-        "end",
-        "season"
-      ],
-      "ts": 1798657202,
-      "tweet_id": 2138349407527653689,
-      "urls": []
-    },
-    {
       "handle": "SkinSpotlights",
       "norm_text": "inkshadow brand wild rift gallery preview full spotlight will be out on the wild rift channel soon",
       "tokens": [
@@ -862,6 +849,19 @@
       ],
       "ts": 1798750815,
       "tweet_id": 2138742052640669699,
+      "urls": []
+    },
+    {
+      "handle": "LeagueOfLegends",
+      "norm_text": "new year s resolution accord to your role",
+      "tokens": [
+        "accord",
+        "resolution",
+        "role",
+        "year"
+      ],
+      "ts": 1798830000,
+      "tweet_id": 2139074175843078375,
       "urls": []
     }
   ],
