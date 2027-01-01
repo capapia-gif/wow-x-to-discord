@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2139054495996780597,
+    "last_id": 2139096948304916504,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -155,7 +155,8 @@
       2138800122767040565,
       2138887428530114676,
       2138964526691238087,
-      2139054495996780597
+      2139054495996780597,
+      2139096948304916504
     ]
   },
   "Razmosis": {
@@ -1326,6 +1327,50 @@
       "urls": [
         "nitter.mizuki.st/WowForeverInfo/status/2139084373622423668",
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "every class can get a free 16 slot bag at level 55 it s extra inventory space for the final level before 60 without spend gold on bag start at the buri robot on the south coast of tanari 59 91 then go through everlook to the burn steppe",
+      "tokens": [
+        "16",
+        "55",
+        "59",
+        "60",
+        "91",
+        "bag",
+        "before",
+        "buri",
+        "burn",
+        "can",
+        "class",
+        "coast",
+        "everlook",
+        "every",
+        "extra",
+        "final",
+        "free",
+        "get",
+        "go",
+        "gold",
+        "inventory",
+        "level",
+        "robot",
+        "slot",
+        "south",
+        "space",
+        "spend",
+        "start",
+        "steppe",
+        "tanari",
+        "then",
+        "through",
+        "without"
+      ],
+      "ts": 1798835429,
+      "tweet_id": 2139096948304916504,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139096948304916504"
       ]
     }
   ],
