@@ -479,35 +479,6 @@
   },
   "_recent_posts": [
     {
-      "handle": "wowForeverInfo",
-      "norm_text": "it s over dsp quit wow forever for good call out blizzard and asmongold on the way out asmongold doesn t really give a sh t right he want the clip to react to wowforever",
-      "tokens": [
-        "asmongold",
-        "blizzard",
-        "call",
-        "clip",
-        "doesn",
-        "dsp",
-        "forever",
-        "give",
-        "good",
-        "he",
-        "over",
-        "quit",
-        "react",
-        "really",
-        "right",
-        "sh",
-        "want",
-        "way",
-        "wow",
-        "wowforever"
-      ],
-      "ts": 1798659021,
-      "tweet_id": 2138357038300446948,
-      "urls": []
-    },
-    {
       "handle": "ClipsForeverWoW",
       "norm_text": "wow forever is pander to 70 year old dad say he want a more retail game where travel through azeroth still matter i would like to play basically retail in the world of azeroth with the pain of travel and the world matter",
       "tokens": [
@@ -1327,10 +1298,39 @@
         "nitter.mizuki.st/ClipsForeverWoW/status/2139054495996780597",
         "nitter.mizuki.st/PayoWoW"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "double sap xaryu want to know who at blizzard thought rogue need this like rogue aren t having enough fun already wowforever",
+      "tokens": [
+        "already",
+        "aren",
+        "blizzard",
+        "double",
+        "enough",
+        "fun",
+        "having",
+        "know",
+        "like",
+        "need",
+        "rogue",
+        "sap",
+        "thought",
+        "want",
+        "who",
+        "wowforever",
+        "xaryu"
+      ],
+      "ts": 1798832431,
+      "tweet_id": 2139084373622423668,
+      "urls": [
+        "nitter.mizuki.st/WowForeverInfo/status/2139084373622423668",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2139050297737768995,
+    "last_id": 2139084373622423668,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1476,7 +1476,8 @@
       2138782897826148458,
       2138800722695365041,
       2138840456083784130,
-      2139050297737768995
+      2139050297737768995,
+      2139084373622423668
     ]
   }
 }
