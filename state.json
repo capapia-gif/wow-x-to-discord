@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138964526691238087,
+    "last_id": 2139054495996780597,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -154,7 +154,8 @@
       2138679806111707353,
       2138800122767040565,
       2138887428530114676,
-      2138964526691238087
+      2138964526691238087,
+      2139054495996780597
     ]
   },
   "Razmosis": {
@@ -1273,10 +1274,97 @@
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
         "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "new sodapoppin say wow forever is over for now aside from raid logg there isn t anyth to do i f cking tried either way gg s everyone is there enough to do in the game surely soda will be back wowforever",
+      "tokens": [
+        "anyth",
+        "aside",
+        "back",
+        "cking",
+        "do",
+        "either",
+        "enough",
+        "everyone",
+        "forever",
+        "game",
+        "gg",
+        "isn",
+        "logg",
+        "over",
+        "raid",
+        "say",
+        "soda",
+        "sodapoppin",
+        "surely",
+        "there",
+        "tried",
+        "way",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798824307,
+      "tweet_id": 2139050297737768995,
+      "urls": [
+        "nitter.mizuki.st/WowForeverInfo/status/2139050297737768995",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "payo turn down a level invite and say he want to play himself a player keep whisper him an invite and he passe with a joke about not want to be a wannabe pikaboo level solo is slower but you get to explore the world and that is the side of the wow forever debate that prefer the journey over rush with help i want to play myself but thank you bro",
+      "tokens": [
+        "about",
+        "bro",
+        "but",
+        "debate",
+        "down",
+        "explore",
+        "forever",
+        "get",
+        "he",
+        "help",
+        "him",
+        "himself",
+        "invite",
+        "joke",
+        "journey",
+        "keep",
+        "level",
+        "myself",
+        "not",
+        "over",
+        "passe",
+        "payo",
+        "pikaboo",
+        "play",
+        "player",
+        "prefer",
+        "rush",
+        "say",
+        "side",
+        "slower",
+        "solo",
+        "thank",
+        "turn",
+        "wannabe",
+        "want",
+        "whisper",
+        "world",
+        "wow",
+        "you"
+      ],
+      "ts": 1798825308,
+      "tweet_id": 2139054495996780597,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139054495996780597",
+        "nitter.mizuki.st/PayoWoW"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138840456083784130,
+    "last_id": 2139050297737768995,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1421,7 +1509,8 @@
       2138732851877302296,
       2138782897826148458,
       2138800722695365041,
-      2138840456083784130
+      2138840456083784130,
+      2139050297737768995
     ]
   }
 }
