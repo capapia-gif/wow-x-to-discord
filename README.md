@@ -65,5 +65,6 @@ In `.github/workflows/x-to-discord.yml`:
 ## Good to know
 - GitHub can start scheduled runs a few minutes late, so posts may arrive up to ~15–30 minutes after the tweet.
 - GitHub pauses scheduled workflows after **60 days with no activity** in the repo. If posts stop after a long quiet period, open the **Actions** tab and re-enable the workflow (the bot's own `state.json` commits usually keep it active).
-- Tweet sources are free public feeds tried in order: fxtwitter.com → xitter.cf → nitter.netbub.com → xcopy.uk. If one is down or stale, the next is used automatically.
+- Tweet sources are free public feeds tried in order: nitter.mizuki.st → nitter.ip6arpa.uk → fxtwitter.com → nitter.netbub.com → xitter.cf → xcopy.uk. If one is down or stale, the next is used automatically.
+- If every source fails for a handle, the run logs a warning and leaves that handle's state unchanged. Each channel's workflow fails only after 8 consecutive runs with feed failures; a run that fetches every handle resets the count.
 - If something looks wrong, open **Actions → the latest run → post** to read the log.

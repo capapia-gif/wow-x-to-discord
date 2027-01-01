@@ -46,9 +46,11 @@ STATE_FILE = os.environ.get("STATE_FILE") or os.path.join(HERE, "state.json")
 
 # Tried in this order for every handle.
 SOURCES = [
+    "https://nitter.mizuki.st/{handle}/rss",
+    "https://nitter.ip6arpa.uk/{handle}/rss",
     "https://fxtwitter.com/{handle}/feed.xml",
-    "https://xitter.cf/{handle}/rss",
     "https://nitter.netbub.com/{handle}/rss",
+    "https://xitter.cf/{handle}/rss",
     "https://xcopy.uk/{handle}/rss",
 ]
 
@@ -67,6 +69,8 @@ DC_CREATOR = "{http://purl.org/dc/elements/1.1/}creator"
 # Cross-handle duplicate filter settings.
 RECENT_KEY = "_recent_posts"  # key inside the state JSON holding recent posts
 RECENT_LIMIT = 80
+FEED_FAILURE_KEY = "_consecutive_feed_failures"  # per channel; each channel has its own state file
+FEED_FAILURE_LIMIT = 8  # fail the workflow only after this many failed runs in a row
 TEXT_RATIO_MIN = 0.72
 TEXT_RATIO_MIN_CHARS = 25
 TOKEN_OVERLAP_MIN = 0.55
@@ -726,7 +730,7 @@ def process_handle(handle, state, webhook):
     log(f"@{handle}: {'first run (will seed without posting)' if first_run else f'last_id={last_id}'}")
     source, items = fetch_handle(handle, last_id)
     if not source:
-        log(f"  ! @{handle}: every source failed; leaving state unchanged")
+        log(f"  warning: @{handle}: every source failed; leaving state unchanged")
         FETCH_FAILED.add(handle)
         return False
 
@@ -889,10 +893,23 @@ def main():
         pending = retry
         if not pending:
             break
+    feed_failures = 0
     if pending:
-        log(f"! Could not fetch {', '.join('@' + h for h in pending)} after retries; "
-            "their state is unchanged and the next scheduled run will try again.")
-        failures += len(pending)
+        previous = state.get(FEED_FAILURE_KEY, 0)
+        if not isinstance(previous, int) or isinstance(previous, bool) or previous < 0:
+            previous = 0
+        feed_failures = previous + 1
+        state[FEED_FAILURE_KEY] = feed_failures
+        message = (f"Could not fetch {', '.join('@' + h for h in pending)} after retries; "
+                   "their state is unchanged and the next scheduled run will try again. "
+                   f"Consecutive failed runs for this channel: {feed_failures} "
+                   f"(workflow fails at {FEED_FAILURE_LIMIT}).")
+        level = "error" if feed_failures >= FEED_FAILURE_LIMIT else "warning"
+        log(f"{level}: {message}")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::{level}::{message}", flush=True)
+    else:
+        state.pop(FEED_FAILURE_KEY, None)
 
     # State for handles removed from handles.txt is kept on purpose, so
     # re-adding a handle later does not re-seed and miss tweets.
@@ -905,7 +922,12 @@ def main():
         log(f"Saved {os.path.basename(STATE_FILE)}")
     else:
         log("State unchanged")
-    return 0 if failures < len(handles) else 1
+    if feed_failures >= FEED_FAILURE_LIMIT:
+        return 1
+    # Discord delivery errors and unexpected errors keep their previous behavior.
+    if failures >= len(handles):
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
