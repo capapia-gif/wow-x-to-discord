@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138800122767040565,
+    "last_id": 2138887428530114676,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -152,7 +152,8 @@
       2138602388797763756,
       2138647679110422587,
       2138679806111707353,
-      2138800122767040565
+      2138800122767040565,
+      2138887428530114676
     ]
   },
   "Razmosis": {
@@ -473,41 +474,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "one reddit thread later wuber is gone from s addon he read the claim that people who pay get prioritiz call it debatable rmt and uninstall it live i should have taken a wuber to tarren mill before i uninstall it",
-      "tokens": [
-        "addon",
-        "before",
-        "call",
-        "claim",
-        "debatable",
-        "get",
-        "gone",
-        "have",
-        "he",
-        "later",
-        "live",
-        "mill",
-        "one",
-        "pay",
-        "people",
-        "prioritiz",
-        "read",
-        "reddit",
-        "rmt",
-        "should",
-        "taken",
-        "tarren",
-        "thread",
-        "uninstall",
-        "who",
-        "wuber"
-      ],
-      "ts": 1798613813,
-      "tweet_id": 2138167423643574285,
-      "urls": []
-    },
     {
       "handle": "Razmosis",
       "norm_text": "correction a few enchant in this post can t be learn yet hunter and rogue glove use 10 agility hunter weapon use 15 agility priest druid mage and warlock leave the glove without an enchant for now",
@@ -1339,6 +1305,40 @@
       "urls": [
         "nitter.netbub.com/WowForeverInfo/status/2138840456083784130",
         "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "for wow forever is a 10 year project the endgame debate is everywhere right now and he s bett on the long run hopefully we re play the best version of classic plus in ten year from now",
+      "tokens": [
+        "10",
+        "best",
+        "bett",
+        "classic",
+        "debate",
+        "endgame",
+        "everywhere",
+        "forever",
+        "he",
+        "hopefully",
+        "long",
+        "play",
+        "plus",
+        "project",
+        "re",
+        "right",
+        "run",
+        "ten",
+        "version",
+        "we",
+        "wow",
+        "year"
+      ],
+      "ts": 1798785476,
+      "tweet_id": 2138887428530114676,
+      "urls": [
+        "nitter.netbub.com/ClipsForeverWoW/status/2138887428530114676",
+        "nitter.netbub.com/Xaryu"
       ]
     }
   ],
