@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138679806111707353,
+    "last_id": 2138800122767040565,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -151,11 +151,12 @@
       2138539562418745735,
       2138602388797763756,
       2138647679110422587,
-      2138679806111707353
+      2138679806111707353,
+      2138800122767040565
     ]
   },
   "Razmosis": {
-    "last_id": 2138349409922342938,
+    "last_id": 2138804404979675418,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -262,7 +263,8 @@
       2138053811662975083,
       2138219517134471263,
       2138233136894869884,
-      2138349409922342938
+      2138349409922342938,
+      2138804404979675418
     ]
   },
   "Wowhead": {
@@ -471,42 +473,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "chat told he was 16 then the ban start during a wow forever raid he start bann viewer and told everyone to just say good stream tim i am calm bro i m going to f ing ban and kick everybody",
-      "tokens": [
-        "16",
-        "am",
-        "ban",
-        "bann",
-        "bro",
-        "calm",
-        "chat",
-        "during",
-        "everybody",
-        "everyone",
-        "forever",
-        "going",
-        "good",
-        "he",
-        "ing",
-        "just",
-        "kick",
-        "raid",
-        "say",
-        "start",
-        "stream",
-        "then",
-        "tim",
-        "told",
-        "viewer",
-        "was",
-        "wow"
-      ],
-      "ts": 1798592556,
-      "tweet_id": 2138078266518814878,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "target dummy xaryu s chat give him the strat for ancient of decay literally stand still everyone in my chat is saying you just stand still don t move and you just kill it is that true overnerf or intend seem blizzard is still look for that happy balance wowforever",
@@ -1336,10 +1302,122 @@
       "ts": 1798760554,
       "tweet_id": 2138782897826148458,
       "urls": []
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "noth left to do in wow forever except raid say he logg off after saying he tried and he ll only be back for raid night so i think wow is over for now aside from raid logg",
+      "tokens": [
+        "after",
+        "aside",
+        "back",
+        "do",
+        "except",
+        "forever",
+        "he",
+        "left",
+        "ll",
+        "logg",
+        "night",
+        "noth",
+        "off",
+        "only",
+        "over",
+        "raid",
+        "say",
+        "saying",
+        "so",
+        "think",
+        "tried",
+        "wow"
+      ],
+      "ts": 1798764660,
+      "tweet_id": 2138800122767040565,
+      "urls": [
+        "nitter.netbub.com/ClipsForeverWoW/status/2138800122767040565",
+        "nitter.netbub.com/Sodapoppintv"
+      ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "new sodapoppin say wow forever is over for now aside from raid logg there s isn t anyth to do i f cking tried either way gg s everyone is there enough to do in the game surely soda will be back wowforever",
+      "tokens": [
+        "anyth",
+        "aside",
+        "back",
+        "cking",
+        "do",
+        "either",
+        "enough",
+        "everyone",
+        "forever",
+        "game",
+        "gg",
+        "isn",
+        "logg",
+        "over",
+        "raid",
+        "say",
+        "soda",
+        "sodapoppin",
+        "surely",
+        "there",
+        "tried",
+        "way",
+        "wow",
+        "wowforever"
+      ],
+      "ts": 1798764803,
+      "tweet_id": 2138800722695365041,
+      "urls": [
+        "nitter.netbub.com/WowForeverInfo/status/2138800722695365041",
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "happy new year to all of you full level 39 twink set for every class in wow forever gear enchant and where to get it ah price change daily we can t wait to make a lot of good guide for you this year which class is your twink wowforever worldofwarcraft",
+      "tokens": [
+        "39",
+        "ah",
+        "can",
+        "change",
+        "class",
+        "daily",
+        "enchant",
+        "every",
+        "forever",
+        "full",
+        "gear",
+        "get",
+        "good",
+        "guide",
+        "happy",
+        "level",
+        "lot",
+        "make",
+        "price",
+        "set",
+        "twink",
+        "wait",
+        "we",
+        "where",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "year",
+        "you"
+      ],
+      "ts": 1798765681,
+      "tweet_id": 2138804404979675418,
+      "urls": [
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever",
+        "nitter.netbub.com/search?f=tweets&q=%23WorldofWarcraft"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138782897826148458,
+    "last_id": 2138800722695365041,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1482,7 +1560,8 @@
       2138683255859871791,
       2138689693193785637,
       2138732851877302296,
-      2138782897826148458
+      2138782897826148458,
+      2138800722695365041
     ]
   }
 }
