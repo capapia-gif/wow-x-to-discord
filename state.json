@@ -1307,10 +1307,39 @@
         "nitter.netbub.com/WowForeverInfo/status/2138732851877302296",
         "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "forever retail kalvish check his teammate s buff and find 30 of them it s actually look like retail with these buff too many buff in forever or is this how it should be wowforever media",
+      "tokens": [
+        "30",
+        "actually",
+        "buff",
+        "check",
+        "find",
+        "forever",
+        "his",
+        "how",
+        "kalvish",
+        "like",
+        "look",
+        "many",
+        "media",
+        "retail",
+        "should",
+        "teammate",
+        "them",
+        "these",
+        "too",
+        "wowforever"
+      ],
+      "ts": 1798760554,
+      "tweet_id": 2138782897826148458,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138732851877302296,
+    "last_id": 2138782897826148458,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1452,7 +1481,8 @@
       2138494868175605903,
       2138683255859871791,
       2138689693193785637,
-      2138732851877302296
+      2138732851877302296,
+      2138782897826148458
     ]
   }
 }
