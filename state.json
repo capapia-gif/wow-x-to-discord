@@ -1318,10 +1318,32 @@
         "nitter.netbub.com/search?f=tweets&q=%23WoWForever",
         "nitter.netbub.com/search?f=tweets&q=%23WorldofWarcraft"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "fast af invert stopwatch work while carry the flag and it s hilariou wowforever",
+      "tokens": [
+        "af",
+        "carry",
+        "fast",
+        "flag",
+        "hilariou",
+        "invert",
+        "stopwatch",
+        "while",
+        "work",
+        "wowforever"
+      ],
+      "ts": 1798774277,
+      "tweet_id": 2138840456083784130,
+      "urls": [
+        "nitter.netbub.com/WowForeverInfo/status/2138840456083784130",
+        "nitter.netbub.com/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2138800722695365041,
+    "last_id": 2138840456083784130,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1465,7 +1487,8 @@
       2138689693193785637,
       2138732851877302296,
       2138782897826148458,
-      2138800722695365041
+      2138800722695365041,
+      2138840456083784130
     ]
   }
 }
