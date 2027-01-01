@@ -158,7 +158,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2138957338388078628,
+    "last_id": 2139037443420463270,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -267,7 +267,8 @@
       2138233136894869884,
       2138349409922342938,
       2138804404979675418,
-      2138957338388078628
+      2138957338388078628,
+      2139037443420463270
     ]
   },
   "Wowhead": {
@@ -476,57 +477,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "zul farrak has more content than all of path of exile accord to the gold he farm in zf still matter for his character once you ve beaten poe 2 he say noth you get matter because the next season reset it all someth has purpose and then the other thing has no purpose it s hard to have fun when there s no goal in the game",
-      "tokens": [
-        "2",
-        "accord",
-        "beaten",
-        "because",
-        "character",
-        "content",
-        "exile",
-        "farm",
-        "farrak",
-        "fun",
-        "game",
-        "get",
-        "goal",
-        "gold",
-        "hard",
-        "has",
-        "have",
-        "he",
-        "his",
-        "matter",
-        "next",
-        "no",
-        "noth",
-        "once",
-        "other",
-        "path",
-        "poe",
-        "purpose",
-        "reset",
-        "say",
-        "season",
-        "someth",
-        "still",
-        "than",
-        "then",
-        "there",
-        "thing",
-        "ve",
-        "when",
-        "you",
-        "zf",
-        "zul"
-      ],
-      "ts": 1798649273,
-      "tweet_id": 2138316150916223104,
-      "urls": []
-    },
     {
       "handle": "Razmosis",
       "norm_text": "full level 29 twink set for every class in wow forever horde and alliance gear enchant how to stay 29 and the best add ons ah price change every day which class is your twink wowforever worldofwarcraft",
@@ -1282,6 +1232,47 @@
       "ts": 1798803857,
       "tweet_id": 2138964526691238087,
       "urls": []
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "happy new year from razmosi pause the video and see what 2027 drop for you 100 roll only 5 are legendary and every weapon come with its full story roll a 1 and a gnome take your loot what did you roll wowforever worldofwarcraft",
+      "tokens": [
+        "1",
+        "100",
+        "2027",
+        "5",
+        "come",
+        "did",
+        "drop",
+        "every",
+        "full",
+        "gnome",
+        "happy",
+        "its",
+        "legendary",
+        "loot",
+        "only",
+        "pause",
+        "razmosi",
+        "roll",
+        "see",
+        "story",
+        "take",
+        "video",
+        "weapon",
+        "what",
+        "worldofwarcraft",
+        "wowforever",
+        "year",
+        "you"
+      ],
+      "ts": 1798821242,
+      "tweet_id": 2139037443420463270,
+      "urls": [
+        "nitter.mizuki.st/Razmosis/status/2139037443420463270",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
+        "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
+      ]
     }
   ],
   "wowForeverInfo": {
