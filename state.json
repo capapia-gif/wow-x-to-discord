@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2138887428530114676,
+    "last_id": 2138964526691238087,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -153,7 +153,8 @@
       2138647679110422587,
       2138679806111707353,
       2138800122767040565,
-      2138887428530114676
+      2138887428530114676,
+      2138964526691238087
     ]
   },
   "Razmosis": {
@@ -475,41 +476,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "190 dire maul run for one single book had farm dire maul north over and over for nostro s compendium of dragon slay this time the chest finally gave it up we finally got the epic compendium bro that never happen",
-      "tokens": [
-        "190",
-        "book",
-        "bro",
-        "chest",
-        "compendium",
-        "dire",
-        "dragon",
-        "epic",
-        "farm",
-        "finally",
-        "gave",
-        "got",
-        "had",
-        "happen",
-        "maul",
-        "never",
-        "north",
-        "nostro",
-        "one",
-        "over",
-        "run",
-        "single",
-        "slay",
-        "time",
-        "up",
-        "we"
-      ],
-      "ts": 1798631216,
-      "tweet_id": 2138240414473670718,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "new shobek say blizzard ruin his childhood dream game with one rogue talent my childhood dream game and they put double sap in it they put double sap in my childhood dream game dude wowforever media",
@@ -1314,6 +1280,47 @@
         "nitter.netbub.com/search?f=tweets&q=%23WoWForever",
         "nitter.netbub.com/search?f=tweets&q=%23WorldofWarcraft"
       ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "17 453 hp and this bear druid isn t even rank 14 the level 60 druid had eight epic pvp piece and a flask in wow forever battleground i feel bad for healer trying to keep up with the health creep xd source u gmediamondfeet on reddit",
+      "tokens": [
+        "14",
+        "17",
+        "453",
+        "60",
+        "bad",
+        "battleground",
+        "bear",
+        "creep",
+        "druid",
+        "eight",
+        "epic",
+        "even",
+        "feel",
+        "flask",
+        "forever",
+        "gmediamondfeet",
+        "had",
+        "healer",
+        "health",
+        "hp",
+        "isn",
+        "keep",
+        "level",
+        "piece",
+        "pvp",
+        "rank",
+        "reddit",
+        "source",
+        "trying",
+        "up",
+        "wow",
+        "xd"
+      ],
+      "ts": 1798803857,
+      "tweet_id": 2138964526691238087,
+      "urls": []
     }
   ],
   "wowForeverInfo": {
