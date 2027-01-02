@@ -1343,10 +1343,43 @@
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
         "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "new pilav discover the new zf theme song as he clock in for another 8 hour of farm zul farraaaaak you gotta faaaaarm gold till they neeeeerf it wowforever",
+      "tokens": [
+        "8",
+        "another",
+        "clock",
+        "discover",
+        "faaaaarm",
+        "farm",
+        "farraaaaak",
+        "gold",
+        "gotta",
+        "he",
+        "hour",
+        "neeeeerf",
+        "pilav",
+        "song",
+        "theme",
+        "they",
+        "till",
+        "wowforever",
+        "you",
+        "zf",
+        "zul"
+      ],
+      "ts": 1798862598,
+      "tweet_id": 2139210903371624834,
+      "urls": [
+        "nitter.mizuki.st/WowForeverInfo/status/2139210903371624834",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2139150070205571348,
+    "last_id": 2139210903371624834,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1494,7 +1527,8 @@
       2138840456083784130,
       2139050297737768995,
       2139084373622423668,
-      2139150070205571348
+      2139150070205571348,
+      2139210903371624834
     ]
   }
 }
