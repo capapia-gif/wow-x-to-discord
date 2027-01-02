@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2139096948304916504,
+    "last_id": 2139162533244051935,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -156,7 +156,8 @@
       2138887428530114676,
       2138964526691238087,
       2139054495996780597,
-      2139096948304916504
+      2139096948304916504,
+      2139162533244051935
     ]
   },
   "Razmosis": {
@@ -1307,10 +1308,74 @@
       "urls": [
         "nitter.mizuki.st/ClipsForeverWoW/status/2139096948304916504"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "self mc pikaboo trie to mc someone off the bridge and it backfire horribly wowforever",
+      "tokens": [
+        "backfire",
+        "bridge",
+        "horribly",
+        "mc",
+        "off",
+        "pikaboo",
+        "self",
+        "someone",
+        "trie",
+        "wowforever"
+      ],
+      "ts": 1798848094,
+      "tweet_id": 2139150070205571348,
+      "urls": [
+        "nitter.mizuki.st/WowForeverInfo/status/2139150070205571348",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "kalvish had the warlock at 10 kick two cast and still lost to a single fear that s vanilla warlock in one fight land the fear stack the dot heal back up while the rogue run when he can act again it s over this class is unkillable",
+      "tokens": [
+        "10",
+        "act",
+        "again",
+        "back",
+        "can",
+        "cast",
+        "class",
+        "dot",
+        "fear",
+        "fight",
+        "had",
+        "he",
+        "heal",
+        "kalvish",
+        "kick",
+        "land",
+        "lost",
+        "one",
+        "over",
+        "rogue",
+        "run",
+        "single",
+        "stack",
+        "still",
+        "two",
+        "unkillable",
+        "up",
+        "vanilla",
+        "warlock",
+        "when",
+        "while"
+      ],
+      "ts": 1798851066,
+      "tweet_id": 2139162533244051935,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139162533244051935"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2139084373622423668,
+    "last_id": 2139150070205571348,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1457,7 +1522,8 @@
       2138800722695365041,
       2138840456083784130,
       2139050297737768995,
-      2139084373622423668
+      2139084373622423668,
+      2139150070205571348
     ]
   }
 }
