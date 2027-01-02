@@ -485,34 +485,8 @@
       2138908771674141075
     ]
   },
-  "_consecutive_feed_failures": 1,
+  "_consecutive_feed_failures": 2,
   "_recent_posts": [
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "week 3 dps rogue run hyjal warlock run onyxia hyjal subtlety rogue barrow deep subtlety rogue onyxia affliction warlock frost mage dead last in all 3 wowforever",
-      "tokens": [
-        "3",
-        "affliction",
-        "barrow",
-        "dead",
-        "deep",
-        "dps",
-        "frost",
-        "hyjal",
-        "last",
-        "mage",
-        "onyxia",
-        "rogue",
-        "run",
-        "subtlety",
-        "warlock",
-        "week",
-        "wowforever"
-      ],
-      "ts": 1798738332,
-      "tweet_id": 2138689693193785637,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "zf gate tip esfand experiment with lower your fps to help execute the zf gate skip there s been a couple of thread and discussion that it work and we can see here it did in fact work first try wowforever",
