@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2139252825993392540,
+    "last_id": 2139291887030739035,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -158,7 +158,8 @@
       2139054495996780597,
       2139096948304916504,
       2139162533244051935,
-      2139252825993392540
+      2139252825993392540,
+      2139291887030739035
     ]
   },
   "Razmosis": {
@@ -1339,6 +1340,50 @@
       "urls": [
         "nitter.mizuki.st/ClipsForeverWoW/status/2139252825993392540",
         "nitter.mizuki.st/Jokereed"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "ubr claim pinkteddyp s christmas tree as collateral damage wow forever send raider back to upper blackrock spire for their tier 1 helmet the onyxia token need drop from rend and drakkisath there it upset me so bad that i have to run ubr like this",
+      "tokens": [
+        "1",
+        "back",
+        "bad",
+        "blackrock",
+        "christmas",
+        "claim",
+        "collateral",
+        "damage",
+        "drakkisath",
+        "drop",
+        "forever",
+        "have",
+        "helmet",
+        "like",
+        "me",
+        "need",
+        "onyxia",
+        "pinkteddyp",
+        "raider",
+        "rend",
+        "run",
+        "send",
+        "so",
+        "spire",
+        "their",
+        "there",
+        "tier",
+        "token",
+        "tree",
+        "ubr",
+        "upper",
+        "upset",
+        "wow"
+      ],
+      "ts": 1798881906,
+      "tweet_id": 2139291887030739035,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139291887030739035"
       ]
     }
   ],
