@@ -164,7 +164,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2139163422168174897,
+    "last_id": 2139386531500417502,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -275,7 +275,8 @@
       2138804404979675418,
       2138957338388078628,
       2139037443420463270,
-      2139163422168174897
+      2139163422168174897,
+      2139386531500417502
     ]
   },
   "Wowhead": {
@@ -1356,6 +1357,39 @@
       "tweet_id": 2139323404326957137,
       "urls": [
         "nitter.mizuki.st/ClipsForeverWoW/status/2139323404326957137"
+      ]
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "thunderaan the prince of air was betray lock in a talisman and bound to a sword thunderfury would you set him free follow for more wow lore wowforever worldofwarcraft",
+      "tokens": [
+        "air",
+        "betray",
+        "bound",
+        "follow",
+        "free",
+        "him",
+        "lock",
+        "lore",
+        "prince",
+        "set",
+        "sword",
+        "talisman",
+        "thunderaan",
+        "thunderfury",
+        "was",
+        "worldofwarcraft",
+        "would",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798904471,
+      "tweet_id": 2139386531500417502,
+      "urls": [
+        "nitter.mizuki.st/Razmosis/status/2139386531500417502",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
+        "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
       ]
     }
   ],
