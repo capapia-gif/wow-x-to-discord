@@ -1391,10 +1391,42 @@
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
         "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
       ]
+    },
+    {
+      "handle": "wowForeverInfo",
+      "norm_text": "druid diff xaryu test out his new mage bg build into a 1v1 with sodapoppin i need the best rng of my life right now come on blizzard wowforever",
+      "tokens": [
+        "1v1",
+        "best",
+        "bg",
+        "blizzard",
+        "build",
+        "come",
+        "diff",
+        "druid",
+        "his",
+        "into",
+        "life",
+        "mage",
+        "my",
+        "need",
+        "right",
+        "rng",
+        "sodapoppin",
+        "test",
+        "wowforever",
+        "xaryu"
+      ],
+      "ts": 1798907002,
+      "tweet_id": 2139397145598030128,
+      "urls": [
+        "nitter.mizuki.st/WowForeverInfo/status/2139397145598030128",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
     }
   ],
   "wowForeverInfo": {
-    "last_id": 2139210903371624834,
+    "last_id": 2139397145598030128,
     "seen_ids": [
       2119926634421924075,
       2121131719009145032,
@@ -1543,7 +1575,8 @@
       2139050297737768995,
       2139084373622423668,
       2139150070205571348,
-      2139210903371624834
+      2139210903371624834,
+      2139397145598030128
     ]
   }
 }
