@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2139323404326957137,
+    "last_id": 2139405938389864522,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -160,7 +160,8 @@
       2139162533244051935,
       2139252825993392540,
       2139291887030739035,
-      2139323404326957137
+      2139323404326957137,
+      2139405938389864522
     ]
   },
   "Razmosis": {
@@ -484,71 +485,8 @@
       2138908771674141075
     ]
   },
+  "_consecutive_feed_failures": 1,
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "the dev behind most escort quest know we hate them he love it asked him directly it s the same dev who made swifty s own npc in retail i said do you find that funny and he went yep it s hilariou",
-      "tokens": [
-        "asked",
-        "behind",
-        "dev",
-        "directly",
-        "do",
-        "escort",
-        "find",
-        "funny",
-        "hate",
-        "he",
-        "hilariou",
-        "him",
-        "know",
-        "love",
-        "made",
-        "most",
-        "npc",
-        "own",
-        "quest",
-        "retail",
-        "said",
-        "same",
-        "swifty",
-        "them",
-        "we",
-        "went",
-        "who",
-        "yep",
-        "you"
-      ],
-      "ts": 1798735975,
-      "tweet_id": 2138679806111707353,
-      "urls": []
-    },
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "dps meta rogue run hyjal warlock run onyxia hyjal subtlety rogue barrow deep subtlety rogue onyxia affliction warlock frost mage dead last in all 3 wowforever",
-      "tokens": [
-        "3",
-        "affliction",
-        "barrow",
-        "dead",
-        "deep",
-        "dps",
-        "frost",
-        "hyjal",
-        "last",
-        "mage",
-        "meta",
-        "onyxia",
-        "rogue",
-        "run",
-        "subtlety",
-        "warlock",
-        "wowforever"
-      ],
-      "ts": 1798736797,
-      "tweet_id": 2138683255859871791,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "week 3 dps rogue run hyjal warlock run onyxia hyjal subtlety rogue barrow deep subtlety rogue onyxia affliction warlock frost mage dead last in all 3 wowforever",
@@ -1422,6 +1360,52 @@
       "urls": [
         "nitter.mizuki.st/WowForeverInfo/status/2139397145598030128",
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "summoner pad custom lfg raid with offline level 1 alt named fodder custom group sort by member count so offline alt push a summon ad to the top one account can cycle new level 1s until the group look full they re higher up on the custom lfg page if they do this",
+      "tokens": [
+        "1",
+        "1s",
+        "account",
+        "ad",
+        "alt",
+        "can",
+        "count",
+        "custom",
+        "cycle",
+        "do",
+        "fodder",
+        "full",
+        "group",
+        "higher",
+        "if",
+        "level",
+        "lfg",
+        "look",
+        "member",
+        "named",
+        "offline",
+        "one",
+        "pad",
+        "page",
+        "push",
+        "raid",
+        "re",
+        "so",
+        "sort",
+        "summon",
+        "summoner",
+        "they",
+        "top",
+        "until",
+        "up"
+      ],
+      "ts": 1798909098,
+      "tweet_id": 2139405938389864522,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139405938389864522"
       ]
     }
   ],
