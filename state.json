@@ -161,7 +161,7 @@
     ]
   },
   "Razmosis": {
-    "last_id": 2139037443420463270,
+    "last_id": 2139163422168174897,
     "seen_ids": [
       2124759861888201143,
       2124950941262659634,
@@ -271,7 +271,8 @@
       2138349409922342938,
       2138804404979675418,
       2138957338388078628,
-      2139037443420463270
+      2139037443420463270,
+      2139163422168174897
     ]
   },
   "Wowhead": {
@@ -480,74 +481,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "a tree walk into warsong gulch and the other team never figur it out queu in tree form they all took him for the healer while he was the one dish out the damage i m a full tree dude they re all confus they think i m the healer",
-      "tokens": [
-        "confus",
-        "damage",
-        "dish",
-        "dude",
-        "figur",
-        "form",
-        "full",
-        "gulch",
-        "he",
-        "healer",
-        "him",
-        "into",
-        "never",
-        "one",
-        "other",
-        "queu",
-        "re",
-        "team",
-        "they",
-        "think",
-        "took",
-        "tree",
-        "walk",
-        "warsong",
-        "was",
-        "while"
-      ],
-      "ts": 1798678874,
-      "tweet_id": 2138440308471767487,
-      "urls": []
-    },
-    {
-      "handle": "wowForeverInfo",
-      "norm_text": "toxic casual who s more toxic the casual or the sweat soda think it s the player stuck at work mad they can t log in they re just sh tting on everyone else who is logg in trying to get a w on them wowforever",
-      "tokens": [
-        "can",
-        "casual",
-        "else",
-        "everyone",
-        "get",
-        "just",
-        "log",
-        "logg",
-        "mad",
-        "player",
-        "re",
-        "sh",
-        "soda",
-        "stuck",
-        "sweat",
-        "them",
-        "they",
-        "think",
-        "toxic",
-        "trying",
-        "tting",
-        "who",
-        "work",
-        "wowforever"
-      ],
-      "ts": 1798681445,
-      "tweet_id": 2138451091562074608,
-      "urls": []
-    },
     {
       "handle": "wowForeverInfo",
       "norm_text": "bald simonize reveal the real reason he play a human the fantasy for me is the follicle count wowforever media",
@@ -1371,6 +1304,44 @@
       "tweet_id": 2139162533244051935,
       "urls": [
         "nitter.mizuki.st/ClipsForeverWoW/status/2139162533244051935"
+      ]
+    },
+    {
+      "handle": "Razmosis",
+      "norm_text": "6 mage weapon in wow forever from hardest to easiest to get from a 10 onyxia drop to staff of sorrow from mope a rare boss in blackmaw hold which one are you farm first wowforever worldofwarcraft",
+      "tokens": [
+        "10",
+        "6",
+        "blackmaw",
+        "boss",
+        "drop",
+        "easiest",
+        "farm",
+        "first",
+        "forever",
+        "get",
+        "hardest",
+        "hold",
+        "mage",
+        "mope",
+        "one",
+        "onyxia",
+        "rare",
+        "sorrow",
+        "staff",
+        "weapon",
+        "which",
+        "worldofwarcraft",
+        "wow",
+        "wowforever",
+        "you"
+      ],
+      "ts": 1798851278,
+      "tweet_id": 2139163422168174897,
+      "urls": [
+        "nitter.mizuki.st/Razmosis/status/2139163422168174897",
+        "nitter.mizuki.st/search?f=tweets&q=%23WoWForever",
+        "nitter.mizuki.st/search?f=tweets&q=%23WorldofWarcraft"
       ]
     }
   ],
