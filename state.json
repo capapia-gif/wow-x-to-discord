@@ -1,6 +1,6 @@
 {
   "ClipsForeverWoW": {
-    "last_id": 2139162533244051935,
+    "last_id": 2139252825993392540,
     "seen_ids": [
       1075506844204855296,
       2121537310650970544,
@@ -157,7 +157,8 @@
       2138964526691238087,
       2139054495996780597,
       2139096948304916504,
-      2139162533244051935
+      2139162533244051935,
+      2139252825993392540
     ]
   },
   "Razmosis": {
@@ -481,19 +482,6 @@
     ]
   },
   "_recent_posts": [
-    {
-      "handle": "ClipsForeverWoW",
-      "norm_text": "full post",
-      "tokens": [
-        "full",
-        "post"
-      ],
-      "ts": 1798702538,
-      "tweet_id": 2138539562418745735,
-      "urls": [
-        "reddit.com/r/classicwow/comments/1yxrrht/the_wuber_creator_just_announced_hes_deleting_the"
-      ]
-    },
     {
       "handle": "ClipsForeverWoW",
       "norm_text": "back at blizzcon blizzard made wow forever player one big promise clay stone said it on stage while introduc the legacy system now player are digg the clip back up as the endgame debate grow on reddit for as epic as endgame is and i promise you wow forever s endgame is epic source world of warcraft on youtube",
@@ -1304,6 +1292,53 @@
       "urls": [
         "nitter.mizuki.st/WowForeverInfo/status/2139210903371624834",
         "nitter.mizuki.st/search?f=tweets&q=%23WoWForever"
+      ]
+    },
+    {
+      "handle": "ClipsForeverWoW",
+      "norm_text": "jokerd like wow forever s new dungeon he call their loot a fumble with no epic chase drop on the last bosse of shaper s terrace and blackmaw hold player keep spamm older dungeon he say loot is the easy fix bad design would be the real problem it s easier to fix loot than to fix a bad raid design and dungeon design",
+      "tokens": [
+        "bad",
+        "blackmaw",
+        "bosse",
+        "call",
+        "chase",
+        "design",
+        "drop",
+        "dungeon",
+        "easier",
+        "easy",
+        "epic",
+        "fix",
+        "forever",
+        "fumble",
+        "he",
+        "hold",
+        "jokerd",
+        "keep",
+        "last",
+        "like",
+        "loot",
+        "no",
+        "older",
+        "player",
+        "problem",
+        "raid",
+        "real",
+        "say",
+        "shaper",
+        "spamm",
+        "terrace",
+        "than",
+        "their",
+        "would",
+        "wow"
+      ],
+      "ts": 1798872593,
+      "tweet_id": 2139252825993392540,
+      "urls": [
+        "nitter.mizuki.st/ClipsForeverWoW/status/2139252825993392540",
+        "nitter.mizuki.st/Jokereed"
       ]
     }
   ],
